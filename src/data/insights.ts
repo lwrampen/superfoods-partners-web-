@@ -1751,6 +1751,89 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["ube"],
   },
+  {
+    slug: "hibiscus-powder-beverages-acidity-colour-formulation",
+    date: "2026-11-30",
+    author: "Wanjin",
+    readingMins: 6,
+    hero: "/products/hibiscus.webp",
+    heroAlt: E("Hibiscus powder, milled to a consistent deep red"),
+    category: E("Formulation"),
+    authorRole: E("Supply chain & sourcing"),
+    title: E("Hibiscus powder for beverages: acidity, colour and how to formulate"),
+    metaTitle: E("Hibiscus Powder for Beverages: Acidity & Colour Guide"),
+    metaDescription: E("Formulating with hibiscus powder? How its tartness and ruby colour behave in teas, RTD drinks and syrups, and what to specify when you buy it in bulk."),
+    dek: E("Hibiscus gives a drink a deep red colour and a bright tartness. Both depend on the recipe around them, which is why it pays to formulate with the acidity in mind."),
+    lede: E("Hibiscus powder is milled from the dried calyx of Hibiscus sabdariffa and gives beverages a deep ruby colour and a bright, cranberry-like tartness, with no caffeine. To formulate with it, balance the tartness with sweetness or fruit, measure the pH of your recipe because it changes the shade of red, and test the colour and any separation over your shelf life before you scale."),
+    sections: [
+      {
+        heading: E("What hibiscus powder is"),
+        body: [
+          E("Hibiscus powder is made from the calyx, the deep red outer part of the flower, of Hibiscus sabdariffa. The calyces are grown in the sun, dried and milled to a fine powder. The plant is also known as roselle, and the botanical name matters on a specification because several other plants share the name hibiscus."),
+          E("The flavour is tart and fruity, often compared to cranberry, and the colour is a deep red. Our hibiscus is caffeine-free, which makes it an easy addition to drinks aimed at any time of day."),
+        ],
+      },
+      {
+        heading: E("Acidity: the thing to design around"),
+        body: [
+          E("Tartness is the signature of hibiscus and the first formulation decision. Left alone it can be sharp, so most recipes balance it with sweetness, with fruit such as apple, pear, berry or citrus, or with warm spices and ginger."),
+          E("Acidity also affects how a drink behaves. In milk-based or plant-based drinks, an acidic ingredient can cause separation, so test hibiscus with the milk you intend to use rather than assuming it will blend like a neutral powder. In clear drinks, a powder made from the whole calyx will leave some fine particles, so decide early whether you want a cloudy or a filtered drink."),
+        ],
+      },
+      {
+        heading: E("Colour: a natural red that follows the pH"),
+        body: [
+          E("The red of hibiscus is a natural pigment, which is why it is used as a natural red colour in drinks and foods. Pigments of this kind respond to pH: a more acidic recipe tends to look brighter red, while a less acidic one drifts towards purple or a duller tone."),
+          E("Light and heat also change the shade over time. Measure the pH of your recipe, keep a retained sample of each approved batch and look at it again after the shelf life you plan to sell, in the pack your customer will see."),
+        ],
+      },
+      {
+        heading: E("Where hibiscus powder works"),
+        body: [
+          E("The range of uses is wide. Teas and infusions, including iced and cold-brewed drinks, are the classic home. RTD and functional drinks use it for both flavour and colour. Syrups and cordials give a concentrated base for bars and cafes. In bakery and confectionery it works in fillings, glazes and decorations, and in yoghurt and desserts it adds tartness and a red tone."),
+          E("Because the same powder serves colour and flavour, it fits recipes where a fruity tartness is wanted alongside a natural red. Where only colour is needed, the tartness is part of the trade-off, so test the dose."),
+        ],
+      },
+      {
+        heading: E("What to specify and ask your supplier"),
+        body: [
+          E("Write down the botanical name, Hibiscus sabdariffa calyx, the form and fineness of the powder, the origin and a colour reference approved on a sample lot that later lots are compared against. Ask which documents ship with each batch and approve a sample in your own recipe, with your pH and your process, before ordering volume."),
+          E("We manage supply at origin, sourcing sun-grown calyces principally from Egypt, with an East-China lane for volume. Every batch is milled to a consistent powder, screened and documented before it ships, with a certificate of analysis and a Verification Record. Packaging runs from 1 kg (2.2 lb) foil bags to 25 kg (55 lb) cartons and full containers. The specification and application notes are on our hibiscus product page."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Source"), value: E("Hibiscus sabdariffa calyx") },
+      { label: E("Form"), value: E("Deep red powder") },
+      { label: E("Origin"), value: E("Egypt and East China") },
+      { label: E("Caffeine"), value: E("Caffeine-free") },
+      { label: E("Packaging"), value: E("1 kg (2.2 lb) foil to 25 kg (55 lb) carton to full container") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("What is hibiscus powder?"),
+        a: E("Hibiscus powder is the dried calyx of Hibiscus sabdariffa, milled to a fine powder. It gives drinks and foods a deep red colour and a tart, cranberry-like flavour."),
+      },
+      {
+        q: E("Does hibiscus powder contain caffeine?"),
+        a: E("No. Hibiscus is caffeine-free, so it suits drinks for any time of day."),
+      },
+      {
+        q: E("Why does the colour of hibiscus change in my drink?"),
+        a: E("The red pigment responds to pH. A more acidic recipe tends to look brighter red, a less acidic one can drift towards purple or a duller tone. Light and heat also change the shade over time, so measure pH and test over the shelf life."),
+      },
+      {
+        q: E("Can I use hibiscus powder in milk-based drinks?"),
+        a: E("It can be done, but the acidity can cause separation, so test it with the exact milk or plant-based drink you plan to use before you scale."),
+      },
+      {
+        q: E("Where does your hibiscus come from?"),
+        a: E("We source sun-grown calyces principally from Egypt, with an East-China lane for volume. Every batch is screened and documented before it ships."),
+      },
+    ],
+    relatedProducts: ["hibiscus"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
