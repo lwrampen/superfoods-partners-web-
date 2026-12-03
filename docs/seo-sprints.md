@@ -76,6 +76,61 @@ Het plan staat in `docs/seo/linkbuilding/` op de `seo-tracking`-branch.
 
 ---
 
+## 2026-12-02 — zh-Hant "ube vs taro" en Duitse smaakgids vertaald
+
+### Data-snapshot
+Search Console (sc-domain), 3 nov t/m 30 nov vs. 6 okt t/m 2 nov (laatste dag met data: 30-11):
+
+| KPI | Nu | Vorige 28d |
+|---|---|---|
+| Klikken | 163 | 110 |
+| Vertoningen | 7.304 | 2.060 |
+| CTR | 2,23% | 5,34% |
+| Gem. positie | 11,8 | 10,2 |
+| RFQ's (`generate_lead`, GA4) | 21 | 17 |
+| Organische RFQ's | 9 | 5 |
+| RFQ's via AI-assistenten | 7 | 3 |
+
+- GA4-sessies uit organisch zoeken: 238 vs. 187; het kanaal "Unassigned" is gedaald van 147 naar 46 sessies (nog niet verklaard). `generate_lead` is nog steeds geen key event.
+- De vertoningen groeien vooral door de zh-Hant-gids "what is ube powder" (2.698 vertoningen, 15 klikken, positie 7,3, CTR 0,56%), Taiwan (1.079 vertoningen, 20 klikken) en Hong Kong (662 / 33). Nederland blijft het land met de meeste klikken (215 vertoningen, 39 klikken).
+- `/products/ube`: 519 vertoningen (was 106), 20 klikken (was 6), maar positie 15,8 (was 10,2): meer queries, lagere gemiddelde positie. `/` heeft 72 klikken (was 65).
+- Pagina's met vertoningen zonder passende taal: `/de/insights/what-does-ube-taste-like-ube-flavor-guide` (418 vertoningen, positie 14,1, 0 klikken, Engelse tekst) en `/zh-Hant/insights/ube-vs-taro-vs-purple-sweet-potato` (353 vertoningen, positie ~10, Engelse tekst; "ube in chinese" 251 vertoningen op positie 9,1).
+- DataforSEO (maandvolume): ube vs taro 14.800 (US), ube taro 2.400 (US), ube in chinese 390 (US), ube 中文 260 (HK, zh-TW), ube 2.400 (HK), 紫山藥 110, DE: ube pulver 5.400, was ist ube 4.400, ube geschmack 880.
+
+**Effect vorige sprint (18-11)**
+- De PR van 18-11 (#90: canonical naar Engels voor EN-only gidsen, zh-Hant-meta van "what is ube powder") is **nog niet gemerged**, dus er is niets te meten. De zh-Hant-gids krijgt 2.698 vertoningen met een CTR van 0,56%: de nieuwe titel en beschrijving uit #90 zijn juist voor die pagina gemaakt.
+- De refresh van `ube-vs-taro-vs-purple-sweet-potato` (19-11) werkt: 832 vertoningen (was 18), positie 11,4 (was 13,7), 2 klikken.
+- URL Inspection: de nieuwe gidsen (kleur 24-11, halaya 1-12, hibiscus 30-11) zijn binnen enkele dagen geïndexeerd. De EN-gids `what-is-ube-powder` en de ube-latte-gids staan nog op *Discovered – currently not indexed* (was: onbekend). `/products/hibiscus` en `/products/lions-mane` zijn nu geïndexeerd.
+
+### Ingrepen
+1. **zh-Hant-vertaling van "Ube vs taro vs yam vs purple sweet potato".** De pagina kreeg 353 vertoningen met Engelse tekst, op queries als "ube in chinese" en "ube 芋頭". Titel, meta, lede, alle secties, key facts en de 9 FAQ's staan nu in Traditioneel Chinees; de vergelijkingstabel blijft Engels (de tabelcellen zijn taalneutraal in `insights.ts`). Hreflang: zodra #90 gemerged is, noemt de EN-pagina alleen EN en zh-Hant als vertaalde versies.
+2. **Duitse vertaling van de smaakgids "What does ube taste like".** De Duitse pagina kreeg 418 vertoningen met Engelse tekst. "ube geschmack" heeft 880 zoekopdrachten per maand in Duitsland. Alles staat nu in natuurlijk Duits (Sie), inclusief key facts en FAQ's; de zoekvolumes in de tekst zijn aangepast met de Duitse term.
+3. **Geen ingreep, wel een actie voor Leonard:** merge #90 (de canonical-opruiming en de zh-Hant-meta van de grootste pagina) en vraag handmatig indexering aan voor `/insights/what-is-ube-powder` en de ube-latte-gids.
+
+### Verwacht effect
+- zh-Hant vs-taro: van Engelse naar Chinese content op een pagina die al op positie ~9–10 staat; doel positie ≤ 7 en ≥ 5 klikken per 28 dagen op "ube in chinese" / "ube 芋頭".
+- DE smaakgids: de pagina gaat meedoen op "Ube Geschmack" in plaats van op de Engelse query, doel top 10 en ≥ 5 klikken per 28 dagen.
+- Geen risico voor de EN-pagina's: de Engelse tekst is niet aangeraakt.
+
+### Risico's
+- Vertalingen zijn niet door een moedertaalspreker gecontroleerd; Leonard of een collega met Chinees en Duits kan ze snel nalopen. De botanische namen staan overal in beide talen.
+- De tabel op de zh-Hant-pagina blijft Engels.
+- Zonder #90 blijven de overige 4 locales (es, fr, pl en voor de smaakgids zh-Hant) Engelse kopieën onder een eigen URL.
+- Beide PR's wijzigen `docs/seo-sprints.md` op dezelfde plek; bij het mergen kan een kleine conflict-oplossing nodig zijn.
+
+### Volgende sprint meten
+- zh-Hant vs-taro (nulmeting: 353 vertoningen, positie ~10, 0 klikken) en de DE smaakgids (418 vertoningen, positie 14,1, 0 klikken).
+- zh-Hant what-is-ube-powder: CTR (nulmeting 0,56% bij 2.698 vertoningen) zodra #90 live is.
+- URL Inspection: `/insights/what-is-ube-powder`, ube-latte-gids.
+- GA4: RFQ's (nulmeting 21, organisch 9, AI 7), kanaal "Unassigned" (46).
+
+### Kandidaten voor de volgende sprint
+- Titel/meta `/products/ube` (positie 15,8, 519 vertoningen) en `/products/lions-mane` (209 vertoningen op positie 31).
+- Vertaal de latte-, melkthee- en kleurgidsen naar zh-Hant en Duits zodra de vertalingen van deze sprint resultaat laten zien.
+- `generate_lead` als key event instellen in GA4 (Leonard).
+
+---
+
 ## 2026-11-04 — Ube-cluster: kannibalisatie, cluster-links, merk-schema
 
 ### Data-snapshot
