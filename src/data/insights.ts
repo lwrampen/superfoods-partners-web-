@@ -1585,6 +1585,7 @@ export const STATIC_POSTS: InsightPost[] = [
   {
     slug: "ube-powder-natural-purple-colour-clean-label",
     date: "2026-11-23",
+    updated: "2026-12-03",
     author: "Fannie",
     readingMins: 6,
     hero: "/products/ube.jpg",
@@ -1672,12 +1673,25 @@ export const STATIC_POSTS: InsightPost[] = [
         q: E("Can I test ube powder before ordering in bulk?"),
         a: E("Yes. We send samples first so you can approve colour, flavour and mixing behaviour in your own recipe before you commit to volume."),
       },
+      {
+        q: E("What colour is ube?"),
+        a: E("Ube is naturally purple, from light lavender to deep violet. The exact shade depends on the yam, the process and the pH and ingredients of your recipe, so approve it in your own product."),
+      },
+      {
+        q: E("What gives ube its colour?"),
+        a: E("The colour comes from natural pigments in the purple yam itself, not from an added dye. Ube powder is milled from the dried yam, so it keeps that colour in a form you can dose into drinks and foods."),
+      },
+      {
+        q: E("Can ube replace artificial purple food colouring?"),
+        a: E("Where an ube flavour and some body are welcome, yes: it gives a natural purple without artificial dye. It is a food ingredient, not an isolated colourant, so test the dose and the shade, and use a concentrated colourant only if you need a tint with no flavour."),
+      },
     ],
     relatedProducts: ["ube"],
   },
   {
     slug: "ube-halaya-to-scale-ube-powder-dessert-production",
     date: "2026-11-26",
+    updated: "2026-12-03",
     author: "Wanjin",
     readingMins: 6,
     hero: "/products/ube.jpg",
@@ -1757,6 +1771,18 @@ export const STATIC_POSTS: InsightPost[] = [
       {
         q: E("Can I test ube powder before ordering in bulk?"),
         a: E("Yes. We send samples first so you can approve colour, flavour and mixing behaviour in your own recipe before you commit to volume."),
+      },
+      {
+        q: E("What is ube halaya made of?"),
+        a: E("Ube halaya is traditionally made by cooking mashed ube (purple yam) with milk, sugar and butter until thick and glossy. Recipes vary, and some use condensed or evaporated milk or coconut milk. At production scale, many makers work from ube powder instead of fresh tuber."),
+      },
+      {
+        q: E("Is ube halaya the same as ube jam?"),
+        a: E("They are closely related. Halaya is the Filipino name for a thick, sweet spread made from cooked ube, and \"ube jam\" is the English term often used for the same or a similar product. Texture and recipe differ by producer, so check the specification when you source."),
+      },
+      {
+        q: E("What can you make with ube halaya?"),
+        a: E("Ube halaya is eaten on its own and used as a filling for pastries, buns and cakes, a layer in cheesecake, a swirl in ice cream and gelato, and a centre for confectionery. Each use needs its own texture and bake or freeze test."),
       },
     ],
     relatedProducts: ["ube"],
