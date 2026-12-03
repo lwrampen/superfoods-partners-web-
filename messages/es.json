@@ -44,7 +44,8 @@
     "entities": "Entidades registradas",
     "locations": "Ubicaciones",
     "blending": "Mezclas",
-    "packaging": "Envasado"
+    "packaging": "Envasado",
+    "recipes": "Recetas"
   },
   "countries": {
     "Japan": "Japón",
@@ -425,7 +426,8 @@
         "title": "Hibisco en polvo al por mayor — Hibiscus sabdariffa",
         "description": "Hibisco en polvo al por mayor, de cálices de Hibiscus sabdariffa de Egipto y el este de China — rojo rubí intenso, acidez viva. Cada lote analizado en laboratorio (COA + Verification Record). Solicita presupuesto."
       }
-    }
+    },
+    "recipesFor": "Recetas con {name}"
   },
   "faq": {
     "moqQ": "¿Pueden suministrar {name} en kg o lb, y en qué volúmenes?",
@@ -599,12 +601,35 @@
     "sending": "Enviando…",
     "replyNote": "Informe de laboratorio y presupuesto en 48 h",
     "successHeading": "Lo hemos recibido.",
-    "successBody": "Gracias — le responderemos con un informe de laboratorio y un presupuesto, normalmente en un plazo de 48 horas. Revise su bandeja de entrada.",
-    "errorText": "Algo salió mal al enviar su solicitud. Escríbanos directamente a",
+    "successBody": "Gracias — te responderemos con un informe de laboratorio y un presupuesto, normalmente en un plazo de 48 horas. Revisa tu bandeja de entrada.",
+    "errorText": "Algo salió mal al enviar tu solicitud. Escríbenos directamente a",
     "prefillBlend": "Mezcla a medida",
     "prefillBlendNamed": "Mezcla a medida: {blend}",
     "prefillPackaging": "Envasado a medida",
-    "volumePlaceholderService": "p. ej. 250 kg (desde 100 kg)"
+    "volumePlaceholderService": "p. ej. 250 kg (desde 100 kg)",
+    "stepNeed": "¿Qué necesitas?",
+    "need": "Me interesa",
+    "needs": {
+      "samples": "Muestras",
+      "pricelist": "Una lista de precios",
+      "advice": "Asesoramiento",
+      "shop": "Acceso a la tienda"
+    },
+    "stepYou": "Sobre ti",
+    "country": "País",
+    "choose": "Elige…",
+    "stepMore": "¿Algo más?",
+    "optional": "opcional",
+    "shopNote": "Para el acceso a la tienda necesitamos la dirección de tu empresa (y el número de IVA en la UE). Revisamos cada solicitud y te enviamos el acceso por correo.",
+    "street": "Calle y número",
+    "zip": "Código postal",
+    "city": "Ciudad",
+    "vat": "Número de IVA",
+    "successShop": "Gracias. Revisamos cada solicitud de acceso a la tienda y te enviamos el acceso por correo.",
+    "noVat": "No tengo número de IVA: se cobrará el IVA",
+    "phone": "Teléfono",
+    "products": "Productos que te interesan",
+    "notSure": "Aún no lo sé"
   },
   "locationsMap": {
     "role": "Entidad operativa",
@@ -1246,6 +1271,44 @@
           "a": "Atendemos a más de 60 países, con coordinación desde nuestras oficinas en Ámsterdam, Hong Kong y Los Ángeles, y suministramos a marcas, fabricantes y marca blanca."
         }
       ]
+    }
+  },
+  "recipes": {
+    "eyebrow": "Recetas",
+    "heading": "Recetas con nuestros ingredientes",
+    "intro": "Recetas probadas para cafeterías, panaderías y desarrolladores de producto, hechas con los polvos que suministramos.",
+    "metaTitle": "Recetas con ube y polvos superalimento",
+    "metaDescription": "Recetas para cafeterías, panaderías y marcas de alimentación con ube y otros polvos de Superfoods Partners: ingredientes, preparación y consejos.",
+    "empty": "Las primeras recetas llegarán pronto.",
+    "totalTime": "{mins} min",
+    "serves": "Para {n} personas",
+    "minutes": "{mins} min",
+    "prep": "Preparación",
+    "cook": "Cocción",
+    "total": "Total",
+    "yield": "Rinde",
+    "difficulty": "Dificultad",
+    "ingredients": "Ingredientes",
+    "method": "Preparación paso a paso",
+    "tips": "Consejos",
+    "faqHeading": "Preguntas frecuentes",
+    "madeWith": "Hecho con",
+    "by": "Por",
+    "back": "← Todas las recetas",
+    "crumb": "Recetas",
+    "ctaHeading": "¿Quieres usar este ingrediente en tus productos?",
+    "ctaButton": "Solicitar presupuesto",
+    "categories": {
+      "Drinks": "Bebidas",
+      "Bakery": "Panadería",
+      "Desserts": "Postres",
+      "Frozen": "Helados",
+      "Snacks": "Snacks"
+    },
+    "levels": {
+      "easy": "Fácil",
+      "medium": "Media",
+      "advanced": "Avanzada"
     }
   }
 }

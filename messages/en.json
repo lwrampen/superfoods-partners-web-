@@ -44,7 +44,8 @@
     "entities": "Registered entities",
     "locations": "Locations",
     "blending": "Blending",
-    "packaging": "Packaging"
+    "packaging": "Packaging",
+    "recipes": "Recipes"
   },
   "countries": {
     "Japan": "Japan",
@@ -425,7 +426,8 @@
         "title": "Hibiscus Powder Wholesale — Bulk Hibiscus Sabdariffa",
         "description": "Wholesale hibiscus powder from Hibiscus sabdariffa calyces, sourced in Egypt and East China — deep ruby colour, bright tartness. Lab-tested every batch (COA + Verification Record). Request a quote."
       }
-    }
+    },
+    "recipesFor": "Recipes with {name}"
   },
   "faq": {
     "moqQ": "Can you supply {name} in kg or lb, and at what volumes?",
@@ -604,7 +606,30 @@
     "prefillBlend": "Custom blend",
     "prefillBlendNamed": "Custom blend: {blend}",
     "prefillPackaging": "Custom packaging",
-    "volumePlaceholderService": "e.g. 250 kg (from 100 kg)"
+    "volumePlaceholderService": "e.g. 250 kg (from 100 kg)",
+    "stepNeed": "What do you need?",
+    "need": "I'd like",
+    "needs": {
+      "samples": "Samples",
+      "pricelist": "A price list",
+      "advice": "Advice",
+      "shop": "Shop access"
+    },
+    "stepYou": "About you",
+    "country": "Country",
+    "choose": "Choose…",
+    "stepMore": "Anything else?",
+    "optional": "optional",
+    "shopNote": "For shop access we need your business address (and VAT number in the EU). We check every request and send your login by email.",
+    "street": "Street and number",
+    "zip": "Postal code",
+    "city": "City",
+    "vat": "VAT number",
+    "successShop": "Thanks — we check every shop access request and send your login by email.",
+    "noVat": "I don't have a VAT number – VAT will be charged",
+    "phone": "Phone number",
+    "products": "Products you're interested in",
+    "notSure": "Not sure yet"
   },
   "locationsMap": {
     "role": "Operating entity",
@@ -1246,6 +1271,44 @@
           "a": "We serve 60+ countries, coordinated from our offices in Amsterdam, Hong Kong and Los Angeles, and supply brands, manufacturers and private label."
         }
       ]
+    }
+  },
+  "recipes": {
+    "eyebrow": "Recipes",
+    "heading": "Recipes with our ingredients",
+    "intro": "Tested recipes for cafés, bakeries and product developers, made with the powders we supply.",
+    "metaTitle": "Recipes with ube and superfood powders",
+    "metaDescription": "Recipes for cafés, bakeries and food brands made with ube and other superfood powders from Superfoods Partners: ingredients, method and tips.",
+    "empty": "The first recipes are on their way.",
+    "totalTime": "{mins} min",
+    "serves": "Serves {n}",
+    "minutes": "{mins} min",
+    "prep": "Prep",
+    "cook": "Cook",
+    "total": "Total",
+    "yield": "Makes",
+    "difficulty": "Difficulty",
+    "ingredients": "Ingredients",
+    "method": "Method",
+    "tips": "Tips",
+    "faqHeading": "Frequently asked",
+    "madeWith": "Made with",
+    "by": "By",
+    "back": "← All recipes",
+    "crumb": "Recipes",
+    "ctaHeading": "Want to use this ingredient in your products?",
+    "ctaButton": "Request a quote",
+    "categories": {
+      "Drinks": "Drinks",
+      "Bakery": "Bakery",
+      "Desserts": "Desserts",
+      "Frozen": "Frozen",
+      "Snacks": "Snacks"
+    },
+    "levels": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "advanced": "Advanced"
     }
   }
 }

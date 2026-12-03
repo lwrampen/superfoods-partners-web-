@@ -71,6 +71,10 @@ const L = (en: string, de: string, es: string, fr: string, pl: string, zh: strin
 // English-first helper: content that ships in English now and localizes later.
 // pick() falls back to English on every other locale.
 const E = (en: string): Loc => ({ en });
+// English plus a Traditional Chinese translation (the other locales fall back to English)
+const EZ = (en: string, zh: string): Loc => ({ en, "zh-Hant": zh });
+// English plus a German translation
+const ED = (en: string, de: string): Loc => ({ en, de });
 
 // Hand-written posts (TypeScript). Studio posts (JSON) are appended in POSTS at the end of this file.
 export const STATIC_POSTS: InsightPost[] = [
@@ -663,12 +667,12 @@ export const STATIC_POSTS: InsightPost[] = [
         heading: L("A team, not a middleman", "Ein Team, kein Zwischenhändler", "Un equipo, no un intermediario", "Une équipe, pas un intermédiaire", "Zespół, nie pośrednik", "一支團隊，而非中間商"),
         body: [
           L(
-            "A small, named team carries the work across the chain. Wanjin leads supply chain and sourcing; Fannie sources at origin; Candy handles partnerships; Lucinda runs quality control — the sourcing and quality-control core, close to the gardens we buy from. Commercial teams in Amsterdam and Los Angeles serve Europe and the Americas.",
-            "Ein kleines, namentlich bekanntes Team trägt die Arbeit über die gesamte Kette. Wanjin leitet Lieferkette und Beschaffung; Fannie beschafft am Ursprung; Candy betreut Partnerschaften; Lucinda verantwortet die Qualitätskontrolle — der Kern aus Beschaffung und Qualitätskontrolle, nah an den Gärten, bei denen wir kaufen. Kommerzielle Teams in Amsterdam und Los Angeles betreuen Europa und Amerika.",
-            "Un equipo pequeño y con nombre propio lleva el trabajo a lo largo de la cadena. Wanjin lidera la cadena de suministro y el abastecimiento; Fannie abastece en origen; Candy gestiona las alianzas; Lucinda dirige el control de calidad — el núcleo de abastecimiento y control de calidad, cerca de los jardines a los que compramos. Equipos comerciales en Ámsterdam y Los Angeles atienden Europa y América.",
-            "Une petite équipe identifiée porte le travail sur toute la chaîne. Wanjin dirige la chaîne d'approvisionnement et le sourcing ; Fannie source à l'origine ; Candy gère les partenariats ; Lucinda pilote le contrôle qualité — le cœur sourcing et contrôle qualité, au plus près des jardins où nous achetons. Des équipes commerciales à Amsterdam et Los Angeles servent l'Europe et les Amériques.",
-            "Mały, znany z imienia zespół prowadzi pracę wzdłuż całego łańcucha. Wanjin kieruje łańcuchem dostaw i sourcingiem; Fannie pozyskuje u źródła; Candy zajmuje się partnerstwami; Lucinda prowadzi kontrolę jakości — trzon sourcingu i kontroli jakości, blisko ogrodów, od których kupujemy. Zespoły handlowe w Amsterdamie i Los Angeles obsługują Europę i obie Ameryki.",
-            "一支叫得出名字的小團隊扛起整條供應鏈的工作。Wanjin 主導供應鏈與採購；Fannie 於產地採購；Candy 負責合作關係；Lucinda 掌管品質管制——這是貼近我們採購茶園的採購與品質管制核心。阿姆斯特丹與鹽湖城的商務團隊則服務歐洲與美洲。",
+            "A small, named team carries the work across the chain. Wanjin leads supply chain and sourcing; Fannie sources at origin; Candy handles partnerships; Lucinda runs quality control — the sourcing and quality-control core, close to the gardens we work with. Commercial teams in Amsterdam and Los Angeles serve Europe and the Americas.",
+            "Ein kleines, namentlich bekanntes Team trägt die Arbeit über die gesamte Kette. Wanjin leitet Lieferkette und Beschaffung; Fannie beschafft am Ursprung; Candy betreut Partnerschaften; Lucinda verantwortet die Qualitätskontrolle — der Kern aus Beschaffung und Qualitätskontrolle, nah an den Gärten, mit denen wir zusammenarbeiten. Kommerzielle Teams in Amsterdam und Los Angeles betreuen Europa und Amerika.",
+            "Un equipo pequeño y con nombre propio lleva el trabajo a lo largo de la cadena. Wanjin lidera la cadena de suministro y el abastecimiento; Fannie abastece en origen; Candy gestiona las alianzas; Lucinda dirige el control de calidad — el núcleo de abastecimiento y control de calidad, cerca de los jardines con los que trabajamos. Equipos comerciales en Ámsterdam y Los Angeles atienden Europa y América.",
+            "Une petite équipe identifiée porte le travail sur toute la chaîne. Wanjin dirige la chaîne d'approvisionnement et le sourcing ; Fannie source à l'origine ; Candy gère les partenariats ; Lucinda pilote le contrôle qualité — le cœur sourcing et contrôle qualité, au plus près des jardins avec lesquels nous travaillons. Des équipes commerciales à Amsterdam et Los Angeles servent l'Europe et les Amériques.",
+            "Mały, znany z imienia zespół prowadzi pracę wzdłuż całego łańcucha. Wanjin kieruje łańcuchem dostaw i sourcingiem; Fannie pozyskuje u źródła; Candy zajmuje się partnerstwami; Lucinda prowadzi kontrolę jakości — trzon sourcingu i kontroli jakości, blisko ogrodów, z którymi współpracujemy. Zespoły handlowe w Amsterdamie i Los Angeles obsługują Europę i obie Ameryki.",
+            "一支叫得出名字的小團隊扛起整條供應鏈的工作。Wanjin 主導供應鏈與採購；Fannie 於產地採購；Candy 負責合作關係；Lucinda 掌管品質管制——這是貼近與我們合作茶園的採購與品質管制核心。阿姆斯特丹與洛杉磯的商務團隊則服務歐洲與美洲。",
           ),
         ],
       },
@@ -726,7 +730,7 @@ export const STATIC_POSTS: InsightPost[] = [
           "En nuestras tres sedes — Hong Kong, Ámsterdam y Los Angeles — cerca de los orígenes de los que nos abastecemos y de los fabricantes a los que suministramos.",
           "Sur nos trois sites — Hong Kong, Amsterdam et Los Angeles — au plus près des origines où nous nous approvisionnons et des fabricants que nous fournissons.",
           "W naszych trzech lokalizacjach — Hongkong, Amsterdam i Los Angeles — blisko źródeł, z których pozyskujemy, i producentów, których zaopatrujemy.",
-          "分布於我們的三個據點——香港、阿姆斯特丹與鹽湖城——貼近我們採購的產地，以及我們供貨的製造商。",
+          "分布於我們的三個據點——香港、阿姆斯特丹與洛杉磯——貼近我們採購的產地，以及我們供貨的製造商。",
         ),
       },
     ],
@@ -1125,58 +1129,68 @@ export const STATIC_POSTS: InsightPost[] = [
   {
     slug: "ube-vs-taro-vs-purple-sweet-potato",
     date: "2026-10-26",
+    updated: "2026-12-02",
     author: "Wanjin",
-    readingMins: 6,
+    readingMins: 7,
     hero: "/products/ube.jpg",
-    heroAlt: E("Ube purple yam powder, milled to a naturally violet colour"),
-    category: E("Ingredient guide"),
-    authorRole: E("Supply chain & sourcing"),
-    title: E("Ube vs taro vs purple sweet potato: how to tell them apart when you source"),
-    metaTitle: E("Ube vs Taro vs Purple Sweet Potato — A Buyer's Guide"),
-    metaDescription: E("Ube is a purple yam (Dioscorea alata), not taro and not purple sweet potato. How the three differ in botany, colour and flavour, and what to check on a spec before you buy."),
-    dek: E("Three purple-to-lilac roots are sold under overlapping names. For a manufacturer the difference decides colour, flavour and what the label can say."),
-    lede: E("Ube, taro and purple sweet potato are three different plants. Ube is a purple yam (Dioscorea alata), taro is a corm (Colocasia esculenta), and purple sweet potato is a sweet potato (Ipomoea batatas). Only ube combines a vivid natural violet with a soft, vanilla-like sweetness, so when you buy ube powder the botanical name on the specification is the first thing to check."),
+    heroAlt: EZ("Ube purple yam powder, milled to a naturally violet colour", "Ube 紫山藥粉，研磨成天然紫色"),
+    category: EZ("Ingredient guide", "原料指南"),
+    authorRole: EZ("Supply chain & sourcing", "供應鏈與採購"),
+    title: EZ("Ube vs taro vs purple sweet potato: how to tell them apart when you source", "Ube、芋頭與紫薯有何不同？採購時如何分辨"),
+    metaTitle: EZ("Ube vs Taro vs Yam vs Purple Sweet Potato: Differences", "Ube vs 芋頭 vs 紫薯：三者差別一次看懂"),
+    metaDescription: EZ("Ube is a purple yam (Dioscorea alata), not taro and not a sweet potato. How ube, taro, yam and purple sweet potato differ, and what to check on a spec.", "Ube 是紫山藥（Dioscorea alata），不是芋頭，也不是紫薯。了解 ube、芋頭、山藥與紫薯的差異，以及採購時規格書要確認什麼。"),
+    dek: EZ("Three purple-to-lilac roots are sold under overlapping names. For a manufacturer the difference decides colour, flavour and what the label can say.", "三種紫色到淡紫色的根莖類，常以重疊的名稱販售。對製造商而言，這些差異決定了色澤、風味，以及標示上能寫什麼。"),
+    lede: EZ("Ube, taro and purple sweet potato are three different plants. Ube is a purple yam (Dioscorea alata), taro is a corm (Colocasia esculenta), and purple sweet potato is a sweet potato (Ipomoea batatas). Only ube combines a vivid natural violet with a soft, vanilla-like sweetness, so when you buy ube powder the botanical name on the specification is the first thing to check.", "Ube、芋頭與紫薯是三種不同的植物。Ube 是紫山藥（Dioscorea alata），芋頭是球莖（Colocasia esculenta），紫薯是甘薯（Ipomoea batatas）。只有 ube 同時具備鮮豔的天然紫色與柔和的香草般甜味，因此採購 ube 粉時，規格書上的學名是第一個要確認的項目。"),
     sections: [
       {
-        heading: E("Three plants, three families"),
+        heading: EZ("Three plants, three families", "三種植物，三個科別"),
         body: [
-          E("The names get mixed up because all three are starchy roots that can turn up in desserts and drinks, and because retailers use \"purple yam\", \"purple sweet potato\" and \"taro\" loosely. Botanically they are not close. Ube is a true yam, Dioscorea alata. Taro is Colocasia esculenta, a corm from the arum family. Purple sweet potato is Ipomoea batatas, the same species as the orange sweet potato, grown in purple-fleshed varieties."),
-          E("This matters beyond vocabulary. The three differ in how they taste, how they colour a product and how they are described on an ingredient list. Treating them as interchangeable is the most common reason a formulation does not look or taste the way the brief intended."),
+          EZ("The names get mixed up because all three are starchy roots that can turn up in desserts and drinks, and because retailers use \"purple yam\", \"purple sweet potato\" and \"taro\" loosely. Botanically they are not close. Ube is a true yam, Dioscorea alata. Taro is Colocasia esculenta, a corm from the arum family. Purple sweet potato is Ipomoea batatas, the same species as the orange sweet potato, grown in purple-fleshed varieties.", "名稱之所以混淆，是因為三者都是富含澱粉的根莖類，都會出現在甜點與飲品中，加上零售商常常隨意使用「紫山藥」、「紫薯」與「芋頭」這些說法。在植物學上，三者的親緣並不接近。Ube 是真正的山藥，學名 Dioscorea alata。芋頭是 Colocasia esculenta，屬於天南星科的球莖。紫薯是 Ipomoea batatas，與橘色地瓜是同一個物種，只是栽培成紫色果肉的品種。"),
+          EZ("This matters beyond vocabulary. The three differ in how they taste, how they colour a product and how they are described on an ingredient list. Treating them as interchangeable is the most common reason a formulation does not look or taste the way the brief intended.", "這不只是用詞問題。三者的風味、為產品上色的效果，以及在成分表上的寫法都不一樣。把它們當成可互換的原料，是配方做出來的顏色或味道與需求不符的最常見原因。"),
         ],
       },
       {
-        heading: E("Colour and flavour: what each one gives you"),
+        heading: EZ("Colour and flavour: what each one gives you", "色澤與風味：各自能帶來什麼"),
         body: [
-          E("Ube is the one people picture when they think of a purple dessert: a clean, naturally violet colour and a soft sweetness often described as vanilla-like. It is the reason ube has moved from Filipino kitchens onto cafe and bakery menus worldwide."),
-          E("Taro is milder. Its flesh is typically white to pale, sometimes with a greyish-lilac flecking, and its flavour is subtle and starchy. It is a good ingredient for texture, but it will not deliver a vivid purple on its own. Purple sweet potato can be deeply coloured, but it tastes like a sweet potato, more earthy than ube, and the shade varies by variety."),
-          E("If your brief is a bright, natural violet with a soft, sweet profile, that is the case for ube. If the brief is a mild, creamy base, taro may be the better fit. Say which you want before you ask a supplier for a quote."),
+          EZ("Ube is the one people picture when they think of a purple dessert: a clean, naturally violet colour and a soft sweetness often described as vanilla-like. It is the reason ube has moved from Filipino kitchens onto cafe and bakery menus worldwide.", "一想到紫色甜點，大家腦中浮現的就是 ube：乾淨、天然的紫色，以及常被形容為香草般的柔和甜味。這也是 ube 從菲律賓的廚房走進世界各地咖啡館與烘焙店菜單的原因。"),
+          EZ("Taro is milder. Its flesh is typically white to pale, sometimes with a greyish-lilac flecking, and its flavour is subtle and starchy. It is a good ingredient for texture, but it will not deliver a vivid purple on its own. Purple sweet potato can be deeply coloured, but it tastes like a sweet potato, more earthy than ube, and the shade varies by variety.", "芋頭較為溫和。果肉通常是白色至淡色，有時帶有灰紫色的斑點，風味細緻而偏澱粉感。它很適合用來增添口感，但單靠芋頭無法呈現鮮明的紫色。紫薯的顏色可以很深，但吃起來是地瓜的味道，比 ube 更帶泥土味，色調也會因品種而異。"),
+          EZ("If your brief is a bright, natural violet with a soft, sweet profile, that is the case for ube. If the brief is a mild, creamy base, taro may be the better fit. Say which you want before you ask a supplier for a quote.", "如果你的需求是明亮的天然紫色與柔和的甜味，那就是 ube 的適用情境。如果需求是溫和綿密的基底，芋頭可能更合適。向供應商詢價之前，請先說明你要的是哪一種。"),
         ],
       },
       {
-        heading: E("What to check on the spec"),
+        heading: EZ("Yam, sweet potato, taro: sorting out the names", "山藥、地瓜、芋頭：把名稱釐清"),
         body: [
-          E("Because the common names overlap, the safest control is the botanical name. A specification for ube powder should state Dioscorea alata as the source. If it says only \"purple yam\" or \"purple potato\", ask which plant it is and have the answer written on the document that ships with the batch."),
-          E("Naming differs by language too. In Chinese-language markets ube is written 紫山藥 (purple yam), while 紫薯 refers to purple sweet potato, so a translated spec can quietly change the ingredient. If you source for more than one market, keep the botanical name on every version."),
-          E("The rest is the usual discipline for any powder: approve a sample in your own recipe, compare colour and particle size from lot to lot, and ask for a certificate of analysis for the batch you receive."),
+          EZ("Is ube a sweet potato? No. Is ube a yam? Yes: ube is a true yam, the species Dioscorea alata, which is why it is also sold as purple yam. A true yam belongs to the genus Dioscorea. A sweet potato (Ipomoea batatas) is a different plant altogether, from the morning glory family, and taro (Colocasia esculenta) is a third.", "Ube 是地瓜嗎？不是。Ube 是山藥嗎？是的：ube 是真正的山藥，學名 Dioscorea alata，所以也被稱為紫山藥。真正的山藥屬於薯蕷屬（Dioscorea）。地瓜（Ipomoea batatas）則完全是另一種植物，屬於旋花科，而芋頭（Colocasia esculenta）是第三種。"),
+          EZ("The word \"yam\" adds to the confusion. In North America, orange-fleshed sweet potatoes are often sold as \"yams\", although they are sweet potatoes. A true yam is a different root. So when someone searches for ube vs yam vs sweet potato vs taro, the answer is that ube is the true yam of the group, and the other three names refer to other plants.", "「yam」這個英文字也讓人更困惑。在北美，橘色果肉的地瓜常被賣成「yam」，但它們其實是地瓜。真正的山藥是另一種根莖。所以當有人搜尋 ube vs yam vs sweet potato vs taro 時，答案是：ube 是這幾者之中真正的山藥，其餘三個名稱指的是其他植物。"),
+          EZ("Names differ between languages too. In Chinese-language markets ube is 紫山藥 (also called 大薯), while 紫薯 is purple sweet potato. In Indonesian and Malay, \"ubi\" is a general word for tuber, so a purple \"ubi\" there is not automatically ube. Whatever the language, the botanical name on the specification settles which plant you are buying.", "不同語言的名稱也不同。在中文市場，ube 是紫山藥（也稱大薯），而紫薯指的是紫色的地瓜。在印尼語與馬來語中，「ubi」是塊根類的通稱，因此當地所說的紫色「ubi」不一定就是 ube。無論哪種語言，以規格書上的學名為準，才能確定你買的是哪一種植物。"),
         ],
       },
       {
-        heading: E("How we supply ube, taro and blends"),
+        heading: EZ("What to check on the spec", "規格書要確認什麼"),
         body: [
-          E("We supply all three routes: ube powder, taro powder and blends. Which one is right depends on the application, so we start from your brief (a vivid violet, a mild creamy base or something in between) and recommend the material, then send samples to approve in your own recipe."),
-          E("Our ube powder is milled from mature purple yam (Dioscorea alata). We manage supply at origin in the Philippines and China, offering organic from China and conventional from both, and every batch is screened and documented before it ships with a certificate of analysis and a Verification Record. The specification and application notes are on our ube product page, and the label behind it is Pure Ube Partners, our ube specialist label."),
-          E("For the wider picture, our guides cover what ube powder is and how it is used in bakery, ready-to-drink and ice cream."),
+          EZ("Because the common names overlap, the safest control is the botanical name. A specification for ube powder should state Dioscorea alata as the source. If it says only \"purple yam\" or \"purple potato\", ask which plant it is and have the answer written on the document that ships with the batch.", "由於俗名彼此重疊，最穩妥的把關方式就是學名。Ube 粉的規格書應註明 Dioscorea alata 為來源。如果上面只寫「紫山藥」或「紫色馬鈴薯」，請詢問究竟是哪一種植物，並要求把答案寫在隨批次出貨的文件上。"),
+          EZ("Naming differs by language too. In Chinese-language markets ube is written 紫山藥 (purple yam), while 紫薯 refers to purple sweet potato, so a translated spec can quietly change the ingredient. If you source for more than one market, keep the botanical name on every version.", "不同語言的稱呼也不同。在中文市場，ube 寫作紫山藥，而紫薯指的是紫色的地瓜，因此翻譯過的規格書可能不知不覺就換了原料。如果你要供應多個市場，每個版本都請保留學名。"),
+          EZ("The rest is the usual discipline for any powder: approve a sample in your own recipe, compare colour and particle size from lot to lot, and ask for a certificate of analysis for the batch you receive.", "其餘就是任何粉類原料的標準做法：在自己的配方中核可樣品、逐批比較色澤與粒徑，並要求提供所收批次的分析證明書。"),
+        ],
+      },
+      {
+        heading: EZ("How we supply ube, taro and blends", "我們如何供應 ube、芋頭與混合粉"),
+        body: [
+          EZ("We supply all three routes: ube powder, taro powder and blends. Which one is right depends on the application, so we start from your brief (a vivid violet, a mild creamy base or something in between) and recommend the material, then send samples to approve in your own recipe.", "我們三種都能供應：ube 粉、芋頭粉與混合粉。哪一種合適取決於應用，所以我們從你的需求出發（鮮明的紫色、溫和綿密的基底，或介於兩者之間），推薦合適的原料，再寄送樣品，讓你在自己的配方中確認。"),
+          EZ("Our ube powder is milled from mature purple yam (Dioscorea alata). We manage supply at origin in the Philippines and China, offering organic from China and conventional from both, and every batch is screened and documented before it ships with a certificate of analysis and a Verification Record. The specification and application notes are on our ube product page, and the label behind it is Pure Ube Partners, our ube specialist label.", "我們的 ube 粉以成熟的紫山藥（Dioscorea alata）研磨而成。我們在菲律賓與中國管理原產地供應，有機品來自中國，常規品兩地皆可供應，每個批次在出貨前都經過篩選並附上文件，包含分析證明書與 Verification Record。規格與應用說明請見我們的 ube 產品頁，其背後的品牌是 Pure Ube Partners，也就是我們的 ube 專業品牌。"),
+          EZ("For the wider picture, our guides cover what ube powder is and how it is used in bakery, ready-to-drink and ice cream.", "想了解更完整的內容，我們的指南涵蓋了什麼是 ube 粉，以及它在烘焙、即飲飲品與冰淇淋中的用法。"),
         ],
       },
     ],
     keyFacts: [
-      { label: E("Ube"), value: E("Purple yam, Dioscorea alata") },
-      { label: E("Taro"), value: E("Corm, Colocasia esculenta") },
-      { label: E("Purple sweet potato"), value: E("Ipomoea batatas, purple-fleshed varieties") },
-      { label: E("Ube colour"), value: E("Naturally violet, no artificial dye") },
-      { label: E("Ube flavour"), value: E("Soft, vanilla-like sweetness") },
-      { label: E("Our ube origins"), value: E("Philippines and China") },
-      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+      { label: EZ("Ube", "Ube"), value: EZ("Purple yam, Dioscorea alata", "紫山藥，Dioscorea alata") },
+      { label: EZ("Taro", "芋頭"), value: EZ("Corm, Colocasia esculenta", "球莖，Colocasia esculenta") },
+      { label: EZ("Purple sweet potato", "紫薯"), value: EZ("Ipomoea batatas, purple-fleshed varieties", "Ipomoea batatas，紫色果肉品種") },
+      { label: EZ("Chinese names", "中文名稱"), value: EZ("Ube: 紫山藥 (purple yam), 大薯; purple sweet potato: 紫薯", "Ube：紫山藥、大薯；紫色地瓜：紫薯") },
+      { label: EZ("Ube colour", "Ube 色澤"), value: EZ("Naturally violet, no artificial dye", "天然紫色，不含人工色素") },
+      { label: EZ("Ube flavour", "Ube 風味"), value: EZ("Soft, vanilla-like sweetness", "柔和、香草般的甜味") },
+      { label: EZ("Our ube origins", "我們的 ube 產地"), value: EZ("Philippines and China", "菲律賓與中國") },
+      { label: EZ("Per batch", "每個批次"), value: EZ("Certificate of analysis + Verification Record", "分析證明書 + Verification Record") },
     ],
     tables: [
       {
@@ -1193,24 +1207,40 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     faqs: [
       {
-        q: E("Is ube the same as taro?"),
-        a: E("No. Ube is a purple yam (Dioscorea alata); taro is a different plant, a corm (Colocasia esculenta), with milder flavour and a paler flesh."),
+        q: EZ("Is ube the same as taro?", "Ube 和芋頭一樣嗎？"),
+        a: EZ("No. Ube is a purple yam (Dioscorea alata); taro is a different plant, a corm (Colocasia esculenta), with milder flavour and a paler flesh.", "不一樣。Ube 是紫山藥（Dioscorea alata）；芋頭是另一種植物，屬於球莖（Colocasia esculenta），風味較溫和，果肉也較淡。"),
       },
       {
-        q: E("Is ube the same as purple sweet potato?"),
-        a: E("No. Purple sweet potato is Ipomoea batatas, a sweet potato. Ube is a yam, Dioscorea alata, with a different flavour and a more vivid violet."),
+        q: EZ("Is ube the same as purple sweet potato?", "Ube 和紫薯一樣嗎？"),
+        a: EZ("No. Purple sweet potato is Ipomoea batatas, a sweet potato. Ube is a yam, Dioscorea alata, with a different flavour and a more vivid violet.", "不一樣。紫薯是 Ipomoea batatas，是一種地瓜。Ube 是山藥（Dioscorea alata），風味不同，紫色也更鮮明。"),
       },
       {
-        q: E("Is ube the same as purple yam?"),
-        a: E("Yes. Ube is the Filipino name for the purple yam Dioscorea alata, and \"purple yam powder\" and \"ube powder\" generally refer to the same ingredient. Confirm the botanical name on the spec."),
+        q: EZ("Is ube the same as purple yam?", "Ube 就是紫山藥嗎？"),
+        a: EZ("Yes. Ube is the Filipino name for the purple yam Dioscorea alata, and \"purple yam powder\" and \"ube powder\" generally refer to the same ingredient. Confirm the botanical name on the spec.", "是的。Ube 是菲律賓人對紫山藥 Dioscorea alata 的稱呼，「紫山藥粉」與「ube 粉」通常指的是同一種原料。請在規格書上確認學名。"),
       },
       {
-        q: E("How do I know a supplier is selling real ube?"),
-        a: E("Ask for the botanical name (Dioscorea alata) on the specification and the certificate of analysis, and approve a sample for colour and flavour before ordering."),
+        q: EZ("Is ube a sweet potato?", "Ube 是地瓜嗎？"),
+        a: EZ("No. Ube is a yam (Dioscorea alata). A sweet potato is Ipomoea batatas, a different plant with a different flavour. Purple sweet potato and ube can look alike, but they are not the same ingredient.", "不是。Ube 是山藥（Dioscorea alata）。地瓜是 Ipomoea batatas，是不同的植物，風味也不同。紫薯和 ube 看起來可能相似，但並不是同一種原料。"),
       },
       {
-        q: E("Do you supply taro powder and blends as well as ube?"),
-        a: E("Yes. Alongside ube powder we supply taro powder and blends, and recommend the right one for your application before you order."),
+        q: EZ("Is ube a type of yam?", "Ube 是山藥的一種嗎？"),
+        a: EZ("Yes. Ube is a true yam, the species Dioscorea alata, which is why it is also called purple yam. In North America the word \"yam\" is often used for orange sweet potatoes, which are a different plant.", "是的。Ube 是真正的山藥，物種為 Dioscorea alata，所以才被稱為紫山藥。在北美，「yam」這個字常用來指橘色的地瓜，但那是另一種植物。"),
+      },
+      {
+        q: EZ("What is ube called in Chinese?", "Ube 的中文怎麼說？"),
+        a: EZ("Ube is usually written 紫山藥 (purple yam) or 大薯 in Chinese. The word 紫薯 means purple sweet potato, so a spec translated into Chinese should keep the botanical name Dioscorea alata.", "Ube 在中文裡通常寫作紫山藥或大薯。紫薯一詞指的是紫色地瓜，所以翻譯成中文的規格書應保留學名 Dioscorea alata。"),
+      },
+      {
+        q: EZ("Does ube taste like taro?", "Ube 吃起來像芋頭嗎？"),
+        a: EZ("Not quite. Ube is soft and sweet with a vanilla-like note, while taro is milder and more starchy. Ube also gives a much more vivid violet colour than taro does.", "不太像。Ube 柔和香甜，帶有香草般的氣息，而芋頭較為溫和、澱粉感較重。Ube 帶來的紫色也比芋頭鮮明得多。"),
+      },
+      {
+        q: EZ("How do I know a supplier is selling real ube?", "如何確認供應商賣的是真正的 ube？"),
+        a: EZ("Ask for the botanical name (Dioscorea alata) on the specification and the certificate of analysis, and approve a sample for colour and flavour before ordering.", "請在規格書與分析證明書上要求註明學名（Dioscorea alata），並在下單前核可樣品的色澤與風味。"),
+      },
+      {
+        q: EZ("Do you supply taro powder and blends as well as ube?", "除了 ube，你們也供應芋頭粉與混合粉嗎？"),
+        a: EZ("Yes. Alongside ube powder we supply taro powder and blends, and recommend the right one for your application before you order.", "是的。除了 ube 粉，我們也供應芋頭粉與混合粉，並在你下單前，針對你的應用推薦合適的選擇。"),
       },
     ],
     relatedProducts: ["ube"],
@@ -1302,83 +1332,84 @@ export const STATIC_POSTS: InsightPost[] = [
   {
     slug: "what-does-ube-taste-like-ube-flavor-guide",
     date: "2026-11-09",
+    updated: "2026-12-02",
     author: "Wanjin",
     readingMins: 6,
     hero: "/products/ube.jpg",
-    heroAlt: E("Ube purple yam powder, the ingredient behind real ube flavour"),
-    category: E("Ingredient guide"),
-    authorRole: E("Supply chain & sourcing"),
-    title: E("What does ube taste like? A flavour guide for product developers"),
-    metaTitle: E("What Does Ube Taste Like? Ube Flavor Guide for B2B"),
-    metaDescription: E("Ube tastes soft, sweet and vanilla-like with a coconut note. How its flavour differs from taro and purple sweet potato, and how to build it into drinks, bakery and desserts."),
-    dek: E("\"Ube flavor\" is searched tens of thousands of times a month, yet the word covers very different things. Here is what the ingredient itself tastes like and how to build it into a product."),
-    lede: E("Ube tastes soft and sweet, with a vanilla-like character and a gentle coconut note, and only a mild earthiness underneath. That is the flavour of ube powder made from purple yam (Dioscorea alata). It is quieter than its colour suggests, which is the main thing a product developer needs to plan for."),
+    heroAlt: ED("Ube purple yam powder, the ingredient behind real ube flavour", "Ube-Pulver aus lila Yamswurzel, die Zutat hinter dem echten Ube-Geschmack"),
+    category: ED("Ingredient guide", "Zutaten-Ratgeber"),
+    authorRole: ED("Supply chain & sourcing", "Beschaffung"),
+    title: ED("What does ube taste like? A flavour guide for product developers", "Wie schmeckt Ube? Ein Geschmacksleitfaden für Produktentwickler"),
+    metaTitle: ED("What Does Ube Taste Like? Ube Flavor Guide for B2B", "Wie schmeckt Ube? Ube-Geschmack für B2B erklärt"),
+    metaDescription: ED("Ube tastes soft, sweet and vanilla-like with a coconut note. How its flavour differs from taro and purple sweet potato, and how to build it into drinks, bakery and desserts.", "Ube schmeckt weich, süß und vanilleartig mit einer Kokosnote. Wie sich der Geschmack von Taro und lila Süßkartoffel unterscheidet und wie Sie ihn in Getränken, Backwaren und Desserts aufbauen."),
+    dek: ED("\"Ube flavor\" is searched tens of thousands of times a month, yet the word covers very different things. Here is what the ingredient itself tastes like and how to build it into a product.", "Nach „Ube flavor“ wird jeden Monat zehntausendfach gesucht, doch das Wort steht für sehr Unterschiedliches. Hier steht, wie die Zutat selbst schmeckt und wie Sie den Geschmack in ein Produkt bringen."),
+    lede: ED("Ube tastes soft and sweet, with a vanilla-like character and a gentle coconut note, and only a mild earthiness underneath. That is the flavour of ube powder made from purple yam (Dioscorea alata). It is quieter than its colour suggests, which is the main thing a product developer needs to plan for.", "Ube schmeckt weich und süß, mit einem vanilleartigen Charakter und einer sanften Kokosnote, darunter nur eine milde Erdigkeit. Das ist der Geschmack von Ube-Pulver aus lila Yamswurzel (Dioscorea alata). Er ist leiser, als seine Farbe vermuten lässt, und genau darauf muss sich ein Produktentwickler einstellen."),
     sections: [
       {
-        heading: E("What ube tastes like"),
+        heading: ED("What ube tastes like", "Wie Ube schmeckt"),
         body: [
-          E("The usual description is a soft, rounded sweetness with vanilla-like and nutty tones, sometimes compared to coconut, and a faint earthy base that reminds people it is a root. It is not sharp, fruity or bitter, which is why it sits comfortably in milk-based drinks, custards and baked goods."),
-          E("Interest in the flavour is large. In US search data, \"ube flavor\" draws roughly 27,000 searches a month, \"what does ube taste like\" roughly 14,800 and \"ube extract\" roughly 9,900 (Google Ads keyword data, United States). Many of those people have only met ube as a colour or as a menu name, so a product that tastes the way the name promises has an advantage."),
+          ED("The usual description is a soft, rounded sweetness with vanilla-like and nutty tones, sometimes compared to coconut, and a faint earthy base that reminds people it is a root. It is not sharp, fruity or bitter, which is why it sits comfortably in milk-based drinks, custards and baked goods.", "Üblicherweise beschrieben wird eine weiche, runde Süße mit vanilleartigen und nussigen Tönen, manchmal mit Kokosnuss verglichen, und eine feine erdige Basis, die daran erinnert, dass es eine Wurzel ist. Ube schmeckt nicht scharf, fruchtig oder bitter, weshalb er sich gut in Milchgetränken, Cremes und Backwaren einfügt."),
+          ED("Interest in the flavour is large. In US search data, \"ube flavor\" draws roughly 27,000 searches a month, \"what does ube taste like\" roughly 14,800 and \"ube extract\" roughly 9,900 (Google Ads keyword data, United States). Many of those people have only met ube as a colour or as a menu name, so a product that tastes the way the name promises has an advantage.", "Das Interesse am Geschmack ist groß. In den USA suchen laut Google-Ads-Keyworddaten rund 27.000 Menschen pro Monat nach „ube flavor“ und rund 14.800 nach „what does ube taste like“; in Deutschland sind es rund 880 für „Ube Geschmack“. Viele von ihnen kennen Ube bisher nur als Farbe oder als Namen auf der Speisekarte, deshalb hat ein Produkt, das so schmeckt, wie der Name verspricht, einen Vorteil."),
         ],
       },
       {
-        heading: E("Ube flavour is not one thing"),
+        heading: ED("Ube flavour is not one thing", "Ube-Geschmack ist nicht einheitlich"),
         body: [
-          E("\"Ube flavored\" on a label can mean different things. Some products rely on added flavourings and colours to imitate the idea of ube; others get colour and flavour from the purple yam itself. If your brief is a product that tastes and looks like ube because it contains ube, the specification should name the ingredient, purple yam (Dioscorea alata), and say what form it comes in."),
-          E("We supply ube as a powder milled from the yam. It is a food ingredient with a documented origin, not a flavouring, and the flavour you get depends on how much you use and what you pair it with."),
+          ED("\"Ube flavored\" on a label can mean different things. Some products rely on added flavourings and colours to imitate the idea of ube; others get colour and flavour from the purple yam itself. If your brief is a product that tastes and looks like ube because it contains ube, the specification should name the ingredient, purple yam (Dioscorea alata), and say what form it comes in.", "„Mit Ube-Geschmack“ kann auf einem Etikett Unterschiedliches bedeuten. Manche Produkte verlassen sich auf zugesetzte Aromen und Farbstoffe, um die Idee von Ube nachzuahmen; andere beziehen Farbe und Geschmack aus der lila Yamswurzel selbst. Wenn Ihr Briefing ein Produkt verlangt, das nach Ube schmeckt und aussieht, weil es Ube enthält, sollte die Spezifikation die Zutat nennen, lila Yamswurzel (Dioscorea alata), und angeben, in welcher Form sie geliefert wird."),
+          ED("We supply ube as a powder milled from the yam. It is a food ingredient with a documented origin, not a flavouring, and the flavour you get depends on how much you use and what you pair it with.", "Wir liefern Ube als Pulver, das aus der Yamswurzel gemahlen wird. Es ist eine Lebensmittelzutat mit dokumentierter Herkunft und kein Aroma, und der Geschmack, den Sie erhalten, hängt davon ab, wie viel Sie verwenden und womit Sie ihn kombinieren."),
         ],
       },
       {
-        heading: E("Ube compared with taro and purple sweet potato"),
+        heading: ED("Ube compared with taro and purple sweet potato", "Ube im Vergleich mit Taro und lila Süßkartoffel"),
         body: [
-          E("The three are often confused, and they taste different. Ube is the sweetest and most vanilla-like of the three. Taro is milder and more starchy, with a subtle nutty flavour. Purple sweet potato tastes like a sweet potato, more earthy and less vanilla-like than ube, and its colour varies by variety."),
-          E("None of this makes one better. It means the right choice follows the brief: a sweet, vanilla-leaning purple points to ube, a mild creamy base can point to taro, and some applications suit a blend. Tell us what you are making and we will recommend the material."),
+          ED("The three are often confused, and they taste different. Ube is the sweetest and most vanilla-like of the three. Taro is milder and more starchy, with a subtle nutty flavour. Purple sweet potato tastes like a sweet potato, more earthy and less vanilla-like than ube, and its colour varies by variety.", "Die drei werden oft verwechselt, und sie schmecken unterschiedlich. Ube ist von den dreien am süßesten und am vanilleartigsten. Taro ist milder und stärkehaltiger, mit einem feinen nussigen Geschmack. Lila Süßkartoffel schmeckt wie eine Süßkartoffel, erdiger und weniger vanilleartig als Ube, und ihre Farbe variiert je nach Sorte."),
+          ED("None of this makes one better. It means the right choice follows the brief: a sweet, vanilla-leaning purple points to ube, a mild creamy base can point to taro, and some applications suit a blend. Tell us what you are making and we will recommend the material.", "Nichts davon macht eine Zutat besser. Es bedeutet, dass die richtige Wahl dem Briefing folgt: Ein süßes, vanillebetontes Violett spricht für Ube, eine milde cremige Basis kann für Taro sprechen, und manche Anwendungen eignen sich für eine Mischung. Sagen Sie uns, was Sie herstellen, und wir empfehlen das passende Material."),
         ],
       },
       {
-        heading: E("Building the flavour into a product"),
+        heading: ED("Building the flavour into a product", "Den Geschmack in ein Produkt einbauen"),
         body: [
-          E("Plan for the fact that colour and flavour do not scale together. A little ube powder can make a product look strongly purple while the taste stays mild, so judge flavour by tasting, not by colour. Build the recipe around the powder first, and add sweetener last, because ube already brings its own sweetness."),
-          E("Ube pairs naturally with milk, coconut and vanilla, and those partners lift the flavour rather than cover it. Natural colour can shift with acidity, so test in the exact base, whether that is dairy, a plant milk, a batter or a filling, and check how both colour and flavour hold after heat, freezing or storage."),
+          ED("Plan for the fact that colour and flavour do not scale together. A little ube powder can make a product look strongly purple while the taste stays mild, so judge flavour by tasting, not by colour. Build the recipe around the powder first, and add sweetener last, because ube already brings its own sweetness.", "Planen Sie ein, dass Farbe und Geschmack nicht gemeinsam skalieren. Wenig Ube-Pulver kann ein Produkt stark violett aussehen lassen, während der Geschmack mild bleibt, beurteilen Sie den Geschmack deshalb durch Probieren und nicht nach der Farbe. Bauen Sie das Rezept zuerst um das Pulver auf und fügen Sie den Süßstoff zuletzt hinzu, denn Ube bringt seine eigene Süße mit."),
+          ED("Ube pairs naturally with milk, coconut and vanilla, and those partners lift the flavour rather than cover it. Natural colour can shift with acidity, so test in the exact base, whether that is dairy, a plant milk, a batter or a filling, and check how both colour and flavour hold after heat, freezing or storage.", "Ube passt von Natur aus zu Milch, Kokos und Vanille, und diese Partner heben den Geschmack hervor, statt ihn zu überdecken. Die natürliche Farbe kann sich mit der Säure verändern, testen Sie deshalb in der genauen Basis, ob Milchprodukt, Pflanzendrink, Teig oder Füllung, und prüfen Sie, wie Farbe und Geschmack nach Hitze, Einfrieren oder Lagerung halten."),
         ],
       },
       {
-        heading: E("What to specify when you source"),
+        heading: ED("What to specify when you source", "Was Sie beim Einkauf festlegen sollten"),
         body: [
-          E("Ask for the botanical name (Dioscorea alata), the origin, and a certificate of analysis for each batch, then approve a sample in your own recipe before you scale. We manage supply at origin in the Philippines and China, with organic from China and conventional from both, and every batch ships with a certificate of analysis and a Verification Record."),
-          E("The powder is on our ube product page, and the label behind it is Pure Ube Partners. For lattes, see our guide on formulating an ube latte for cafe menus, and for the botanical differences, our guide to ube, taro and purple sweet potato."),
+          ED("Ask for the botanical name (Dioscorea alata), the origin, and a certificate of analysis for each batch, then approve a sample in your own recipe before you scale. We manage supply at origin in the Philippines and China, with organic from China and conventional from both, and every batch ships with a certificate of analysis and a Verification Record.", "Fordern Sie den botanischen Namen (Dioscorea alata), die Herkunft und ein Analysezertifikat für jede Charge an und geben Sie ein Muster in Ihrem eigenen Rezept frei, bevor Sie hochskalieren. Wir steuern die Versorgung im Ursprung auf den Philippinen und in China, mit Bio aus China und konventioneller Ware aus beiden Ländern, und jede Charge wird mit Analysezertifikat und Verification Record geliefert."),
+          ED("The powder is on our ube product page, and the label behind it is Pure Ube Partners. For lattes, see our guide on formulating an ube latte for cafe menus, and for the botanical differences, our guide to ube, taro and purple sweet potato.", "Das Pulver finden Sie auf unserer Ube-Produktseite, und die Marke dahinter ist Pure Ube Partners. Für Lattes lesen Sie unseren Leitfaden zur Entwicklung eines Ube Latte für Café-Karten, und zu den botanischen Unterschieden unseren Leitfaden zu Ube, Taro und lila Süßkartoffel."),
         ],
       },
     ],
     keyFacts: [
-      { label: E("Flavour"), value: E("Soft, sweet, vanilla-like, mild coconut note") },
-      { label: E("Source"), value: E("Purple yam, Dioscorea alata") },
-      { label: E("Colour"), value: E("Naturally violet, no artificial dye") },
-      { label: E("Caffeine"), value: E("Caffeine-free") },
-      { label: E("Pairs with"), value: E("Milk, coconut, vanilla") },
-      { label: E("Origins"), value: E("Philippines and China") },
-      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+      { label: ED("Flavour", "Geschmack"), value: ED("Soft, sweet, vanilla-like, mild coconut note", "Weich, süß, vanilleartig, milde Kokosnote") },
+      { label: ED("Source", "Quelle"), value: ED("Purple yam, Dioscorea alata", "Lila Yamswurzel, Dioscorea alata") },
+      { label: ED("Colour", "Farbe"), value: ED("Naturally violet, no artificial dye", "Natürlich violett, ohne künstlichen Farbstoff") },
+      { label: ED("Caffeine", "Koffein"), value: ED("Caffeine-free", "Koffeinfrei") },
+      { label: ED("Pairs with", "Passt zu"), value: ED("Milk, coconut, vanilla", "Milch, Kokos, Vanille") },
+      { label: ED("Origins", "Herkunft"), value: ED("Philippines and China", "Philippinen und China") },
+      { label: ED("Per batch", "Pro Charge"), value: ED("Certificate of analysis + Verification Record", "Analysezertifikat + Verification Record") },
     ],
     faqs: [
       {
-        q: E("What does ube taste like?"),
-        a: E("Ube tastes soft and sweet with a vanilla-like character, a gentle coconut note and a mild earthy base. It is quieter than its vivid purple colour suggests."),
+        q: ED("What does ube taste like?", "Wie schmeckt Ube?"),
+        a: ED("Ube tastes soft and sweet with a vanilla-like character, a gentle coconut note and a mild earthy base. It is quieter than its vivid purple colour suggests.", "Ube schmeckt weich und süß, mit vanilleartigem Charakter, einer sanften Kokosnote und einer milden erdigen Basis. Er ist leiser, als seine lebhafte violette Farbe vermuten lässt."),
       },
       {
-        q: E("Does ube taste like taro?"),
-        a: E("No. Ube is sweeter and more vanilla-like; taro is milder, more starchy and subtly nutty. They are different plants."),
+        q: ED("Does ube taste like taro?", "Schmeckt Ube wie Taro?"),
+        a: ED("No. Ube is sweeter and more vanilla-like; taro is milder, more starchy and subtly nutty. They are different plants.", "Nein. Ube ist süßer und vanilleartiger; Taro ist milder, stärkehaltiger und fein nussig. Es sind unterschiedliche Pflanzen."),
       },
       {
-        q: E("Does ube taste like purple sweet potato?"),
-        a: E("Not quite. Purple sweet potato tastes like a sweet potato, more earthy; ube is a yam with a softer, more vanilla-like sweetness."),
+        q: ED("Does ube taste like purple sweet potato?", "Schmeckt Ube wie lila Süßkartoffel?"),
+        a: ED("Not quite. Purple sweet potato tastes like a sweet potato, more earthy; ube is a yam with a softer, more vanilla-like sweetness.", "Nicht ganz. Lila Süßkartoffel schmeckt wie eine Süßkartoffel, erdiger; Ube ist eine Yamswurzel mit einer weicheren, vanilleartigeren Süße."),
       },
       {
-        q: E("Is ube powder the same as ube flavoring?"),
-        a: E("No. Ube powder is milled from the purple yam itself and gives colour and flavour as a food ingredient. Flavourings are a different product type, so check what a label or spec actually lists."),
+        q: ED("Is ube powder the same as ube flavoring?", "Ist Ube-Pulver dasselbe wie Ube-Aroma?"),
+        a: ED("No. Ube powder is milled from the purple yam itself and gives colour and flavour as a food ingredient. Flavourings are a different product type, so check what a label or spec actually lists.", "Nein. Ube-Pulver wird aus der lila Yamswurzel selbst gemahlen und liefert als Lebensmittelzutat Farbe und Geschmack. Aromen sind eine andere Produktart, prüfen Sie deshalb, was ein Etikett oder eine Spezifikation tatsächlich aufführt."),
       },
       {
-        q: E("Which material is right for my product?"),
-        a: E("It depends on the application. We supply ube, taro and blends, so tell us what you are making and we recommend the right material."),
+        q: ED("Which material is right for my product?", "Welches Material passt zu meinem Produkt?"),
+        a: ED("It depends on the application. We supply ube, taro and blends, so tell us what you are making and we recommend the right material.", "Das hängt von der Anwendung ab. Wir liefern Ube, Taro und Mischungen. Sagen Sie uns, was Sie herstellen, und wir empfehlen das passende Material."),
       },
     ],
     relatedProducts: ["ube"],
@@ -1550,6 +1581,268 @@ export const STATIC_POSTS: InsightPost[] = [
       },
     ],
     relatedProducts: ["ube"],
+  },
+  {
+    slug: "ube-powder-natural-purple-colour-clean-label",
+    date: "2026-11-23",
+    author: "Fannie",
+    readingMins: 6,
+    hero: "/products/ube.jpg",
+    heroAlt: E("Ube purple yam powder, milled to a naturally violet colour"),
+    category: E("Formulation"),
+    authorRole: E("Sourcing"),
+    title: E("Ube powder as a natural purple colour: what to specify and test"),
+    metaTitle: E("Ube Powder as a Natural Purple Colour: Spec & Test Guide"),
+    metaDescription: E("Using ube powder as a natural purple colour? What to specify, how pH, heat and light change the shade, and how to test colour in your own product."),
+    dek: E("A natural purple is easy to ask for and harder to hold in a real product. This is what a formulator should specify, and test, before ube goes into production."),
+    lede: E("Ube powder gives food and drinks a natural violet colour because it is milled from purple yam (Dioscorea alata), not coloured with a dye. To use it as a purple colour, specify the botanical name and a colour you have approved on a sample, then test the shade in your own recipe, because pH, heat, light and the other ingredients all change how purple it looks."),
+    sections: [
+      {
+        heading: E("Where the colour comes from"),
+        body: [
+          E("The violet of ube is part of the tuber itself. It comes from natural pigments in the purple yam, which is why ube powder can colour a drink or a dessert without an artificial dye on the label. Good powder is milled from mature yam, dried and screened so that colour and particle size stay consistent from lot to lot."),
+          E("Interest in a natural purple is real but specific. In US search data, \"natural purple food coloring\" and \"natural purple food dye\" each draw roughly 320 searches a month, \"natural food coloring powder\" roughly 480 and \"ube color\" roughly 720 (Google Ads keyword data, United States). The people behind those searches are product developers who want a purple that fits a clean ingredient list."),
+        ],
+      },
+      {
+        heading: E("Ube powder is an ingredient, not an isolated colour"),
+        body: [
+          E("This is the first thing to settle. Ube powder is a milled food, so it brings more than colour: a soft, vanilla-like sweetness, some body and starch, and a particle that has to disperse in your base. That suits products where ube should be tasted and seen, such as lattes, ice cream, bakery and fillings."),
+          E("If a brief only needs a faint purple tint with no flavour, a concentrated colourant behaves differently from a powder. Decide which you need before you compare suppliers, and say so in the brief. Our guide to how ube powder is used in bakery, drinks and ice cream shows where the flavour is an advantage."),
+        ],
+      },
+      {
+        heading: E("What changes the shade in your product"),
+        body: [
+          E("Purple pigments of this kind react to their surroundings, so the same powder can look different in two products. The main factors are worth testing one by one:"),
+          E("pH. Acidity pushes the colour towards red or pink, and an alkaline base can push it towards blue or grey-green. Baking soda, some mineral-rich water and acidic fruit layers are common reasons a batch drifts."),
+          E("Heat and time. Long baking, hot filling and pasteurisation can fade or dull the colour. Compare the shade before and after your real process, not only at the mixing stage."),
+          E("Light and storage. Light and warm storage can change a finished product over its shelf life, so keep a retained sample and look at it again after the period you plan to sell."),
+          E("The rest of the recipe. Milk, plant-based drinks, fat, sugar and other powders all change the background colour. A cup of ube latte looks different from the same powder in a bakery batter."),
+        ],
+      },
+      {
+        heading: E("What to specify and ask for"),
+        body: [
+          E("Because colour is the point, write it down. State the botanical name, Dioscorea alata, so you know which plant you are buying, and read our guide to ube vs taro vs purple sweet potato if a spec says only \"purple yam\" or \"purple potato\". Then agree three things in writing: the form and fineness of the powder, the grade (organic or conventional), and a colour reference approved on a sample lot that later lots are compared against."),
+          E("Ask which documents come with each batch. For our ube powder every batch is screened and documented before it ships, with a certificate of analysis and a Verification Record. Our buyer's checklist for ube powder lists the rest of what to ask."),
+        ],
+      },
+      {
+        heading: E("How to test colour in your own product"),
+        body: [
+          E("Start with a sample, not a quote. Make your actual recipe, at your actual pH and process, with the sample powder, and judge it the way your customer will see it: in the cup, on the slice, in the pack."),
+          E("Then stress it. Run the full heat step, check the shade again after the shelf life you plan, and compare two or three lots side by side so you know how much lot-to-lot variation your recipe tolerates. Keep a physical retained sample for each approved lot. If the shade drifts, adjust the dose or the recipe pH first, and talk to us about the application: we can recommend the right material and tell you what we know about how it behaves."),
+        ],
+      },
+      {
+        heading: E("Labelling and market notes"),
+        body: [
+          E("How a purple ingredient is declared, and whether it is treated as a food ingredient or as a colour, depends on the market and on how you use it. Check this with your regulatory contact for each country you sell in. We can send the batch documentation that supports that conversation."),
+          E("We manage supply at origin in the Philippines and China. Organic ube comes from China, and conventional ube is available from both origins. The specification and application notes are on our ube product page, and the specialist label behind it is Pure Ube Partners."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Colour source"), value: E("Purple yam (Dioscorea alata), no artificial dye") },
+      { label: E("Form"), value: E("Fine violet powder") },
+      { label: E("Origin"), value: E("Philippines and China") },
+      { label: E("Grades"), value: E("Organic (China) and conventional (both origins)") },
+      { label: E("Packaging"), value: E("1 kg (2.2 lb) foil to 25 kg (55 lb) carton to full container") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("Can ube powder be used as a natural purple food colouring?"),
+        a: E("Yes, ube powder gives a natural violet colour because it is milled from purple yam. It is a food ingredient, so it also adds flavour and body. Test the shade in your own recipe, because pH, heat and light affect it."),
+      },
+      {
+        q: E("Why does an ube product turn blue or grey?"),
+        a: E("The pigments in ube respond to pH. An alkaline base, for example from baking soda, can shift the colour towards blue or grey-green, while acidity pushes it towards red or pink. Check the pH of your recipe."),
+      },
+      {
+        q: E("Is ube powder the same as a purple colourant?"),
+        a: E("No. Ube powder is a milled food, so it brings flavour, sweetness and some body along with colour. A concentrated colourant behaves differently. Choose based on whether you want ube character or only a tint."),
+      },
+      {
+        q: E("What should I specify for colour on an ube powder?"),
+        a: E("The botanical name (Dioscorea alata), form and fineness, grade, and a colour reference approved on a sample lot that later lots are compared against, plus the documents that ship with each batch."),
+      },
+      {
+        q: E("Can I test ube powder before ordering in bulk?"),
+        a: E("Yes. We send samples first so you can approve colour, flavour and mixing behaviour in your own recipe before you commit to volume."),
+      },
+    ],
+    relatedProducts: ["ube"],
+  },
+  {
+    slug: "ube-halaya-to-scale-ube-powder-dessert-production",
+    date: "2026-11-26",
+    author: "Wanjin",
+    readingMins: 6,
+    hero: "/products/ube.jpg",
+    heroAlt: E("Ube purple yam powder, milled to a naturally violet colour"),
+    category: E("Formulation"),
+    authorRole: E("Supply chain & sourcing"),
+    title: E("From ube halaya to scale: using ube powder in commercial dessert production"),
+    metaTitle: E("Ube Halaya at Scale: Using Ube Powder in Production"),
+    metaDescription: E("How to move ube halaya from a kitchen recipe to commercial production with ube powder: pilot batches, texture, colour, fillings and what to ask a supplier."),
+    dek: E("Halaya is easy to make in a kitchen and harder to repeat in a factory. This is how producers move from fresh tuber to a consistent powder-based process."),
+    lede: E("To make ube halaya at commercial scale, many producers work from ube powder instead of fresh tuber, because powder gives a consistent colour, a stable raw material and predictable dosing. The method stays close to the traditional one (cook the ube with milk, sugar and fat), but you set the powder-to-liquid ratio in pilot batches, control water and cooking time, and approve colour and texture lot by lot."),
+    sections: [
+      {
+        heading: E("What halaya is, and why it is hard to scale from fresh"),
+        body: [
+          E("Ube halaya is a Filipino dessert jam, traditionally made by cooking mashed ube with milk, sugar and butter until it is thick and glossy. It is both a dessert in its own right and a base for ice cream, cakes, fillings and sweets. Interest is large: in US search data, \"ube halaya\" draws roughly 49,500 searches a month and \"ube halaya recipe\" roughly 18,100 (Google Ads keyword data, United States), though most of those searches come from home cooks rather than manufacturers."),
+          E("A home kitchen can absorb the variation of fresh tuber. A production line cannot. Fresh ube can differ from lot to lot in moisture, colour and sweetness, and it has to be peeled, boiled and mashed before it is even in the pot. Each of those steps adds labour, waste and variation, and each makes the finished halaya harder to repeat."),
+        ],
+      },
+      {
+        heading: E("What changes when you work from powder"),
+        body: [
+          E("Ube powder is milled from dried purple yam (Dioscorea alata), so the raw material arrives dry, fine and consistent. The work moves from preparing a tuber to hydrating a powder: you combine the powder with liquid, bring it to temperature and cook it out until the texture is right."),
+          E("Three points deserve attention. First, dispersion: sift the powder and add it to the liquid in a controlled way so it does not lump. Second, water: the ratio of powder to liquid sets the final texture and solids, so fix it in your pilot batches and weigh it on every run. Third, heat and time: the starch in the powder thickens as it cooks, so cooking time and stirring affect body and gloss. Ube powder is a food ingredient, not an isolated colour, so it also contributes flavour and body to the halaya."),
+        ],
+      },
+      {
+        heading: E("A pilot batch checklist"),
+        body: [
+          E("Before you scale, run small batches that answer the questions production will ask:"),
+          E("Ratio. Test two or three powder-to-liquid ratios and write down the texture each gives when hot, at fill temperature and after cooling."),
+          E("Colour. Agree a colour reference on an approved sample lot and compare later batches against it. pH, heat and light all change the shade, so check the colour after the full cooking and filling process, not only in the pot."),
+          E("Texture over time. Look at the halaya after storage in your actual pack, because starch-based textures can change as the product sets."),
+          E("Application fit. Test the halaya in the product it is going into, whether that is a filling, a swirl or a spread, and bake or freeze it if the product will be baked or frozen."),
+        ],
+      },
+      {
+        heading: E("Beyond halaya: where the same base goes"),
+        body: [
+          E("Once the halaya works, it opens several applications for dessert and bakery producers: fillings for pastries, buns and viennoiserie, layers for cheesecake and cakes, swirls for ice cream and gelato, and centres for confectionery. Each has its own demands on texture and bake or freeze stability, so run the application test for every use rather than assuming one recipe fits all."),
+          E("Our guides cover the wider range of uses, from bakery, ready-to-drink and ice cream to the flavour of ube and how to hold its colour."),
+        ],
+      },
+      {
+        heading: E("What to specify and ask your supplier"),
+        body: [
+          E("Write down the botanical name, Dioscorea alata, so you know which plant you are buying, then agree the fineness of the powder, the grade (organic or conventional) and a colour reference. Ask which documents come with each batch and approve a sample in your own process before ordering volume."),
+          E("We manage supply at origin in the Philippines and China. Organic ube comes from China, and conventional ube is available from both origins. Packaging runs from 1 kg (2.2 lb) foil bags to 25 kg (55 lb) cartons and full containers, and every batch is screened and documented before it ships, with a certificate of analysis and a Verification Record. The specification and application notes are on our ube product page."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Source"), value: E("Purple yam (Dioscorea alata)") },
+      { label: E("Form"), value: E("Fine violet powder") },
+      { label: E("Origin"), value: E("Philippines and China") },
+      { label: E("Grades"), value: E("Organic (China) and conventional (both origins)") },
+      { label: E("Packaging"), value: E("1 kg (2.2 lb) foil to 25 kg (55 lb) carton to full container") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("What is ube halaya?"),
+        a: E("Ube halaya is a Filipino dessert jam, traditionally made by cooking mashed ube with milk, sugar and butter until thick and glossy. It is eaten on its own and used in cakes, ice cream, fillings and sweets."),
+      },
+      {
+        q: E("Can you make ube halaya from ube powder?"),
+        a: E("Yes. Producers can combine ube powder with liquid, sugar and fat and cook it out to the right texture. Set the powder-to-liquid ratio in pilot batches, because it decides the final texture."),
+      },
+      {
+        q: E("Why use ube powder instead of fresh ube at scale?"),
+        a: E("Powder arrives dry, fine and consistent, so you avoid peeling, boiling and mashing and the lot-to-lot variation of fresh tuber. It also makes dosing and colour easier to control."),
+      },
+      {
+        q: E("How do I keep the colour of ube halaya stable?"),
+        a: E("Agree a colour reference on an approved sample lot and check each batch against it. pH, heat and light change the shade, so test the colour after your full process and over the shelf life."),
+      },
+      {
+        q: E("Can I test ube powder before ordering in bulk?"),
+        a: E("Yes. We send samples first so you can approve colour, flavour and mixing behaviour in your own recipe before you commit to volume."),
+      },
+    ],
+    relatedProducts: ["ube"],
+  },
+  {
+    slug: "hibiscus-powder-beverages-acidity-colour-formulation",
+    date: "2026-11-30",
+    author: "Wanjin",
+    readingMins: 6,
+    hero: "/products/hibiscus.webp",
+    heroAlt: E("Hibiscus powder, milled to a consistent deep red"),
+    category: E("Formulation"),
+    authorRole: E("Supply chain & sourcing"),
+    title: E("Hibiscus powder for beverages: acidity, colour and how to formulate"),
+    metaTitle: E("Hibiscus Powder for Beverages: Acidity & Colour Guide"),
+    metaDescription: E("Formulating with hibiscus powder? How its tartness and ruby colour behave in teas, RTD drinks and syrups, and what to specify when you buy it in bulk."),
+    dek: E("Hibiscus gives a drink a deep red colour and a bright tartness. Both depend on the recipe around them, which is why it pays to formulate with the acidity in mind."),
+    lede: E("Hibiscus powder is milled from the dried calyx of Hibiscus sabdariffa and gives beverages a deep ruby colour and a bright, cranberry-like tartness, with no caffeine. To formulate with it, balance the tartness with sweetness or fruit, measure the pH of your recipe because it changes the shade of red, and test the colour and any separation over your shelf life before you scale."),
+    sections: [
+      {
+        heading: E("What hibiscus powder is"),
+        body: [
+          E("Hibiscus powder is made from the calyx, the deep red outer part of the flower, of Hibiscus sabdariffa. The calyces are grown in the sun, dried and milled to a fine powder. The plant is also known as roselle, and the botanical name matters on a specification because several other plants share the name hibiscus."),
+          E("The flavour is tart and fruity, often compared to cranberry, and the colour is a deep red. Our hibiscus is caffeine-free, which makes it an easy addition to drinks aimed at any time of day."),
+        ],
+      },
+      {
+        heading: E("Acidity: the thing to design around"),
+        body: [
+          E("Tartness is the signature of hibiscus and the first formulation decision. Left alone it can be sharp, so most recipes balance it with sweetness, with fruit such as apple, pear, berry or citrus, or with warm spices and ginger."),
+          E("Acidity also affects how a drink behaves. In milk-based or plant-based drinks, an acidic ingredient can cause separation, so test hibiscus with the milk you intend to use rather than assuming it will blend like a neutral powder. In clear drinks, a powder made from the whole calyx will leave some fine particles, so decide early whether you want a cloudy or a filtered drink."),
+        ],
+      },
+      {
+        heading: E("Colour: a natural red that follows the pH"),
+        body: [
+          E("The red of hibiscus is a natural pigment, which is why it is used as a natural red colour in drinks and foods. Pigments of this kind respond to pH: a more acidic recipe tends to look brighter red, while a less acidic one drifts towards purple or a duller tone."),
+          E("Light and heat also change the shade over time. Measure the pH of your recipe, keep a retained sample of each approved batch and look at it again after the shelf life you plan to sell, in the pack your customer will see."),
+        ],
+      },
+      {
+        heading: E("Where hibiscus powder works"),
+        body: [
+          E("The range of uses is wide. Teas and infusions, including iced and cold-brewed drinks, are the classic home. RTD and functional drinks use it for both flavour and colour. Syrups and cordials give a concentrated base for bars and cafes. In bakery and confectionery it works in fillings, glazes and decorations, and in yoghurt and desserts it adds tartness and a red tone."),
+          E("Because the same powder serves colour and flavour, it fits recipes where a fruity tartness is wanted alongside a natural red. Where only colour is needed, the tartness is part of the trade-off, so test the dose."),
+        ],
+      },
+      {
+        heading: E("What to specify and ask your supplier"),
+        body: [
+          E("Write down the botanical name, Hibiscus sabdariffa calyx, the form and fineness of the powder, the origin and a colour reference approved on a sample lot that later lots are compared against. Ask which documents ship with each batch and approve a sample in your own recipe, with your pH and your process, before ordering volume."),
+          E("We manage supply at origin, sourcing sun-grown calyces principally from Egypt, with an East-China lane for volume. Every batch is milled to a consistent powder, screened and documented before it ships, with a certificate of analysis and a Verification Record. Packaging runs from 1 kg (2.2 lb) foil bags to 25 kg (55 lb) cartons and full containers. The specification and application notes are on our hibiscus product page."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Source"), value: E("Hibiscus sabdariffa calyx") },
+      { label: E("Form"), value: E("Deep red powder") },
+      { label: E("Origin"), value: E("Egypt and East China") },
+      { label: E("Caffeine"), value: E("Caffeine-free") },
+      { label: E("Packaging"), value: E("1 kg (2.2 lb) foil to 25 kg (55 lb) carton to full container") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("What is hibiscus powder?"),
+        a: E("Hibiscus powder is the dried calyx of Hibiscus sabdariffa, milled to a fine powder. It gives drinks and foods a deep red colour and a tart, cranberry-like flavour."),
+      },
+      {
+        q: E("Does hibiscus powder contain caffeine?"),
+        a: E("No. Hibiscus is caffeine-free, so it suits drinks for any time of day."),
+      },
+      {
+        q: E("Why does the colour of hibiscus change in my drink?"),
+        a: E("The red pigment responds to pH. A more acidic recipe tends to look brighter red, a less acidic one can drift towards purple or a duller tone. Light and heat also change the shade over time, so measure pH and test over the shelf life."),
+      },
+      {
+        q: E("Can I use hibiscus powder in milk-based drinks?"),
+        a: E("It can be done, but the acidity can cause separation, so test it with the exact milk or plant-based drink you plan to use before you scale."),
+      },
+      {
+        q: E("Where does your hibiscus come from?"),
+        a: E("We source sun-grown calyces principally from Egypt, with an East-China lane for volume. Every batch is screened and documented before it ships."),
+      },
+    ],
+    relatedProducts: ["hibiscus"],
   },
 ];
 
