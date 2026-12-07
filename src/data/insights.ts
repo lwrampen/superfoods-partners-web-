@@ -1870,6 +1870,89 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["hibiscus"],
   },
+  {
+    slug: "lions-mane-powder-fruiting-body-vs-mycelium-what-to-specify",
+    date: "2026-12-07",
+    author: "Wanjin",
+    readingMins: 6,
+    hero: "/products/lionsmane.jpg",
+    heroAlt: E("Lion's mane mushroom powder, fruiting body, off-white to tan"),
+    category: E("Buyer's guide"),
+    authorRole: E("Supply chain & sourcing"),
+    title: E("Lion's mane powder for brands: fruiting body vs mycelium and what to specify"),
+    metaTitle: E("Lion's Mane Powder: Fruiting Body vs Mycelium Guide"),
+    metaDescription: E("Buying lion's mane powder? Fruiting body vs mycelium, powder vs extract, which tests to ask for, and what to specify for capsules, coffee and gummies."),
+    dek: E("Two bags labelled lion's mane powder can hold very different material. This is how to tell them apart on paper before you formulate."),
+    lede: E("Lion's mane powder is the dried, milled mushroom Hericium erinaceus, and the first thing to specify is which part of it the powder is made from. A fruiting-body powder is milled from the mushroom itself, while a mycelium-on-grain product is grown on a grain substrate. Ask for the part used, the botanical name, the form, the tests run on each batch and the documents that ship with it, and approve a sample in your own format before you order volume."),
+    sections: [
+      {
+        heading: E("What lion's mane powder is"),
+        body: [
+          E("Lion's mane is a mushroom, Hericium erinaceus, with a shaggy white appearance. For ingredient use it is dried and milled into a powder that ranges from off-white to tan. Brands ask for it by name, and the search volume reflects it: in US data, \"lion's mane mushroom powder\" draws roughly 5,400 searches a month and \"lion's mane powder\" roughly 4,400 (Google Ads keyword data, United States)."),
+          E("The powder is used in capsules and tablets, powders and stick packs, functional coffee and lattes, gummies and functional foods. Because the same name covers different materials, the specification matters more than the label."),
+        ],
+      },
+      {
+        heading: E("Fruiting body or mycelium: the key sourcing question"),
+        body: [
+          E("The fruiting body is the visible mushroom. The mycelium is the root-like network it grows from. Some products are made from the harvested fruiting body, and others are made from mycelium grown on a grain substrate (\"mycelium on grain\"), where some of the grain remains in the material. The two are different ingredients with a different composition, even when both are sold as lion's mane powder."),
+          E("We supply fruiting-body powder, not mycelium-on-grain, so a formulator starts from a clean, documented material. Whichever you choose, write the part used into the specification and ask the supplier to confirm it in writing, because a product name alone does not tell you."),
+        ],
+      },
+      {
+        heading: E("Powder or extract"),
+        body: [
+          E("A plain powder is the milled mushroom. An extract is processed to concentrate part of the material and is described by an extract ratio. The right form depends on the format: powders suit functional foods, blends and many drink uses, while concentrated extracts are chosen for capsules and tablets where space is limited."),
+          E("We supply powder, and extract ratios are available on request. Tell us the application, and we recommend the form that fits it."),
+        ],
+      },
+      {
+        heading: E("What to specify and test"),
+        body: [
+          E("Write down the botanical name (Hericium erinaceus), the part used (fruiting body), the form and particle size, the grade (organic or conventional) and the origin. Then agree which tests are run on every batch. Buyers typically look at contaminants and microbiology, and at marker compounds measured by a named method, so ask what is tested and how, not only that a test exists."),
+          E("Ask for the certificate of analysis for each batch. Our lion's mane is sourced in China, in organic and conventional grades, and every batch is screened and documented before it ships, with a certificate of analysis and a Verification Record. Approve a sample in your own format first."),
+        ],
+      },
+      {
+        heading: E("Formulating and claims"),
+        body: [
+          E("Test the powder in your own format. In coffee and lattes, check how it disperses and how the taste sits; in capsules and stick packs, check flow and fill weight; in gummies and foods, check how it behaves through your process. Keep opened powder airtight, cool and dry."),
+          E("What you may say about a mushroom ingredient on a label or in marketing depends on the market, and we do not make health claims for our ingredients. Check the rules in each country you sell in with your regulatory contact, and ask us for the documentation that supports that work. The specification and application notes are on our lion's mane product page."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Source"), value: E("Fruiting body (Hericium erinaceus)") },
+      { label: E("Appearance"), value: E("Off-white to tan powder") },
+      { label: E("Origin"), value: E("China") },
+      { label: E("Grades"), value: E("Organic and conventional") },
+      { label: E("Extract"), value: E("Powder, or extract ratios on request") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("What is the difference between lion's mane fruiting body and mycelium?"),
+        a: E("The fruiting body is the visible mushroom, and the mycelium is the root-like network it grows from. Mycelium-on-grain products are grown on a grain substrate, so some grain remains in the material. They are different ingredients, so state the part used in your specification."),
+      },
+      {
+        q: E("Do you supply fruiting-body lion's mane or mycelium on grain?"),
+        a: E("We supply fruiting-body lion's mane powder, not mycelium-on-grain. Every batch is screened and documented before it ships."),
+      },
+      {
+        q: E("What is the difference between lion's mane powder and extract?"),
+        a: E("A powder is the dried, milled mushroom. An extract is processed to concentrate part of the material and is described by a ratio. We supply powder and offer extract ratios on request."),
+      },
+      {
+        q: E("What should be on a lion's mane powder specification?"),
+        a: E("The botanical name (Hericium erinaceus), the part used, the form and particle size, the grade, the origin, the tests run on each batch and the documents that ship with it."),
+      },
+      {
+        q: E("Can I order a sample before buying in bulk?"),
+        a: E("Yes. We send samples first so you can approve the powder in your own capsule, drink, gummy or food format before you commit to volume."),
+      },
+    ],
+    relatedProducts: ["lions-mane"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
