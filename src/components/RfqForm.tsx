@@ -79,6 +79,7 @@ export function RfqForm() {
   const [country, setCountry] = useState("");
   const [noVat, setNoVat] = useState(false);
   const eu = EU.has(country);
+  const phoneRequired = shop && Boolean(country) && !eu;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -182,6 +183,11 @@ export function RfqForm() {
           ))}
         </select>
       </div>
+      {/* phone number: optional for everyone (Leonard, 8 Dec 2026); required for shop access outside the EU (the ERP needs it) */}
+      <div>
+        <label className={LABEL} htmlFor="phone">{t("phone")}{phoneRequired && <span className="text-hibiscus"> *</span>}</label>
+        <input id="phone" name="phone" type="tel" autoComplete="tel" required={phoneRequired} className={FIELD} />
+      </div>
       {shop && (
         <>
           <p className="text-[13px] text-stone sm:col-span-2">{t("shopNote")}</p>
@@ -197,7 +203,7 @@ export function RfqForm() {
             <label className={LABEL} htmlFor="city">{t("city")} <span className="text-hibiscus">*</span></label>
             <input id="city" name="city" required className={FIELD} />
           </div>
-          {/* same rules as an ERP contact: EU needs a VAT number or "no VAT, charge VAT"; outside the EU a phone number */}
+          {/* same rules as an ERP contact: EU needs a VAT number or "no VAT, charge VAT"; outside the EU the phone number above is required */}
           {country && eu && (
             <>
               <div>
@@ -209,12 +215,6 @@ export function RfqForm() {
                 <span>{t("noVat")}</span>
               </label>
             </>
-          )}
-          {country && !eu && (
-            <div>
-              <label className={LABEL} htmlFor="phone">{t("phone")} <span className="text-hibiscus">*</span></label>
-              <input id="phone" name="phone" type="tel" required className={FIELD} />
-            </div>
           )}
         </>
       )}
