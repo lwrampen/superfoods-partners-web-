@@ -1953,6 +1953,96 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["lions-mane"],
   },
+  {
+    slug: "jasmine-oolong-earl-grey-tea-powder-for-manufacturers",
+    date: "2026-12-10",
+    author: "Wanjin",
+    readingMins: 6,
+    hero: "/products/jasmine-tea-powder.webp",
+    heroAlt: E("Jasmine green tea powder, finely milled"),
+    category: E("Buyer's guide"),
+    authorRole: E("Supply chain & sourcing"),
+    title: E("Jasmine, oolong and earl grey tea powder for manufacturers: what to specify"),
+    metaTitle: E("Jasmine, Oolong & Earl Grey Tea Powder for Manufacturers"),
+    metaDescription: E("Buying tea powder for lattes, RTD drinks, bakery or ice cream? How jasmine, oolong and earl grey powders differ and what to specify before you order in bulk."),
+    dek: E("Three finely milled teas, three different jobs. Here is how jasmine, oolong and earl grey powder behave in a recipe and what a manufacturer should write into the specification."),
+    lede: E("Tea powder is whole tea milled to a fine powder that dissolves or disperses straight into a recipe, so you can make lattes, RTD drinks, bakery and ice cream without brewing. Jasmine powder brings a floral, smooth green tea, oolong a toasty, complex semi-oxidised tea, and earl grey a bold black tea with citrus-bright bergamot. To buy any of them well, specify the type, fineness, grade and documents per batch, and approve a sample in your own recipe before you order volume."),
+    sections: [
+      {
+        heading: E("What tea powder is, and why manufacturers use it"),
+        body: [
+          E("Tea powder is made by milling tea leaf to a fine powder. Because the whole leaf goes into the cup or the recipe, the flavour and colour are stronger and more direct than an infusion, and there is no brewing step. That makes it practical for production: it can be dosed by weight, blended with sugar or milk powder, and added to doughs, batters, creams and frozen desserts."),
+          E("The three teas in this guide come from different parts of the tea family, so they do different jobs. The right choice depends on the flavour you want, the base it goes into and how the finished product is sold."),
+        ],
+      },
+      {
+        heading: E("Jasmine tea powder: floral and smooth"),
+        body: [
+          E("Jasmine tea powder is green tea layered with real jasmine blossom and then finely milled. The result is a floral aroma with a smooth, clean finish and a green powder. It suits lattes and tea bars, RTD and bottled drinks, bakery and pastry, ice cream and desserts, and cocktails and mocktails."),
+          E("Floral notes are delicate, so test the dose against sweetness and fat. Milk and cream soften them, while a clear drink shows them off. We source jasmine in East China and Fujian, China's classic jasmine region, in organic and conventional grades."),
+        ],
+      },
+      {
+        heading: E("Oolong tea powder: toasty and complex"),
+        body: [
+          E("Oolong is semi-oxidised tea, sitting between green and black. Milled from whole leaf, it gives an amber-brown powder with a toasty, floral complexity. It is a natural fit for specialty lattes, RTD drinks and dessert work, where its depth stands up to milk, caramel and roasted flavours."),
+          E("Because oolong is already layered, it often needs less help from other ingredients than a simpler tea. Taste it on its own in your base first, then decide what to add. It comes from East China and Fujian and is available in organic and conventional grades."),
+        ],
+      },
+      {
+        heading: E("Earl grey tea powder: bold and citrus-bright"),
+        body: [
+          E("Earl grey is black tea infused with natural bergamot. As a fine dark powder it keeps the bold tea character and the bright citrus aroma, which carries well through lattes, bakery and beverage innovation. It pairs naturally with milk, honey, vanilla and lemon, and works in shortbread, sponge, cream fillings and ice cream."),
+          E("Bergamot is aromatic and strong, so start with a lower dose and build up. Earl grey from us is sourced in East China and Fujian and is offered in a conventional grade."),
+        ],
+      },
+      {
+        heading: E("How to choose between them"),
+        body: [
+          E("Start from the customer. For a floral, light and fresh profile, choose jasmine. For a rounder, roasted and more grown-up profile, choose oolong. For a familiar, bold and aromatic profile that people already recognise, choose earl grey. Many ranges carry two of the three, so one supplier and one set of documents covers the range."),
+          E("Then check the base. Milk-based drinks and fat-rich desserts soften tea character, so you may need a higher dose than in water-based drinks. Test each tea in your real base, at your real sweetness and in your real pack, rather than on a spec sheet."),
+        ],
+      },
+      {
+        heading: E("What to specify and ask your supplier"),
+        body: [
+          E("Write down the tea type and any flavouring (jasmine blossom, natural bergamot), the fineness of the powder, the grade you need (organic or conventional) and the origin. Agree a colour and flavour reference on an approved sample, so later lots can be compared against it. Ask which documents ship with each batch and what the minimum order is."),
+          E("We manage supply at origin and work with growers in East China and Fujian. Every batch is screened and documented before it ships, with a certificate of analysis and a Verification Record. Packaging runs from 1 kg (2.2 lb) foil bags to 25 kg (55 lb) cartons and full containers, and private label is available. To see the powders in your own recipe, request a sample and tell us the application."),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: E("Teas"), value: E("Jasmine, oolong, earl grey") },
+      { label: E("Form"), value: E("Finely milled tea powder") },
+      { label: E("Grades"), value: E("Jasmine and oolong: organic and conventional. Earl grey: conventional") },
+      { label: E("Origin"), value: E("East China and Fujian") },
+      { label: E("Packaging"), value: E("1 kg (2.2 lb) foil to 25 kg (55 lb) carton to full container") },
+      { label: E("Per batch"), value: E("Certificate of analysis + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: E("What is tea powder used for in manufacturing?"),
+        a: E("Tea powder is used in lattes and tea bars, RTD and bottled drinks, bakery and pastry, ice cream and desserts, cocktails and mocktails, and private label products. It can be dosed by weight with no brewing step."),
+      },
+      {
+        q: E("What is the difference between jasmine, oolong and earl grey powder?"),
+        a: E("Jasmine is green tea scented with jasmine blossom, floral and smooth. Oolong is semi-oxidised tea, toasty and complex. Earl grey is black tea infused with natural bergamot, bold and citrus-bright."),
+      },
+      {
+        q: E("Is the tea powder available in organic?"),
+        a: E("Jasmine and oolong powder are available in organic and conventional grades. Earl grey is offered in a conventional grade."),
+      },
+      {
+        q: E("Where does the tea powder come from?"),
+        a: E("It is sourced in East China and Fujian, where we work with growers. Every batch is screened and documented before it ships."),
+      },
+      {
+        q: E("How do I order a sample of tea powder?"),
+        a: E("Request a sample through the form on this site and tell us the application and the base you plan to use, so we can match the right tea and grade to it."),
+      },
+    ],
+    relatedProducts: ["jasmine-tea-powder", "oolong-tea-powder", "earl-grey-tea-powder"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
