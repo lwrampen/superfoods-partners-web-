@@ -43,7 +43,7 @@ Hong Kong is a growth market: ube is in stock in Hong Kong (office and stock in 
 
 - [x] `hibiscus-grades-acidity-beverages` (published 2026-11-30 as `hibiscus-powder-beverages-acidity-colour-formulation`) — Hibiscus: grades, acidity and beverage uses.
 - [x] `lions-mane-sourcing-formulation` (published 2026-12-07 as `lions-mane-powder-fruiting-body-vs-mycelium-what-to-specify`) — Lion's mane for nutraceuticals: fruiting-body vs mycelium, forms, formulation.
-- [ ] `specialty-tea-powders-jasmine-oolong-earl-grey` — Jasmine, oolong & earl grey tea powders for manufacturers.
+- [x] `specialty-tea-powders-jasmine-oolong-earl-grey` (published 2026-12-10 as `jasmine-oolong-earl-grey-tea-powder-for-manufacturers`) — Jasmine, oolong & earl grey tea powders for manufacturers.
 
 ## Not on SFP — Pure Matcha Partners (decision 20-10)
 
