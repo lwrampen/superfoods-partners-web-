@@ -9,7 +9,7 @@
     "origins": "Źródła",
     "verification": "Weryfikacja",
     "about": "O nas",
-    "requestVolume": "Zapytaj o ilości hurtowe",
+    "requestVolume": "Kontakt",
     "login": "Zaloguj się",
     "home": "Superfoods Partners — strona główna",
     "insights": "Analizy",
@@ -60,7 +60,7 @@
     "heroTitle1": "Pure ingredients.",
     "heroTitle2": "Formulated to thrive.",
     "heroIntro": "Od źródła do skali: zarządzamy dostawami surowców w miejscu pochodzenia, kontrolujemy naturalną zmienność dzięki produkcji opartej na nauce i tworzymy spójne rozwiązania składnikowe dla marek, producentów i private label — matcha, hojicha, hibiskus, ube i więcej.",
-    "ctaQuote": "Poproś o wycenę hurtową",
+    "ctaQuote": "Poproś o próbkę",
     "ctaTrace": "Zobacz katalog →",
     "heroBadge": "Bezpośrednio od źródła",
     "heroCaption": "ŹRÓDŁO — OGRODY CIENIOWANE W CZASIE ZBIORÓW",
@@ -317,7 +317,7 @@
     "heroCaption": "PLANTATOR W OGRODACH W CZASIE ZBIORÓW",
     "hkCaption": "ZBIÓR Z CAŁEGO POLA — DOSTARCZANY NA SKALĘ",
     "ctaHeading": "Przenoś wolumen, któremu możesz zaufać.",
-    "ctaButton": "Poproś o wycenę hurtową",
+    "ctaButton": "Kontakt",
     "groupEyebrow": "Grupa",
     "groupHeading": "Jedna nazwa, pięć lokalizacji.",
     "groupBody": "Każda spółka to Superfoods Partners — podmiot nadrzędny ze spółkami operacyjnymi w Hongkongu, Holandii i USA. Marki handlowe znajdują się poniżej i są wspólne dla wszystkich; Pure Matcha Partners to dziś nasza wyspecjalizowana marka matcha.",
@@ -470,7 +470,7 @@
     "lines": "{count, plural, one {# linia} few {# linie} many {# linii} other {# linii}}",
     "ctaHeading": "Nie widzisz swojego źródła?",
     "ctaBody": "Nasz katalog obejmuje 13 źródeł w 4 krajach — a nasza sieć sourcingowa sięga dalej. Powiedz nam, czego potrzebujesz, a znajdziemy to, zweryfikujemy i udokumentujemy.",
-    "ctaButton": "Poproś o wycenę hurtową"
+    "ctaButton": "Kontakt"
   },
   "origins": {
     "metaTitle": "Źródła — {origins} zweryfikowanych źródeł w {countries} krajach",
@@ -494,7 +494,7 @@
     "viewOrigin": "Zobacz źródło",
     "ctaHeading": "Potrzebujesz źródła, którego nie wymieniliśmy?",
     "ctaBody": "Nasza sieć sięga głębiej niż ta strona. Powiedz nam, jaki produkt i źródło Cię interesuje — znajdziemy to, zweryfikujemy i udokumentujemy.",
-    "ctaButton": "Poproś o wycenę hurtową"
+    "ctaButton": "Kontakt"
   },
   "originDetail": {
     "metaTitle": "{products} hurtowo z {name}, {country}",
@@ -570,7 +570,7 @@
         "a": "JAS, EU Organic, USDA Organic, HACCP, FSSC 22000 i Kosher, obok niezależnych badań laboratoryjnych każdej partii."
       }
     ],
-    "ctaButton": "Poproś o wycenę hurtową"
+    "ctaButton": "Kontakt"
   },
   "contact": {
     "metaTitle": "Poproś o Wycenę Hurtową — Matcha i Superfoods",
@@ -642,7 +642,7 @@
     "metaDescription": "Pure Ube Partners to wyspecjalizowana marka ube Superfoods Partners: proszek z fioletowego pochrzynu (Dioscorea alata) z Filipin i Chin, dokumentowany dla każdej partii.",
     "eyebrow": "Marka Superfoods Partners",
     "lead": "Nasza wyspecjalizowana marka ube. Proszek z fioletowego pochrzynu z Filipin i Chin, a także taro i mieszanki, dobrane do zastosowania w napojach, pieczywie lub deserach.",
-    "ctaPrimary": "Zapytaj o wolumen ube",
+    "ctaPrimary": "Poproś o próbkę ube",
     "ctaSecondary": "Zobacz proszek ube",
     "factSource": "Surowiec",
     "factOrigins": "Pochodzenie",

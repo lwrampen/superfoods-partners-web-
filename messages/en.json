@@ -9,7 +9,7 @@
     "origins": "Origins",
     "verification": "Verification",
     "about": "About",
-    "requestVolume": "Request volume",
+    "requestVolume": "Contact us",
     "login": "Log in",
     "home": "Superfoods Partners — home",
     "insights": "Insights",
@@ -60,7 +60,7 @@
     "heroTitle1": "Pure ingredients.",
     "heroTitle2": "Formulated to thrive.",
     "heroIntro": "From source to scale: we manage the supply of raw materials at origin, control natural variation through science-led production, and build consistent ingredient solutions for brands, manufacturers and private label — matcha, hojicha, hibiscus, ube and more.",
-    "ctaQuote": "Request a volume quote",
+    "ctaQuote": "Request a sample",
     "ctaTrace": "Browse the catalogue →",
     "heroBadge": "Direct from origin",
     "heroCaption": "ORIGIN — SHADE-GROWN GARDENS AT HARVEST",
@@ -317,7 +317,7 @@
     "heroCaption": "A GROWER IN THE GARDENS AT HARVEST",
     "hkCaption": "WHOLE-FIELD HARVEST — MOVED AT SCALE",
     "ctaHeading": "Move volume you can trust.",
-    "ctaButton": "Request a volume quote",
+    "ctaButton": "Contact us",
     "groupEyebrow": "The group",
     "groupHeading": "One name, five locations.",
     "groupBody": "Every company is Superfoods Partners — one umbrella with local operating entities in Hong Kong, the Netherlands and the United States. The commercial labels sit underneath and are shared across all of them; Pure Matcha Partners is our specialist matcha brand today.",
@@ -470,7 +470,7 @@
     "lines": "{count, plural, one {# line} other {# lines}}",
     "ctaHeading": "Don't see your origin?",
     "ctaBody": "Our catalogue spans 13 origins across 4 countries — and our sourcing network reaches further. Tell us what you need and we'll find, verify and document it.",
-    "ctaButton": "Request a volume quote"
+    "ctaButton": "Contact us"
   },
   "origins": {
     "metaTitle": "Origins — {origins} verified sources across {countries} countries",
@@ -494,7 +494,7 @@
     "viewOrigin": "View origin",
     "ctaHeading": "Need an origin we haven't listed?",
     "ctaBody": "Our network runs deeper than this page. Tell us the product and origin you need — we'll find, verify and document it.",
-    "ctaButton": "Request a volume quote"
+    "ctaButton": "Contact us"
   },
   "originDetail": {
     "metaTitle": "Bulk {products} from {name}, {country}",
@@ -570,7 +570,7 @@
         "a": "JAS, EU Organic, USDA Organic, HACCP, FSSC 22000 and Kosher, alongside independent lab testing on every batch."
       }
     ],
-    "ctaButton": "Request a volume quote"
+    "ctaButton": "Contact us"
   },
   "contact": {
     "metaTitle": "Request a Wholesale Quote — Matcha & Superfoods",
@@ -642,7 +642,7 @@
     "metaDescription": "Pure Ube Partners is the specialist ube label of Superfoods Partners: purple yam powder (Dioscorea alata) from the Philippines and China, documented per batch.",
     "eyebrow": "A Superfoods Partners brand",
     "lead": "Our specialist label for ube. Purple yam powder from the Philippines and China, plus taro and blends, matched to your beverage, bakery or dessert application.",
-    "ctaPrimary": "Request ube volume",
+    "ctaPrimary": "Request an ube sample",
     "ctaSecondary": "View ube powder",
     "factSource": "Source",
     "factOrigins": "Origins",

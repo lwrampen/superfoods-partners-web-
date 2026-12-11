@@ -9,7 +9,7 @@
     "origins": "Herkünfte",
     "verification": "Verifizierung",
     "about": "Über uns",
-    "requestVolume": "Menge anfragen",
+    "requestVolume": "Kontakt",
     "login": "Anmelden",
     "home": "Superfoods Partners — Startseite",
     "insights": "Einblicke",
@@ -60,7 +60,7 @@
     "heroTitle1": "Pure ingredients.",
     "heroTitle2": "Formulated to thrive.",
     "heroIntro": "Von der Quelle bis zur Skalierung: Wir steuern die Rohstoffversorgung direkt am Ursprung, kontrollieren natürliche Schwankungen durch wissenschaftlich fundierte Produktion und entwickeln konsistente Zutatenlösungen für Marken, Hersteller und Private Label — Matcha, Hojicha, Hibiskus, Ube und mehr.",
-    "ctaQuote": "Mengenangebot anfragen",
+    "ctaQuote": "Muster anfragen",
     "ctaTrace": "Katalog ansehen →",
     "heroBadge": "Direkt vom Ursprung",
     "heroCaption": "URSPRUNG — SCHATTENGEZOGENE GÄRTEN ZUR ERNTE",
@@ -317,7 +317,7 @@
     "heroCaption": "EIN ERZEUGER IN DEN GÄRTEN ZUR ERNTE",
     "hkCaption": "GANZFELD-ERNTE — IM GROSSEN MASSSTAB BEWEGT",
     "ctaHeading": "Bewegen Sie Mengen, denen Sie vertrauen können.",
-    "ctaButton": "Mengenangebot anfragen",
+    "ctaButton": "Kontakt",
     "groupEyebrow": "Die Gruppe",
     "groupHeading": "Ein Name, fünf Standorte.",
     "groupBody": "Jedes Unternehmen ist Superfoods Partners — ein Dach mit operativen Gesellschaften in Hongkong, den Niederlanden und den USA. Die kommerziellen Labels liegen darunter und werden von allen gemeinsam genutzt; Pure Matcha Partners ist heute unsere Matcha-Spezialmarke.",
@@ -470,7 +470,7 @@
     "lines": "{count, plural, one {# Linie} other {# Linien}}",
     "ctaHeading": "Ihr Ursprung nicht dabei?",
     "ctaBody": "Unser Katalog umfasst 13 Ursprünge in 4 Ländern — und unser Beschaffungsnetzwerk reicht weiter. Sagen Sie uns, was Sie brauchen, und wir finden, prüfen und dokumentieren es.",
-    "ctaButton": "Mengenangebot anfragen"
+    "ctaButton": "Kontakt"
   },
   "origins": {
     "metaTitle": "Ursprünge — {origins} geprüfte Quellen in {countries} Ländern",
@@ -494,7 +494,7 @@
     "viewOrigin": "Ursprung ansehen",
     "ctaHeading": "Fehlt ein Ursprung, den wir nicht aufgeführt haben?",
     "ctaBody": "Unser Netzwerk reicht tiefer als diese Seite. Nennen Sie uns das Produkt und den Ursprung, den Sie brauchen — wir finden, prüfen und dokumentieren es.",
-    "ctaButton": "Mengenangebot anfragen"
+    "ctaButton": "Kontakt"
   },
   "originDetail": {
     "metaTitle": "{products} in großen Mengen aus {name}, {country}",
@@ -570,7 +570,7 @@
         "a": "JAS, EU-Bio, USDA Organic, HACCP, FSSC 22000 und Kosher, ergänzt durch unabhängige Laborprüfungen bei jeder Charge."
       }
     ],
-    "ctaButton": "Mengenangebot anfragen"
+    "ctaButton": "Kontakt"
   },
   "contact": {
     "metaTitle": "Großhandelsangebot anfragen — Matcha & Superfoods",
@@ -642,7 +642,7 @@
     "metaDescription": "Pure Ube Partners ist das spezialisierte Ube-Label von Superfoods Partners: Purpur-Yamspulver (Dioscorea alata) aus den Philippinen und China, pro Charge dokumentiert.",
     "eyebrow": "Eine Marke von Superfoods Partners",
     "lead": "Unser spezialisiertes Label für Ube. Purpur-Yam-Pulver von den Philippinen und aus China, dazu Taro und Mischungen – passend zu Ihrer Getränke-, Back- oder Dessertanwendung.",
-    "ctaPrimary": "Ube-Volumen anfragen",
+    "ctaPrimary": "Ube-Muster anfragen",
     "ctaSecondary": "Ube-Pulver ansehen",
     "factSource": "Rohstoff",
     "factOrigins": "Herkunft",
