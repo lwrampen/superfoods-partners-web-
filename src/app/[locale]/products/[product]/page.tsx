@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { VariantSelector } from "@/components/VariantSelector";
-import { ProductHero } from "@/components/ProductHero";
+import { ProductHero, ProductMarquee } from "@/components/ProductHero";
 import { OriginPassport } from "@/components/OriginPassport";
 import { Reveal } from "@/components/Reveal";
 import { SourcingMap } from "@/components/SourcingMap";
@@ -144,6 +144,9 @@ export default async function ProductPage({
   };
   const jsonLd = [breadcrumb, productLd, faqLd];
 
+  // grades · origin · packaging · documentation (spec order is fixed in the catalogue); fewer specs → first four
+  const specs = p.specs ?? [];
+  const heroFacts = specs.length >= 6 ? specs.slice(2, 6) : specs.slice(0, 4);
   const lead = p.gallery?.[0];
   const strip = p.gallery?.slice(1) ?? [];
 
@@ -153,7 +156,23 @@ export default async function ProductPage({
       <main className="flex-1">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <ProductHero slug={p.slug} backLabel={tnav("products")} ctaPrimary={thome("ctaQuote")} ctaSecondary={tnav("requestVolume")} name={p.name} category={p.category} tagline={p.tagline} accent={p.accent} tint={p.tint} img={p.img} labelName={LABELS[p.label].name} labelHouse={LABELS[p.label].house} labelHref={LABELS[p.label].href} labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent} />
+        <ProductHero
+          slug={p.slug}
+          backLabel={tnav("products")}
+          ctaPrimary={thome("ctaQuote")}
+          ctaSecondary={tnav("requestVolume")}
+          name={p.name}
+          category={p.category}
+          tagline={p.tagline}
+          accent={p.accent}
+          tint={p.tint}
+          img={p.img}
+          labelName={LABELS[p.label].name}
+          labelHref={LABELS[p.label].href}
+          labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent}
+          facts={heroFacts}
+        />
+        <ProductMarquee items={p.applications ?? []} accent={p.accent} tint={p.tint} />
 
         {/* Intro — split: readable lead + one supporting image */}
         <section className="mx-auto max-w-6xl px-6 pt-12 md:pt-16">
