@@ -34,13 +34,8 @@ export async function generateMetadata({
 }
 
 const HERO_PHOTOS = [
-  // aerial of the harvester; on wide screens it is shifted right so the machine sits clear of the headline
+  // one fixed hero image: the aerial of the harvester, shifted right on wide screens so the machine sits clear of the headline
   { src: "/sample/harvest-aerial.webp", alt: "Aerial view of a tea harvester with full sacks moving between rows of tea bushes", className: "md:origin-left md:scale-125" },
-  { src: "/photos/hero-shade-nets.jpg", alt: "A grower among the shade-grown tea gardens at harvest" },
-  { src: "/photos/terraces.jpg", alt: "Tea terraces under a working sky at season" },
-  { src: "/photos/grower-picker.jpg", alt: "A picker working the rows at harvest" },
-  { src: "/photos/gardens-wide.jpg", alt: "A wide view across the tea gardens" },
-  { src: "/photos/harvest-transport.jpg", alt: "Loaded harvest moving from the gardens" },
 ];
 
 function Marker({ n, label, color = "text-stone/60" }: { n: string; label: string; color?: string }) {
@@ -123,29 +118,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </section>
         )}
 
-        {/* AUDIENCES — three rooms, one house */}
-        <section className="bg-forest text-oat">
-          <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
-            <Reveal className="mb-12 max-w-xl">
-              <p className="mono text-[11px] uppercase tracking-widest text-amber">{t("audiences.eyebrow")}</p>
-              <h2 className="display mt-4 text-4xl leading-tight md:text-5xl">{t("audiences.heading")}</h2>
-              <p className="mt-5 text-oat/75">{t("audiences.body")}</p>
-            </Reveal>
-            <div className="grid gap-5 md:grid-cols-3">
-              {audienceRooms.map((r, i) => (
-                <Reveal key={r.href} delay={i * 0.08}>
-                  <Link
-                    href={r.href}
-                    className="group flex h-full flex-col rounded-xl border border-oat/15 bg-oat/[0.03] p-7 transition-colors hover:border-amber/50 hover:bg-oat/[0.06]"
-                  >
-                    <span className="mono text-[10px] uppercase tracking-widest text-amber">{r.tag}</span>
-                    <h3 className="display mt-4 text-2xl text-oat">{r.who}</h3>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-oat/70">{r.body}</p>
-                    <span className="mono mt-6 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-oat/80 transition-colors group-hover:text-amber">
-                      {r.cta}
-                      <span className="transition-transform group-hover:translate-x-1">→</span>
-                    </span>
-                  </Link>
+        {/* SCALE IN NUMBERS — straight under the logos, as on PMP */}
+        <section className="bg-oat">
+          <div className="mx-auto max-w-6xl px-6 pt-14 md:pt-20">
+            <div className="grid grid-cols-2 gap-px border border-stone/15 bg-stone/15 lg:grid-cols-4">
+              {stats.map((s, i) => (
+                <Reveal key={s.l} delay={i * 0.06} className="bg-oat p-6 md:p-8">
+                  <p className={`display text-5xl md:text-6xl ${s.amber ? "text-amber" : "text-green"}`}>
+                    <CountUp value={s.value} suffix={s.suffix} />
+                  </p>
+                  <p className="mono mt-3 text-[11px] uppercase tracking-wide text-stone/60">{s.l}</p>
                 </Reveal>
               ))}
             </div>
@@ -200,33 +182,28 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           </div>
         </section>
 
-        {/* BLENDING & PACKAGING — from powder to product */}
+        {/* AUDIENCES — three rooms, one house */}
         <section className="bg-forest text-oat">
-          <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-[1fr_1.1fr] md:py-20">
-            <Reveal>
-              <span className="mono text-[11px] uppercase tracking-widest text-lime">{tbl("homeEyebrow")}</span>
-              <h2 className="display mt-4 text-4xl leading-tight md:text-5xl">{tbl("homeHeading")}</h2>
-              <p className="mt-4 max-w-md text-oat/75">{tbl("homeBody", { kg: BLEND_MOQ_KG })}</p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Link href="/blending" className="rounded-lg bg-lime px-6 py-3.5 text-sm font-medium text-forest transition-opacity hover:opacity-90">
-                  {tbl("homeCtaBlending")}
-                </Link>
-                <Link href="/packaging" className="rounded-lg border border-oat/25 px-6 py-3.5 text-sm font-medium text-oat transition-colors hover:border-oat">
-                  {tbl("ctaPackaging")} →
-                </Link>
-              </div>
+          <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
+            <Reveal className="mb-12 max-w-xl">
+              <p className="mono text-[11px] uppercase tracking-widest text-amber">{t("audiences.eyebrow")}</p>
+              <h2 className="display mt-4 text-4xl leading-tight md:text-5xl">{t("audiences.heading")}</h2>
+              <p className="mt-5 text-oat/75">{t("audiences.body")}</p>
             </Reveal>
-            <div className="grid grid-cols-3 gap-3">
-              {BLENDS.map((b, i) => (
-                <Reveal key={b.slug} delay={i * 0.06}>
-                  <Link href={`/blending/${b.slug}`} className="group block">
-                    <BlendSwatch
-                      parts={b.parts}
-                      labels={[tbl(`parts.${b.parts[0].key}`), tbl(`parts.${b.parts[1].key}`)]}
-                      sizes="(min-width: 768px) 16vw, 30vw"
-                      className="aspect-[3/4] transition-transform duration-300 group-hover:-translate-y-1"
-                    />
-                    <p className="mt-3 text-sm text-oat">{tbl(`blends.${b.slug}.name`)}</p>
+            <div className="grid gap-5 md:grid-cols-3">
+              {audienceRooms.map((r, i) => (
+                <Reveal key={r.href} delay={i * 0.08}>
+                  <Link
+                    href={r.href}
+                    className="group flex h-full flex-col rounded-xl border border-oat/15 bg-oat/[0.03] p-7 transition-colors hover:border-amber/50 hover:bg-oat/[0.06]"
+                  >
+                    <span className="mono text-[10px] uppercase tracking-widest text-amber">{r.tag}</span>
+                    <h3 className="display mt-4 text-2xl text-oat">{r.who}</h3>
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-oat/70">{r.body}</p>
+                    <span className="mono mt-6 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-oat/80 transition-colors group-hover:text-amber">
+                      {r.cta}
+                      <span className="transition-transform group-hover:translate-x-1">→</span>
+                    </span>
                   </Link>
                 </Reveal>
               ))}
@@ -282,6 +259,40 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                       {s.cap}
                     </figcaption>
                   </figure>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* BLENDING & PACKAGING — from powder to product */}
+        <section className="bg-forest text-oat">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-[1fr_1.1fr] md:py-20">
+            <Reveal>
+              <span className="mono text-[11px] uppercase tracking-widest text-lime">{tbl("homeEyebrow")}</span>
+              <h2 className="display mt-4 text-4xl leading-tight md:text-5xl">{tbl("homeHeading")}</h2>
+              <p className="mt-4 max-w-md text-oat/75">{tbl("homeBody", { kg: BLEND_MOQ_KG })}</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href="/blending" className="rounded-lg bg-lime px-6 py-3.5 text-sm font-medium text-forest transition-opacity hover:opacity-90">
+                  {tbl("homeCtaBlending")}
+                </Link>
+                <Link href="/packaging" className="rounded-lg border border-oat/25 px-6 py-3.5 text-sm font-medium text-oat transition-colors hover:border-oat">
+                  {tbl("ctaPackaging")} →
+                </Link>
+              </div>
+            </Reveal>
+            <div className="grid grid-cols-3 gap-3">
+              {BLENDS.map((b, i) => (
+                <Reveal key={b.slug} delay={i * 0.06}>
+                  <Link href={`/blending/${b.slug}`} className="group block">
+                    <BlendSwatch
+                      parts={b.parts}
+                      labels={[tbl(`parts.${b.parts[0].key}`), tbl(`parts.${b.parts[1].key}`)]}
+                      sizes="(min-width: 768px) 16vw, 30vw"
+                      className="aspect-[3/4] transition-transform duration-300 group-hover:-translate-y-1"
+                    />
+                    <p className="mt-3 text-sm text-oat">{tbl(`blends.${b.slug}.name`)}</p>
+                  </Link>
                 </Reveal>
               ))}
             </div>
@@ -352,17 +363,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <Reveal delay={0.1}>
               <LocationsMap />
             </Reveal>
-            {/* scale, in numbers */}
-            <div className="mt-14 grid grid-cols-2 gap-8 border-t border-stone/15 pt-10 lg:grid-cols-4">
-              {stats.map((s, i) => (
-                <Reveal key={s.l} delay={i * 0.08}>
-                  <p className={`display text-5xl md:text-6xl ${s.amber ? "text-amber" : "text-green"}`}>
-                    <CountUp value={s.value} suffix={s.suffix} />
-                  </p>
-                  <p className="mono mt-3 text-[11px] uppercase tracking-wide text-stone/60">{s.l}</p>
-                </Reveal>
-              ))}
-            </div>
             {/* the people behind it */}
             <Reveal delay={0.1} className="mt-14 border-t border-stone/15 pt-10">
               <p className="max-w-xl leading-relaxed text-stone">{t("hkBody2")}</p>
