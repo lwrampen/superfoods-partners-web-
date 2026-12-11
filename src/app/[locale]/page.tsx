@@ -9,7 +9,7 @@ import { CountUp } from "@/components/CountUp";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { OriginPhoto } from "@/components/OriginPhoto";
-import { HeroStack } from "@/components/HeroStack";
+import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { LocationsMap } from "@/components/LocationsMap";
 import { Certifications } from "@/components/Certifications";
 import { ClientLogos } from "@/components/ClientLogos";
@@ -78,40 +78,40 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <SiteNav />
 
       <main className="flex-1">
-        {/* HERO */}
-        <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pt-14 pb-20 md:grid-cols-[1.05fr_0.95fr] md:gap-14 md:pt-24 md:pb-28">
-          <Reveal>
-            <p className="mono text-xs uppercase tracking-widest text-amber">{t("heroEyebrow")}</p>
-            <h1 className="display mt-6 text-[2.9rem] leading-[1.02] text-green md:text-[3.9rem]">
-              {t("heroTitle1")}
-              <br />
-              {t("heroTitle2")}
-            </h1>
-            <p className="mt-7 max-w-lg text-lg leading-relaxed text-stone">{t("heroIntro")}</p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 rounded-lg bg-lime px-6 py-3.5 text-sm font-semibold text-forest shadow-[0_6px_18px_-6px_rgba(140,197,65,0.7)] transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(140,197,65,0.85)]"
-              >
-                {t("ctaQuote")}
-                <span aria-hidden className="transition-transform group-hover:translate-x-0.5">→</span>
-              </Link>
-              <Link href="/products" className="rounded-lg border border-green/25 px-6 py-3.5 text-sm font-medium text-green transition-colors hover:bg-green/5">
-                {t("ctaTrace")}
-              </Link>
-            </div>
-            <ul className="mt-9 flex flex-col gap-2.5 border-t border-stone/15 pt-6">
+        {/* HERO — full-bleed origin photography, one accent word, the three promises as a strip */}
+        <section className="relative isolate overflow-hidden bg-forest text-oat">
+          <HeroBackdrop photos={HERO_PHOTOS} />
+          <div className="mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-end px-6 pt-24 pb-10 md:min-h-[84vh] md:pb-12">
+            <Reveal className="max-w-3xl">
+              <p className="mono text-xs uppercase tracking-widest text-oat/80">{t("heroEyebrow")}</p>
+              <h1 className="display mt-6 text-[3.1rem] leading-[1.0] text-oat md:text-[5.2rem]">
+                {t("heroTitle1")}
+                <br />
+                <span className="text-lime">{t("heroTitle2")}</span>
+              </h1>
+              <p className="mt-7 max-w-xl text-lg leading-relaxed text-oat/85">{t("heroIntro")}</p>
+              <div className="mt-9 flex flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="group inline-flex items-center gap-2 rounded-lg bg-lime px-6 py-3.5 text-sm font-semibold text-forest shadow-[0_6px_18px_-6px_rgba(140,197,65,0.7)] transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(140,197,65,0.85)]"
+                >
+                  {t("ctaQuote")}
+                  <span aria-hidden className="transition-transform group-hover:translate-x-0.5">→</span>
+                </Link>
+                <Link href="/products" className="rounded-lg border border-oat/40 px-6 py-3.5 text-sm font-medium text-oat transition-colors hover:bg-oat/10">
+                  {t("ctaTrace")}
+                </Link>
+              </div>
+            </Reveal>
+            <ul className="mt-14 grid gap-3 border-t border-oat/25 pt-6 md:grid-cols-3 md:gap-8">
               {(t.raw("pillars") as string[]).map((pillar, i) => (
-                <li key={i} className="flex items-baseline gap-3 text-sm text-stone">
-                  <span className="mono text-[11px] text-amber">{String(i + 1).padStart(2, "0")}</span>
+                <li key={i} className="flex items-baseline gap-3 text-sm text-oat/85">
+                  <span className="mono text-[11px] text-lime">{String(i + 1).padStart(2, "0")}</span>
                   {pillar}
                 </li>
               ))}
             </ul>
-          </Reveal>
-          <Reveal delay={0.15} y={28}>
-            <HeroStack photos={HERO_PHOTOS} className="w-full" />
-          </Reveal>
+          </div>
         </section>
 
         {/* TRUSTED BY — customer logo strip, right under the hero */}
