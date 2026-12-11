@@ -73,7 +73,9 @@ export function RfqForm() {
     { key: "not-sure", value: "Not sure yet", label: t("notSure") },
   ];
   const preselected = rawProduct?.slug ?? (service === "blend" ? "custom-blend" : service === "packaging" ? "custom-packaging" : undefined);
-  const [need, setNeed] = useState<string>(pathname?.includes("/sample") ? "samples" : "");
+  const [need, setNeed] = useState<string>(
+    pathname?.includes("/sample") ? "samples" : ["samples", "pricelist", "advice"].includes(params.get("need") ?? "") ? (params.get("need") as string) : "",
+  );
   const [status, setStatus] = useState<"idle" | "sending" | "ok" | "error">("idle");
   const shop = need === "shop";
   const [country, setCountry] = useState("");

@@ -9,7 +9,7 @@
     "origins": "產地",
     "verification": "驗證",
     "about": "關於我們",
-    "requestVolume": "洽詢大宗批發",
+    "requestVolume": "聯絡我們",
     "login": "登入",
     "home": "Superfoods Partners — 首頁",
     "insights": "洞察",
@@ -60,7 +60,7 @@
     "heroTitle1": "Pure ingredients.",
     "heroTitle2": "Formulated to thrive.",
     "heroIntro": "從原產到規模化：我們在產地管理原料供應，透過科學化生產控制天然差異，並為品牌、製造商與自有品牌打造品質一致的原料方案 — 抹茶、焙茶、洛神花、紫山藥（ube）等。",
-    "ctaQuote": "索取大宗報價",
+    "ctaQuote": "索取樣品",
     "ctaTrace": "瀏覽產品目錄 →",
     "heroBadge": "產地直供",
     "heroCaption": "產地——採收時節的遮蔭茶園",
@@ -317,7 +317,7 @@
     "heroCaption": "採收時節茶園中的茶農",
     "hkCaption": "全田採收——規模化運送",
     "ctaHeading": "運送您能信賴的貨量。",
-    "ctaButton": "索取大宗報價",
+    "ctaButton": "聯絡我們",
     "groupEyebrow": "集團",
     "groupHeading": "一個名字，五個據點。",
     "groupBody": "每一家公司都是 Superfoods Partners——一個母體,並在香港、荷蘭與美國設有營運公司。商業品牌位於其下,由所有公司共用;Pure Matcha Partners 是我們目前的抹茶專門品牌。",
@@ -470,7 +470,7 @@
     "lines": "{count, plural, other {# 個系列}}",
     "ctaHeading": "找不到您要的產地?",
     "ctaBody": "我們的目錄橫跨 4 個國家的 13 個產地——採購網絡則觸及更遠。告訴我們您的需求,我們會為您尋找、驗證並記錄。",
-    "ctaButton": "索取大宗報價"
+    "ctaButton": "聯絡我們"
   },
   "origins": {
     "metaTitle": "產地——橫跨 {countries} 個國家的 {origins} 個經驗證來源",
@@ -494,7 +494,7 @@
     "viewOrigin": "查看產地",
     "ctaHeading": "需要我們尚未列出的產地?",
     "ctaBody": "我們的網絡比這個頁面更深。告訴我們您需要的產品與產地——我們會為您尋找、驗證並記錄。",
-    "ctaButton": "索取大宗報價"
+    "ctaButton": "聯絡我們"
   },
   "originDetail": {
     "metaTitle": "來自 {name},{country} 的{products}批發",
@@ -570,7 +570,7 @@
         "a": "JAS、EU Organic、USDA Organic、HACCP、FSSC 22000 與 Kosher,並對每一批次進行獨立實驗室檢測。"
       }
     ],
-    "ctaButton": "索取大宗報價"
+    "ctaButton": "聯絡我們"
   },
   "contact": {
     "metaTitle": "索取批發報價 — 抹茶與超級食物",
@@ -642,7 +642,7 @@
     "metaDescription": "Pure Ube Partners 是 Superfoods Partners 旗下的紫山藥專門品牌：來自菲律賓與中國的紫山藥粉（Dioscorea alata），每批次皆有文件記錄。",
     "eyebrow": "Superfoods Partners 旗下品牌",
     "lead": "我們的紫山藥專門品牌。來自菲律賓與中國的紫山藥粉，另有芋頭與調配粉，依您的飲品、烘焙或甜點應用推薦合適產品。",
-    "ctaPrimary": "詢問紫山藥供應量",
+    "ctaPrimary": "索取紫山藥樣品",
     "ctaSecondary": "查看紫山藥粉",
     "factSource": "原料",
     "factOrigins": "產地",

@@ -9,7 +9,7 @@
     "origins": "Orígenes",
     "verification": "Verificación",
     "about": "Nosotros",
-    "requestVolume": "Solicitar volumen",
+    "requestVolume": "Contacto",
     "login": "Acceder",
     "home": "Superfoods Partners — inicio",
     "insights": "Análisis",
@@ -60,7 +60,7 @@
     "heroTitle1": "Pure ingredients.",
     "heroTitle2": "Formulated to thrive.",
     "heroIntro": "Del origen a la escala: gestionamos el suministro de materias primas directamente en la fuente, controlamos la variación natural con producción de base científica y creamos soluciones de ingredientes consistentes para marcas, fabricantes y marca blanca — matcha, hojicha, hibisco, ube y más.",
-    "ctaQuote": "Solicitar presupuesto por volumen",
+    "ctaQuote": "Solicitar muestra",
     "ctaTrace": "Ver el catálogo →",
     "heroBadge": "Directo desde origen",
     "heroCaption": "ORIGEN — JARDINES CULTIVADOS A LA SOMBRA EN COSECHA",
@@ -317,7 +317,7 @@
     "heroCaption": "UN CULTIVADOR EN LOS JARDINES EN COSECHA",
     "hkCaption": "COSECHA DE CAMPO COMPLETO — MOVIDA A ESCALA",
     "ctaHeading": "Mueva volúmenes en los que pueda confiar.",
-    "ctaButton": "Solicitar presupuesto por volumen",
+    "ctaButton": "Contacto",
     "groupEyebrow": "El grupo",
     "groupHeading": "Un nombre, cinco ubicaciones.",
     "groupBody": "Cada empresa es Superfoods Partners: un paraguas con entidades operativas en Hong Kong, los Países Bajos y Estados Unidos. Las marcas comerciales están por debajo y son compartidas por todas; Pure Matcha Partners es hoy nuestra marca especialista en matcha.",
@@ -470,7 +470,7 @@
     "lines": "{count, plural, one {# línea} other {# líneas}}",
     "ctaHeading": "¿No ve su origen?",
     "ctaBody": "Nuestro catálogo abarca 13 orígenes en 4 países — y nuestra red de abastecimiento llega más lejos. Díganos qué necesita y lo encontraremos, verificaremos y documentaremos.",
-    "ctaButton": "Solicitar presupuesto por volumen"
+    "ctaButton": "Contacto"
   },
   "origins": {
     "metaTitle": "Orígenes — {origins} fuentes verificadas en {countries} países",
@@ -494,7 +494,7 @@
     "viewOrigin": "Ver origen",
     "ctaHeading": "¿Necesita un origen que no aparece?",
     "ctaBody": "Nuestra red va más allá de esta página. Díganos el producto y el origen que necesita — lo encontraremos, verificaremos y documentaremos.",
-    "ctaButton": "Solicitar presupuesto por volumen"
+    "ctaButton": "Contacto"
   },
   "originDetail": {
     "metaTitle": "{products} a granel de {name}, {country}",
@@ -570,7 +570,7 @@
         "a": "JAS, EU Organic, USDA Organic, HACCP, FSSC 22000 y Kosher, junto con análisis de laboratorio independientes en cada lote."
       }
     ],
-    "ctaButton": "Solicitar presupuesto por volumen"
+    "ctaButton": "Contacto"
   },
   "contact": {
     "metaTitle": "Solicitar Presupuesto al por Mayor — Matcha y Superalimentos",
@@ -642,7 +642,7 @@
     "metaDescription": "Pure Ube Partners es la marca especialista en ube de Superfoods Partners: polvo de ñame morado (Dioscorea alata) de Filipinas y China, documentado por lote.",
     "eyebrow": "Una marca de Superfoods Partners",
     "lead": "Nuestra marca especialista en ube. Polvo de ñame morado de Filipinas y China, además de taro y mezclas, adaptado a su aplicación en bebidas, panadería o postres.",
-    "ctaPrimary": "Solicitar volumen de ube",
+    "ctaPrimary": "Solicitar muestra de ube",
     "ctaSecondary": "Ver polvo de ube",
     "factSource": "Materia prima",
     "factOrigins": "Orígenes",

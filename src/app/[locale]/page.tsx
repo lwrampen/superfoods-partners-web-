@@ -94,7 +94,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <p className="mt-7 max-w-xl text-lg leading-relaxed text-oat/85">{t("heroIntro")}</p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link
-                  href="/contact"
+                  href="/contact?need=samples"
                   className="group inline-flex items-center gap-2 rounded-lg bg-lime px-6 py-3.5 text-sm font-semibold text-forest shadow-[0_6px_18px_-6px_rgba(140,197,65,0.7)] transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(140,197,65,0.85)]"
                 >
                   {t("ctaQuote")}
@@ -420,7 +420,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   </div>
                   <div className="flex flex-col gap-4 md:items-end">
                     <Link
-                      href="/contact"
+                      href="/contact?need=samples"
                       className="inline-flex items-center gap-2 rounded-lg bg-amber px-7 py-4 text-sm font-semibold text-forest transition-transform hover:-translate-y-0.5"
                     >
                       {t("ctaQuote")}
