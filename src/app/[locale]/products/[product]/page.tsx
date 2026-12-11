@@ -5,7 +5,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { VariantSelector } from "@/components/VariantSelector";
-import { ProductStory } from "@/components/ProductStory";
+import { ProductHero } from "@/components/ProductHero";
+import { BTN } from "@/components/btn";
 import { OriginPassport } from "@/components/OriginPassport";
 import { Reveal } from "@/components/Reveal";
 import { SourcingMap } from "@/components/SourcingMap";
@@ -147,13 +148,6 @@ export default async function ProductPage({
   // grades · origin · packaging · documentation (spec order is fixed in the catalogue); fewer specs → first four
   const specs = p.specs ?? [];
   const heroFacts = specs.length >= 6 ? specs.slice(2, 6) : specs.slice(0, 4);
-  // garden → batch → powder. Products with field photography (tea) use it; the others open on the powder and go through the lab photo.
-  const fieldShots = (p.gallery ?? []).filter((g) => g.src.startsWith("/photos/"));
-  const storyPhotos = {
-    origin: fieldShots[0]?.src ?? p.img ?? "/photos/field-sky.jpg",
-    batch: fieldShots[1]?.src ?? "/photos/grading.jpg",
-    powder: p.img ?? p.gallery?.[0]?.src ?? "/photos/field-sky.jpg",
-  };
   const lead = p.gallery?.[0];
   const strip = p.gallery?.slice(1) ?? [];
 
@@ -163,31 +157,35 @@ export default async function ProductPage({
       <main className="flex-1">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <ProductStory
+        <ProductHero
           slug={p.slug}
           name={p.name}
           category={p.category}
           tagline={p.tagline}
           accent={p.accent}
           tint={p.tint}
-          photos={storyPhotos}
+          img={p.img}
           labelName={LABELS[p.label].name}
           labelHref={LABELS[p.label].href}
           labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent}
-          facts={heroFacts}
-          applications={p.applications ?? []}
-          copy={{
-            back: tnav("products"),
-            ctaPrimary: thome("ctaQuote"),
-            ctaSecondary: tnav("requestVolume"),
-            stepOrigin: t("whereFrom"),
-            stepPowder: t("atGlance"),
-            stepUse: t("applications"),
-            sourced: t("sourcedAtOrigin", { name: p.name.charAt(0) + p.name.slice(1).toLowerCase() }),
-            originLine: origins.map((o) => o.name).join(" · "),
-            description: p.description,
-          }}
+          backLabel={tnav("products")}
+          ctaPrimary={thome("ctaQuote")}
+          ctaSecondary={tnav("requestVolume")}
         />
+
+        {/* The facts, right under the opening */}
+        {heroFacts.length > 0 && (
+          <section className="border-b border-stone/10 bg-oat">
+            <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-px bg-stone/15 px-0 md:grid-cols-4">
+              {heroFacts.map((f) => (
+                <div key={f.label} className="bg-oat px-6 py-6">
+                  <dt className="mono text-[11px] uppercase tracking-wide text-stone/60">{f.label}</dt>
+                  <dd className="mt-2 text-base leading-snug text-green md:text-lg">{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
 
         {/* Intro — split: readable lead + one supporting image */}
         <section className="mx-auto max-w-6xl px-6 pt-12 md:pt-16">
@@ -200,10 +198,11 @@ export default async function ProductPage({
               <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3">
                 <Link
                   href={`/contact?product=${p.slug}`}
-                  className="inline-block rounded-lg px-6 py-3.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
+                  className={BTN.solid}
                   style={{ backgroundColor: p.accent }}
                 >
                   {t("requestQuote")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
                 </Link>
                 <span className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("labReport")}</span>
               </div>
@@ -293,11 +292,13 @@ export default async function ProductPage({
                   {t("applicationsBody", { name: p.name.toLowerCase() })}
                 </p>
               </div>
-              <ul className="mt-7 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
-                {p.applications.map((a) => (
-                  <li key={a} className="flex items-center gap-2 rounded-lg border border-stone/12 bg-sand/50 px-3.5 py-3 text-sm text-stone">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: p.accent }} />
-                    {a}
+              <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {p.applications.map((a, i) => (
+                  <li key={a} className="flex items-center gap-4 rounded-xl border border-stone/15 bg-white px-5 py-5">
+                    <span className="display flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-lg" style={{ backgroundColor: p.tint, color: p.accent }}>
+                      {i + 1}
+                    </span>
+                    <span className="text-base font-medium leading-snug text-green">{a}</span>
                   </li>
                 ))}
               </ul>
@@ -449,6 +450,28 @@ export default async function ProductPage({
             </div>
           </section>
         )}
+
+        {/* Closing call to action, in the product colour */}
+        <section style={{ backgroundColor: p.accent }}>
+          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-6 py-14 md:flex-row md:items-center md:py-16">
+            <div>
+              <h2 className="display text-4xl leading-tight md:text-5xl" style={{ color: p.tint }}>
+                {p.name}
+              </h2>
+              <p className="mt-3 max-w-md text-lg text-white/90">{t("labReport")}</p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link href={`/contact?need=samples&product=${p.slug}`} className={BTN.primary}>
+                {thome("ctaQuote")}
+                <span aria-hidden className={BTN.arrow}>→</span>
+              </Link>
+              <Link href={`/contact?product=${p.slug}`} className={BTN.ghost}>
+                {tnav("requestVolume")}
+                <span aria-hidden className={BTN.arrow}>→</span>
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </>
