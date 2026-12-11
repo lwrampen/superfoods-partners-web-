@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { VariantSelector } from "@/components/VariantSelector";
-import { ProductHero, ProductMarquee } from "@/components/ProductHero";
+import { ProductStory } from "@/components/ProductStory";
 import { OriginPassport } from "@/components/OriginPassport";
 import { Reveal } from "@/components/Reveal";
 import { SourcingMap } from "@/components/SourcingMap";
@@ -147,6 +147,13 @@ export default async function ProductPage({
   // grades · origin · packaging · documentation (spec order is fixed in the catalogue); fewer specs → first four
   const specs = p.specs ?? [];
   const heroFacts = specs.length >= 6 ? specs.slice(2, 6) : specs.slice(0, 4);
+  // garden → batch → powder. Products with field photography (tea) use it; the others open on the powder and go through the lab photo.
+  const fieldShots = (p.gallery ?? []).filter((g) => g.src.startsWith("/photos/"));
+  const storyPhotos = {
+    origin: fieldShots[0]?.src ?? p.img ?? "/photos/field-sky.jpg",
+    batch: fieldShots[1]?.src ?? "/photos/grading.jpg",
+    powder: p.img ?? p.gallery?.[0]?.src ?? "/photos/field-sky.jpg",
+  };
   const lead = p.gallery?.[0];
   const strip = p.gallery?.slice(1) ?? [];
 
@@ -156,23 +163,31 @@ export default async function ProductPage({
       <main className="flex-1">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <ProductHero
+        <ProductStory
           slug={p.slug}
-          backLabel={tnav("products")}
-          ctaPrimary={thome("ctaQuote")}
-          ctaSecondary={tnav("requestVolume")}
           name={p.name}
           category={p.category}
           tagline={p.tagline}
           accent={p.accent}
           tint={p.tint}
-          img={p.img}
+          photos={storyPhotos}
           labelName={LABELS[p.label].name}
           labelHref={LABELS[p.label].href}
           labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent}
           facts={heroFacts}
+          applications={p.applications ?? []}
+          copy={{
+            back: tnav("products"),
+            ctaPrimary: thome("ctaQuote"),
+            ctaSecondary: tnav("requestVolume"),
+            stepOrigin: t("whereFrom"),
+            stepPowder: t("atGlance"),
+            stepUse: t("applications"),
+            sourced: t("sourcedAtOrigin", { name: p.name.charAt(0) + p.name.slice(1).toLowerCase() }),
+            originLine: origins.map((o) => o.name).join(" · "),
+            description: p.description,
+          }}
         />
-        <ProductMarquee items={p.applications ?? []} accent={p.accent} tint={p.tint} />
 
         {/* Intro — split: readable lead + one supporting image */}
         <section className="mx-auto max-w-6xl px-6 pt-12 md:pt-16">
