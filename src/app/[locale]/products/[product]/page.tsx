@@ -62,6 +62,8 @@ export default async function ProductPage({
   const p = localizeProduct(base, locale);
   const t = await getTranslations("pdp");
   const tf = await getTranslations("faq");
+  const tnav = await getTranslations("nav");
+  const thome = await getTranslations("home");
   const and = ` ${t("andWord")} `;
 
   const origins = p.originSlugs.map((s) => localizeOrigin(ORIGINS[s], locale));
@@ -151,7 +153,7 @@ export default async function ProductPage({
       <main className="flex-1">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <ProductHero name={p.name} category={p.category} tagline={p.tagline} accent={p.accent} tint={p.tint} img={p.img} labelName={LABELS[p.label].name} labelHouse={LABELS[p.label].house} labelHref={LABELS[p.label].href} labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent} />
+        <ProductHero slug={p.slug} backLabel={tnav("products")} ctaPrimary={thome("ctaQuote")} ctaSecondary={tnav("requestVolume")} name={p.name} category={p.category} tagline={p.tagline} accent={p.accent} tint={p.tint} img={p.img} labelName={LABELS[p.label].name} labelHouse={LABELS[p.label].house} labelHref={LABELS[p.label].href} labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent} />
 
         {/* Intro — split: readable lead + one supporting image */}
         <section className="mx-auto max-w-6xl px-6 pt-12 md:pt-16">
