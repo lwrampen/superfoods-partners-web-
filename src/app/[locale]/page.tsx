@@ -15,6 +15,7 @@ import { Certifications } from "@/components/Certifications";
 import { ClientLogos } from "@/components/ClientLogos";
 import { ExpertsCluster } from "@/components/ExpertsCluster";
 import { Link } from "@/i18n/navigation";
+import { BTN } from "@/components/btn";
 import { alternatesFor } from "@/i18n/paths";
 import { PRODUCTS, ORIGIN_LIST } from "@/data/catalog";
 import { TEAM, CERTIFICATIONS, PARTNERS, CLIENTS } from "@/data/trust";
@@ -88,15 +89,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               </h1>
               <p className="mt-7 max-w-xl text-lg leading-relaxed text-oat/85">{t("heroIntro")}</p>
               <div className="mt-9 flex flex-wrap gap-3">
-                <Link
-                  href="/contact?need=samples"
-                  className="group inline-flex items-center gap-2 rounded-lg bg-lime px-6 py-3.5 text-sm font-semibold text-forest shadow-[0_6px_18px_-6px_rgba(140,197,65,0.7)] transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(140,197,65,0.85)]"
-                >
+                <Link href="/contact?need=samples" className={BTN.primary}>
                   {t("ctaQuote")}
-                  <span aria-hidden className="transition-transform group-hover:translate-x-0.5">→</span>
+                  <span aria-hidden className={BTN.arrow}>→</span>
                 </Link>
-                <Link href="/products" className="rounded-lg border border-oat/40 px-6 py-3.5 text-sm font-medium text-oat transition-colors hover:bg-oat/10">
-                  {t("ctaTrace")}
+                <Link href="/products" className={BTN.ghost}>
+                  {t("ctaTrace").replace(/\s*[→↗]\s*$/, "")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
                 </Link>
               </div>
             </Reveal>
@@ -421,10 +420,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   <div className="flex flex-col gap-4 md:items-end">
                     <Link
                       href="/contact?need=samples"
-                      className="inline-flex items-center gap-2 rounded-lg bg-amber px-7 py-4 text-sm font-semibold text-forest transition-transform hover:-translate-y-0.5"
+                      className={BTN.primary}
                     >
                       {t("ctaQuote")}
-                      <span>→</span>
+                      <span aria-hidden className={BTN.arrow}>→</span>
                     </Link>
                     <p className="mono max-w-[15rem] text-[11px] uppercase leading-relaxed tracking-wide text-oat/50 md:text-right">
                       {t("ctaNote")}

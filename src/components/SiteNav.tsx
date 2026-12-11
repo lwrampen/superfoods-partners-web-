@@ -82,7 +82,7 @@ export function SiteNav() {
             </svg>
             {t("login")}
           </a>
-          <Link href="/contact" className="hidden rounded-lg bg-green px-4 py-2 text-sm font-medium text-oat transition-opacity hover:opacity-90 md:inline-block">
+          <Link href="/contact" className="mono hidden h-9 items-center bg-forest px-4 text-[12px] font-medium uppercase tracking-[0.16em] text-oat transition-colors hover:bg-forest/85 md:inline-flex">
             {t("requestVolume")}
           </Link>
           <MobileMenu

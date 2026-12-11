@@ -5,13 +5,12 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { VariantSelector } from "@/components/VariantSelector";
-import { ProductHero } from "@/components/ProductHero";
+import { CountryShapes } from "@/components/CountryShapes";
+import { BTN } from "@/components/btn";
 import { OriginPassport } from "@/components/OriginPassport";
-import { Reveal } from "@/components/Reveal";
-import { SourcingMap } from "@/components/SourcingMap";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor, localizedUrl } from "@/i18n/paths";
-import { PRODUCTS, ORIGINS, LABELS, getProduct, originNote, originLabel } from "@/data/catalog";
+import { PRODUCTS, ORIGINS, LABELS, getProduct, originNote, originLabel, formsForOrigin } from "@/data/catalog";
 import { toCert } from "@/data/trust";
 import { localizeProduct, localizeOrigin, localizedBlurb, formLabel } from "@/data/content.i18n";
 import { POSTS, pick } from "@/data/insights";
@@ -62,6 +61,9 @@ export default async function ProductPage({
   const p = localizeProduct(base, locale);
   const t = await getTranslations("pdp");
   const tf = await getTranslations("faq");
+  const tnav = await getTranslations("nav");
+  const thome = await getTranslations("home");
+  const tcert = await getTranslations("certifications");
   const and = ` ${t("andWord")} `;
 
   const origins = p.originSlugs.map((s) => localizeOrigin(ORIGINS[s], locale));
@@ -142,6 +144,16 @@ export default async function ProductPage({
   };
   const jsonLd = [breadcrumb, productLd, faqLd];
 
+  // grades · origin · packaging · documentation (spec order is fixed in the catalogue); fewer specs → first four
+  const specs = p.specs ?? [];
+  const heroFacts = specs.length >= 6 ? specs.slice(2, 6) : specs.slice(0, 4);
+  // origins grouped by country, for the country cards
+  const countryGroups = [...new Set(origins.map((o) => o.country))].map((country) => {
+    const os = origins.filter((o) => o.country === country);
+    const baseCountry = ORIGINS[p.originSlugs[origins.findIndex((o) => o.country === country)]].country;
+    const forms = [...new Set(os.flatMap((o) => formsForOrigin(base, o.slug)))];
+    return { country, baseCountry, origins: os, forms: forms.map((f) => formLabel(f, locale)) };
+  });
   const lead = p.gallery?.[0];
   const strip = p.gallery?.slice(1) ?? [];
 
@@ -151,268 +163,311 @@ export default async function ProductPage({
       <main className="flex-1">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <ProductHero name={p.name} category={p.category} tagline={p.tagline} accent={p.accent} tint={p.tint} img={p.img} labelName={LABELS[p.label].name} labelHouse={LABELS[p.label].house} labelHref={LABELS[p.label].href} labelColor={LABELS[p.label].accentOnDark ?? LABELS[p.label].accent} />
-
-        {/* Intro — split: readable lead + one supporting image */}
-        <section className="mx-auto max-w-6xl px-6 pt-12 md:pt-16">
-          <div className="grid items-center gap-10 md:grid-cols-[1.05fr_0.95fr]">
-            <div>
-              <p className="mono text-[11px] uppercase tracking-widest" style={{ color: p.accent }}>
-                {t("bulkSupplier", { name: p.name.toLowerCase() })}
-              </p>
-              <p className="mt-4 text-lg leading-relaxed text-stone md:text-xl">{p.intro ?? p.description}</p>
-              <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3">
-                <Link
-                  href={`/contact?product=${p.slug}`}
-                  className="inline-block rounded-lg px-6 py-3.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
-                  style={{ backgroundColor: p.accent }}
-                >
-                  {t("requestQuote")}
+        {/* ---- Whole page in the product colour, as on Pure Matcha Partners ---- */}
+        <div style={{ backgroundColor: p.accent }} className="text-white">
+          {/* Opening */}
+          <section className="relative overflow-hidden">
+            <div className="mx-auto max-w-6xl px-6 pb-12 pt-10 md:pb-16">
+              <div className="flex items-start justify-between gap-6">
+                <Link href="/products" className="mono text-[11px] uppercase tracking-widest text-white/70 transition-colors hover:text-white">
+                  — {tnav("products")}
                 </Link>
-                <span className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("labReport")}</span>
+                {LABELS[p.label].href?.startsWith("/") ? (
+                  <Link href={LABELS[p.label].href!} className="mono text-[11px] uppercase tracking-widest text-white/70 transition-colors hover:text-white">
+                    {LABELS[p.label].name}
+                  </Link>
+                ) : LABELS[p.label].href ? (
+                  <a href={LABELS[p.label].href} target="_blank" rel="noopener" className="mono text-[11px] uppercase tracking-widest text-white/70 transition-colors hover:text-white">
+                    {LABELS[p.label].name} ↗
+                  </a>
+                ) : (
+                  <span className="mono text-[11px] uppercase tracking-widest text-white/70">{LABELS[p.label].name}</span>
+                )}
               </div>
-            </div>
-            {lead && (
-              <div>
-                <figure>
-                  <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-sand md:aspect-[5/6]">
-                    <Image src={lead.src} alt={lead.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 520px" priority />
-                  </div>
-                  {lead.caption && (
-                    <figcaption className="mono mt-2.5 text-[11px] leading-relaxed text-stone/60">{lead.caption}</figcaption>
-                  )}
-                </figure>
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* Order + at-a-glance */}
-        <section className="mx-auto max-w-6xl px-6 py-14 md:py-16">
-          <div className="grid gap-12 md:grid-cols-2">
-            <div>
-              <VariantSelector product={p} />
-              <p className="mono mt-4 flex items-center gap-2 text-[11px] uppercase text-stone/60">
-                <span className="h-2.5 w-2.5 rounded-full bg-amber" />
-                {t("everyBatch")}
-              </p>
-            </div>
-            <div>
-              <h2 className="display text-xl text-green">{t("atGlance")}</h2>
-              <dl className="mono mt-5 divide-y divide-stone/12 border-t border-stone/15 text-sm">
-                {[
-                  { label: t("leadTime"), value: t("leadValue") },
-                  { label: t("incoterms"), value: t("incotermsValue") },
-                  ...(p.specs ?? []),
-                ].map((s) => (
-                  <div key={s.label} className="flex items-baseline justify-between gap-6 py-3">
-                    <dt className="text-stone/50 uppercase text-[11px]">{s.label}</dt>
-                    <dd className="text-right text-green">{s.value}</dd>
-                  </div>
-                ))}
-              </dl>
-              <div className="mt-5 flex flex-wrap gap-2">
-                {p.certs.map(toCert).map((c) => (
-                  <span
-                    key={c.name}
-                    title={c.name}
-                    className="flex h-9 items-center gap-2 rounded-lg border border-stone/12 bg-white px-3"
-                  >
-                    {c.logo ? (
-                      <Image src={c.logo} alt={c.name} width={120} height={40} className="max-h-5 w-auto object-contain" />
-                    ) : (
-                      <span className="mono text-[10px] uppercase text-stone/70">{c.name}</span>
-                    )}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Grades — "which grade for what" (products that have grades, e.g. matcha) */}
-        {p.gradeNotes?.length ? (
-          <section className="border-t border-stone/10">
-            <div className="mx-auto max-w-6xl px-6 py-14 md:py-16">
-              <h2 className="display text-2xl text-green">{t("gradesTitle")}</h2>
-              <div className="mt-8 grid gap-4 sm:grid-cols-3">
-                {p.gradeNotes.map((g) => (
-                  <div key={g.grade} className="rounded-xl border border-stone/15 bg-sand p-6">
-                    <p className="mono text-[11px] uppercase tracking-wide" style={{ color: p.accent }}>{g.grade}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-stone">{g.use}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </section>
-        ) : null}
-
-        {/* Applications */}
-        {p.applications?.length ? (
-          <section className="border-t border-stone/10">
-            <div className="mx-auto max-w-6xl px-6 py-14 md:py-16">
-              <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-                <h2 className="display text-2xl text-green">{t("applications")}</h2>
-                <p className="max-w-md text-sm leading-relaxed text-stone/70">
-                  {t("applicationsBody", { name: p.name.toLowerCase() })}
+              <div className="relative mt-10">
+                <CountryShapes
+                  names={[...new Set(base.originSlugs.map((sl) => ORIGINS[sl].country))]}
+                  className="pointer-events-none absolute -top-6 right-0 hidden h-[110%] max-h-[420px] w-[44%] text-white/15 md:block"
+                  // silhouette in a lighter shade of the product colour
+                />
+                <h1 className="display relative max-w-4xl text-[clamp(3.6rem,11vw,9.5rem)] leading-[0.88]" style={{ color: p.tint }}>
+                  {p.name}
+                </h1>
+                <p className="relative mt-8 max-w-xl text-lg leading-relaxed md:text-xl" style={{ color: p.tint }}>
+                  {p.description}
                 </p>
+                <ul className="mono relative mt-7 flex flex-wrap gap-2 text-[11px] uppercase tracking-wide">
+                  {[
+                    p.forms.map((f) => formLabel(f, locale)).join(" & "),
+                    [...new Set(origins.map((o) => o.country))].join(" · "),
+                  ]
+                    .filter(Boolean)
+                    .map((c) => (
+                      <li key={c} className="border px-3 py-1.5" style={{ borderColor: `${p.tint}88`, color: p.tint }}>
+                        {c}
+                      </li>
+                    ))}
+                </ul>
+                <div className="relative mt-9 flex flex-wrap gap-3">
+                  <Link href={`/contact?need=samples&product=${p.slug}`} className={BTN.primary}>
+                    {thome("ctaQuote")}
+                    <span aria-hidden className={BTN.arrow}>→</span>
+                  </Link>
+                  <Link href={`/contact?product=${p.slug}`} className={BTN.ghost}>
+                    {tnav("requestVolume")}
+                    <span aria-hidden className={BTN.arrow}>→</span>
+                  </Link>
+                </div>
               </div>
-              <ul className="mt-7 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
-                {p.applications.map((a) => (
-                  <li key={a} className="flex items-center gap-2 rounded-lg border border-stone/12 bg-sand/50 px-3.5 py-3 text-sm text-stone">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: p.accent }} />
-                    {a}
-                  </li>
-                ))}
-              </ul>
             </div>
           </section>
-        ) : null}
 
-        {/* Extra farm / people photography */}
-        {strip.length > 0 && (
-          <section className="mx-auto max-w-6xl px-6 pt-14 md:pt-16">
-            <div className="grid gap-4 sm:grid-cols-2">
-              {strip.map((g, i) => (
-                <Reveal key={g.src} delay={i * 0.08}>
-                  <figure>
-                    <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-sand">
-                      <Image src={g.src} alt={g.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 560px" />
+          {/* Photo band */}
+          {p.img && (
+            <section className="mx-auto max-w-6xl px-6">
+              <div className="relative aspect-[16/6] w-full overflow-hidden">
+                <Image src={p.img} alt={p.name} fill priority sizes="(min-width: 1152px) 1104px, 100vw" className="object-cover" />
+              </div>
+            </section>
+          )}
+
+          {/* Spec sheet */}
+          <section className="mx-auto max-w-6xl px-6 py-14 md:py-20">
+            <div className="p-6 text-green md:p-10" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+              <p className="mono text-[11px] uppercase tracking-widest text-stone/70">— {t("atGlance")}</p>
+              <div className="mt-6 grid gap-12 md:grid-cols-2">
+                <div>
+                  <dl className="mono border-t border-stone/25 text-sm">
+                    {[
+                      { label: t("leadTime"), value: t("leadValue") },
+                      { label: t("incoterms"), value: t("incotermsValue") },
+                      ...(p.specs ?? []),
+                    ].map((s) => (
+                      <div key={s.label} className="grid grid-cols-[7.5rem_1fr] gap-4 border-b border-stone/20 py-3">
+                        <dt className="text-[11px] uppercase text-stone/70">{s.label}</dt>
+                        <dd className="text-green">{s.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  {p.applications?.length ? (
+                    <div className="mt-10">
+                      <h2 className="display text-2xl">{t("applications")}</h2>
+                      <ul className="mt-4 border-t border-stone/25 text-sm">
+                        {p.applications.map((a) => (
+                          <li key={a} className="flex items-center justify-between gap-4 border-b border-stone/20 py-3">
+                            <span>{a}</span>
+                            <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: p.accent }} />
+                          </li>
+                        ))}
+                      </ul>
                     </div>
-                    {g.caption && (
-                      <figcaption className="mono mt-2 text-[11px] leading-relaxed text-stone/60">{g.caption}</figcaption>
-                    )}
-                  </figure>
-                </Reveal>
-              ))}
+                  ) : null}
+                </div>
+                <div>
+                  <VariantSelector product={p} />
+                  <p className="mono mt-4 flex items-center gap-2 text-[11px] uppercase text-stone/70">
+                    <span className="h-2.5 w-2.5 rounded-full bg-amber" />
+                    {t("everyBatch")}
+                  </p>
+                  {p.grades?.length ? (
+                    <div className="mt-10">
+                      <h2 className="display text-2xl">{t("gradesTitle")}</h2>
+                      <ul className="mono mt-4 flex flex-wrap gap-2 text-[11px] uppercase">
+                        {p.grades.map((g) => (
+                          <li key={g} className="border border-stone/30 px-3 py-1.5">{g}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+                </div>
+              </div>
             </div>
           </section>
-        )}
 
-        {/* Where this comes from */}
-        <section className="border-t border-stone/10 bg-sand">
-          <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
-            <div className="grid items-center gap-8 md:grid-cols-[1fr_1.1fr]">
-              <div className="max-w-md">
-                <p className="mono text-[11px] uppercase tracking-widest" style={{ color: p.accent }}>{t("whereFrom")}</p>
-                <h2 className="mt-3 display text-2xl leading-tight text-green md:text-3xl">
+          {/* Where it comes from */}
+          <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+            <div className="grid gap-6 border-t border-white/20 pt-12 md:grid-cols-[1fr_1.1fr] md:gap-12">
+              <div>
+                <p className="mono text-[11px] uppercase tracking-widest text-white/70">— {t("whereFrom")}</p>
+                <h2 className="display mt-4 text-5xl leading-[0.95] md:text-6xl" style={{ color: p.tint }}>
                   {t("sourcedAtOrigin", { name: p.name.charAt(0) + p.name.slice(1).toLowerCase() })}
                 </h2>
-                <p className="mt-4 leading-relaxed text-stone">
-                  {origins.length > 1
-                    ? t("sourceMulti", { name: p.name.toLowerCase(), count: origins.length })
-                    : t("sourceSingle", { name: p.name.toLowerCase(), country: origins[0].country })}
-                </p>
-                <ul className="mono mt-6 flex flex-wrap gap-2">
-                  {origins.map((o) => (
-                    <li key={o.slug}>
-                      <Link href={`/origins/${o.slug}`} className="inline-block rounded-lg border border-stone/20 px-3 py-1.5 text-[11px] uppercase text-stone transition-colors hover:border-green hover:text-green">
-                        {originLabel(o)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
               </div>
-              <div className="rounded-2xl border border-stone/12 bg-oat/70 p-3 md:p-5">
-                <SourcingMap productSlug={p.slug} />
-              </div>
+              <p className="text-lg leading-relaxed text-white/85 md:pt-8">
+                {origins.length > 1
+                  ? t("sourceMulti", { name: p.name.toLowerCase(), count: origins.length })
+                  : t("sourceSingle", { name: p.name.toLowerCase(), country: origins[0].country })}
+              </p>
             </div>
-          </div>
-        </section>
+            <ul className="mt-10 grid gap-5 md:grid-cols-2">
+              {countryGroups.map((g) => (
+                <li key={g.country} className="relative overflow-hidden p-6 text-green md:p-8" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+                  <CountryShapes names={[g.baseCountry]} className="pointer-events-none absolute -right-4 top-4 h-[85%] w-[45%] opacity-25" />
+                  <h3 className="display relative text-4xl">{g.country}</h3>
+                  <ul className="mono relative mt-4 flex flex-wrap gap-2 text-[10px] uppercase">
+                    {g.forms.map((f) => (
+                      <li key={f} className="border border-green/40 px-2 py-1">{f}</li>
+                    ))}
+                  </ul>
+                  <ul className="mono relative mt-5 flex flex-wrap gap-2">
+                    {g.origins.map((o) => (
+                      <li key={o.slug}>
+                        <Link href={`/origins/${o.slug}`} className="inline-block border border-stone/30 px-2.5 py-1 text-[11px] uppercase text-stone transition-colors hover:border-green hover:text-green">
+                          {originLabel(o)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+          </section>
 
-        <OriginPassport origins={origins} notes={passportNotes} accent={p.accent} />
-
-        {/* Internal links */}
-        <section className="mx-auto max-w-6xl px-6 py-12">
-          <div className="grid gap-10 md:grid-cols-2">
-            <div>
-              <h2 className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("originsFor", { name: p.name.toLowerCase() })}</h2>
-              <ul className="mt-4 flex flex-wrap gap-2">
-                {origins.map((o) => (
-                  <li key={o.slug}>
-                    <Link href={`/origins/${o.slug}`} className="mono inline-block rounded-lg border border-stone/20 px-3 py-1.5 text-[11px] uppercase text-stone transition-colors hover:border-green hover:text-green">
-                      {originLabel(o)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            {related.length > 0 && (
-              <div>
-                <h2 className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("moreCatalogue")}</h2>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {related.map((r) => (
-                    <li key={r.slug}>
-                      <Link href={`/products/${r.slug}`} className="mono inline-block rounded-lg border border-stone/20 px-3 py-1.5 text-[11px] uppercase text-stone transition-colors hover:border-green hover:text-green">
-                        {r.name}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-                <Link href="/products" className="mono mt-4 inline-block text-[11px] uppercase tracking-wide text-green">{t("viewCatalogue")}</Link>
-              </div>
-            )}
-            <div className="md:col-span-2">
-              <Link
-                href={blend ? `/blending/${blend.slug}` : "/blending"}
-                className="group flex flex-wrap items-center justify-between gap-3 rounded-xl border border-stone/15 bg-sand px-5 py-4 transition-colors hover:border-green"
-              >
-                <span>
-                  <span className="mono block text-[10px] uppercase tracking-widest text-stone/50">{tb("pdpEyebrow")}</span>
-                  <span className="mt-1 block text-sm text-green">
-                    {blend ? tb("pdpBlend", { blend: tb(`blends.${blend.slug}.name`) }) : tb("pdpHub")}
-                  </span>
-                </span>
-                <span className="mono text-[11px] uppercase tracking-wide text-green">{tb("pdpCta")} →</span>
-              </Link>
-            </div>
-            {recipes.length > 0 && (
-              <div className="md:col-span-2">
-                <h2 className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("recipesFor", { name: p.name.toLowerCase() })}</h2>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {recipes.map((r) => (
-                    <li key={r.slug}>
-                      <Link href={`/recipes/${r.slug}`} className="inline-block rounded-lg border border-stone/20 px-3 py-1.5 text-sm text-stone transition-colors hover:border-green hover:text-green">
-                        {recipeCopy(r, locale).title}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-            {guides.length > 0 && (
-              <div className="md:col-span-2">
-                <h2 className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("guidesFor", { name: p.name.toLowerCase() })}</h2>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {guides.map((g) => (
-                    <li key={g.slug}>
-                      <Link href={`/insights/${g.slug}`} className="inline-block rounded-lg border border-stone/20 px-3 py-1.5 text-sm text-stone transition-colors hover:border-green hover:text-green">
-                        {pick(g.title, locale)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* FAQ */}
-        {faqs.length > 0 && (
-          <section className="border-t border-stone/10 bg-sand">
-            <div className="mx-auto max-w-3xl px-6 py-16 md:py-20">
-              <h2 className="display text-2xl text-green md:text-3xl">{t("faqHeading", { name: p.name.toLowerCase() })}</h2>
-              <dl className="mt-8 divide-y divide-stone/15">
-                {faqs.map((f) => (
-                  <div key={f.q} className="py-5">
-                    <dt className="font-medium text-green">{f.q}</dt>
-                    <dd className="mt-2 leading-relaxed text-stone">{f.a}</dd>
-                  </div>
-                ))}
-              </dl>
+          {/* Passport: the detail per origin, on a light panel */}
+          <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+            <div className="bg-oat text-stone">
+              <OriginPassport origins={origins} notes={passportNotes} accent={p.accent} />
             </div>
           </section>
-        )}
+
+          {/* Certified & lab-tested */}
+          <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+            <div className="grid gap-6 border-t border-white/20 pt-12 md:grid-cols-[1fr_1.1fr] md:gap-12">
+              <h2 className="display text-5xl leading-[0.95] md:text-6xl" style={{ color: p.tint }}>
+                {tcert("title")}
+              </h2>
+              <div>
+                <p className="text-lg leading-relaxed text-white/85">{t("everyBatch")}</p>
+                <div className="mt-6 flex flex-wrap gap-2">
+                  {p.certs.map(toCert).map((c) => (
+                    <span key={c.name} title={c.name} className="flex h-10 items-center gap-2 bg-oat px-3">
+                      {c.logo ? (
+                        <Image src={c.logo} alt={c.name} width={120} height={40} className="max-h-6 w-auto object-contain" />
+                      ) : (
+                        <span className="mono text-[10px] uppercase text-stone/70">{c.name}</span>
+                      )}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Guides and recipes */}
+          {(guides.length > 0 || recipes.length > 0) && (
+            <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+              <div className="border-t border-white/20 pt-12">
+                {guides.length > 0 && (
+                  <>
+                    <h2 className="display text-4xl md:text-5xl" style={{ color: p.tint }}>
+                      {t("guidesFor", { name: p.name })}
+                    </h2>
+                    <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                      {guides.map((g) => (
+                        <li key={g.slug}>
+                          <Link href={`/insights/${g.slug}`} className="group block">
+                            <div className="relative aspect-[4/3] w-full overflow-hidden bg-black/20">
+                              {g.hero && <Image src={g.hero} alt="" fill sizes="(min-width: 1024px) 360px, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />}
+                            </div>
+                            <h3 className="mt-4 text-lg font-medium leading-snug text-white">{pick(g.title, locale)}</h3>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                {recipes.length > 0 && (
+                  <div className={guides.length > 0 ? "mt-12" : ""}>
+                    <h2 className="mono text-[11px] uppercase tracking-widest text-white/70">— {t("recipesFor", { name: p.name.toLowerCase() })}</h2>
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {recipes.map((r) => (
+                        <li key={r.slug}>
+                          <Link href={`/recipes/${r.slug}`} className="inline-block border border-white/35 px-3 py-1.5 text-sm text-white transition-colors hover:bg-white/10">
+                            {recipeCopy(r, locale).title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </section>
+          )}
+
+          {/* FAQ */}
+          {faqs.length > 0 && (
+            <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+              <div className="grid gap-8 border-t border-white/20 pt-12 md:grid-cols-[1fr_1.6fr] md:gap-12">
+                <h2 className="display text-4xl leading-[0.98] md:text-5xl" style={{ color: p.tint }}>
+                  {t("faqHeading", { name: p.name.toLowerCase() })}
+                </h2>
+                <dl className="divide-y divide-white/20 border-y border-white/20">
+                  {faqs.map((f) => (
+                    <div key={f.q} className="py-5">
+                      <dt className="text-lg font-medium text-white">{f.q}</dt>
+                      <dd className="mt-2 leading-relaxed text-white/80">{f.a}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </section>
+          )}
+
+          {/* Taste it first */}
+          <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
+            <div className="flex flex-col items-start justify-between gap-8 p-8 text-green md:flex-row md:items-center md:p-12" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+              <div>
+                <h2 className="display text-4xl md:text-6xl">{thome("ctaQuote")}</h2>
+                <p className="mt-3 max-w-md text-stone">{t("labReport")}</p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <Link href={`/contact?need=samples&product=${p.slug}`} className={BTN.solid} style={{ backgroundColor: p.accent }}>
+                  {thome("ctaQuote")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
+                </Link>
+                <Link href={`/contact?product=${p.slug}`} className={`${BTN.solid} !bg-transparent !text-green border border-green/50 hover:!bg-green/5`}>
+                  {tnav("requestVolume")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
+                </Link>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        {/* The range */}
+        <section className="bg-oat">
+          <div className="mx-auto max-w-6xl px-6 py-14 md:py-20">
+            <div className="flex items-baseline justify-between gap-4">
+              <h2 className="mono text-[11px] uppercase tracking-widest text-stone/70">— {t("moreCatalogue")}</h2>
+              <Link href="/products" className="mono text-[11px] uppercase tracking-wide text-green">{t("viewCatalogue")}</Link>
+            </div>
+            <ul className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link href={`/products/${r.slug}`} className="group flex aspect-[4/3] flex-col justify-between p-5 transition-transform duration-300 hover:-translate-y-1" style={{ backgroundColor: r.accent, color: r.tint }}>
+                    <span className="display text-2xl leading-tight md:text-3xl">{r.name}</span>
+                    <span className="mono flex items-center justify-between text-[10px] uppercase tracking-wide">
+                      {[...new Set(r.originSlugs.map((sl) => ORIGINS[sl].country))].join(" · ")}
+                      <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href={blend ? `/blending/${blend.slug}` : "/blending"}
+              className="group mt-8 flex flex-wrap items-center justify-between gap-3 border border-stone/20 px-5 py-4 transition-colors hover:border-green"
+            >
+              <span>
+                <span className="mono block text-[10px] uppercase tracking-widest text-stone/60">{tb("pdpEyebrow")}</span>
+                <span className="mt-1 block text-sm text-green">
+                  {blend ? tb("pdpBlend", { blend: tb(`blends.${blend.slug}.name`) }) : tb("pdpHub")}
+                </span>
+              </span>
+              <span className="mono text-[11px] uppercase tracking-wide text-green">{tb("pdpCta")} →</span>
+            </Link>
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </>
