@@ -34,6 +34,8 @@ export async function generateMetadata({
 }
 
 const HERO_PHOTOS = [
+  // aerial of the harvester; on wide screens it is shifted right so the machine sits clear of the headline
+  { src: "/sample/harvest-aerial.webp", alt: "Aerial view of a tea harvester with full sacks moving between rows of tea bushes", className: "md:origin-left md:scale-125" },
   { src: "/photos/hero-shade-nets.jpg", alt: "A grower among the shade-grown tea gardens at harvest" },
   { src: "/photos/terraces.jpg", alt: "Tea terraces under a working sky at season" },
   { src: "/photos/grower-picker.jpg", alt: "A picker working the rows at harvest" },

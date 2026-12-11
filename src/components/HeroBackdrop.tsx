@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { useReducedMotion } from "motion/react";
 
-export type BackdropPhoto = { src: string; alt: string };
+export type BackdropPhoto = { src: string; alt: string; className?: string };
 
 /**
  * Full-bleed hero photography: the photos cross-fade slowly behind the hero copy,
@@ -32,7 +32,7 @@ export function HeroBackdrop({ photos, intervalMs = 6500 }: { photos: BackdropPh
           fill
           priority={i === 0}
           sizes="100vw"
-          className={`object-cover transition-opacity duration-[1400ms] ease-out ${i === active ? "opacity-100" : "opacity-0"}`}
+          className={`object-cover transition-opacity duration-[1400ms] ease-out ${p.className ?? ""} ${i === active ? "opacity-100" : "opacity-0"}`}
         />
       ))}
       <div className="absolute inset-0 bg-gradient-to-t from-forest/92 via-forest/62 to-forest/48" />
