@@ -304,7 +304,7 @@ export default async function ProductPage({
                 <li key={g.country} className="relative overflow-hidden p-6 text-green md:p-8" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #ffffff)` }}>
                   <CountryShapes names={[g.baseCountry]} className="pointer-events-none absolute -right-4 top-4 h-[85%] w-[45%] opacity-25" />
                   <h3 className="display relative text-4xl">{g.country}</h3>
-                  <ul className="mono relative mt-4 flex flex-wrap gap-2 text-[10px] uppercase">
+                  <ul className="mono relative mt-4 flex flex-wrap gap-2 text-[11px] uppercase">
                     {g.forms.map((f) => (
                       <li key={f} className="border border-green/40 px-2 py-1">{f}</li>
                     ))}
@@ -344,7 +344,7 @@ export default async function ProductPage({
                       {c.logo ? (
                         <Image src={c.logo} alt={c.name} width={120} height={40} className="max-h-6 w-auto object-contain" />
                       ) : (
-                        <span className="mono text-[10px] uppercase text-stone/70">{c.name}</span>
+                        <span className="mono text-[11px] uppercase text-stone/70">{c.name}</span>
                       )}
                     </span>
                   ))}
@@ -446,7 +446,7 @@ export default async function ProductPage({
                 <li key={r.slug}>
                   <Link href={`/products/${r.slug}`} className="group flex aspect-[4/3] flex-col justify-between p-5 transition-transform duration-300 hover:-translate-y-1" style={{ backgroundColor: r.accent, color: r.tint }}>
                     <span className="display text-2xl leading-tight md:text-3xl">{r.name}</span>
-                    <span className="mono flex items-center justify-between text-[10px] uppercase tracking-wide">
+                    <span className="mono flex items-center justify-between text-[11px] uppercase tracking-wide">
                       {[...new Set(r.originSlugs.map((sl) => ORIGINS[sl].country))].join(" · ")}
                       <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
                     </span>
@@ -459,7 +459,7 @@ export default async function ProductPage({
               className="group mt-8 flex flex-wrap items-center justify-between gap-3 border border-stone/20 px-5 py-4 transition-colors hover:border-green"
             >
               <span>
-                <span className="mono block text-[10px] uppercase tracking-widest text-stone/60">{tb("pdpEyebrow")}</span>
+                <span className="mono block text-[11px] uppercase tracking-widest text-stone/60">{tb("pdpEyebrow")}</span>
                 <span className="mt-1 block text-sm text-green">
                   {blend ? tb("pdpBlend", { blend: tb(`blends.${blend.slug}.name`) }) : tb("pdpHub")}
                 </span>

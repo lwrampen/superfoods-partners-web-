@@ -97,7 +97,7 @@ export default async function BlendingPage({ params }: { params: Promise<{ local
           <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4">
             {facts.map((f) => (
               <div key={f.l}>
-                <p className="mono text-[10px] uppercase tracking-widest text-stone/50">{f.l}</p>
+                <p className="mono text-[11px] uppercase tracking-widest text-stone/50">{f.l}</p>
                 <p className="mt-2 text-base text-green">{f.v}</p>
               </div>
             ))}
@@ -128,7 +128,7 @@ export default async function BlendingPage({ params }: { params: Promise<{ local
             ))}
             <Reveal delay={BLENDS.length * 0.06}>
               <Link href="/contact?service=blend" className="group flex aspect-[4/5] flex-col justify-between rounded-2xl border border-dashed border-stone/30 bg-sand p-6 transition-colors hover:border-green">
-                <span className="mono text-[10px] uppercase tracking-widest text-stone/60">{t("ownEyebrow")}</span>
+                <span className="mono text-[11px] uppercase tracking-widest text-stone/60">{t("ownEyebrow")}</span>
                 <span>
                   <span className="display block text-2xl leading-tight text-green">{t("ownTitle")}</span>
                   <span className="mt-3 block text-sm leading-relaxed text-stone">{t("ownBody")}</span>

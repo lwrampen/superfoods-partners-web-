@@ -97,14 +97,14 @@ export default async function OriginsPage({ params }: { params: Promise<{ locale
                   >
                     <span className="flex items-center gap-2">
                       <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: accent }} />
-                      <span className="mono text-[10px] uppercase tracking-wide text-stone/50">{o.country}</span>
+                      <span className="mono text-[11px] uppercase tracking-wide text-stone/50">{o.country}</span>
                     </span>
                     <p className="display mt-3 text-2xl text-green">{o.name}</p>
                     <p className="mono mt-1 text-[11px] uppercase text-stone/50">{o.coords}</p>
                     <p className="mt-4 text-sm text-stone">
                       {products.map((p) => localizeProduct(p, locale).name).join(" · ") || t("multipleLines")}
                     </p>
-                    <span className="mono mt-4 inline-flex items-center gap-1 text-[10px] uppercase text-stone/50 transition-colors group-hover:text-green">
+                    <span className="mono mt-4 inline-flex items-center gap-1 text-[11px] uppercase text-stone/50 transition-colors group-hover:text-green">
                       {t("viewOrigin")}
                       <span className="transition-transform group-hover:translate-x-1">→</span>
                     </span>

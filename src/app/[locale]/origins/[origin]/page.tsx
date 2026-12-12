@@ -108,7 +108,7 @@ export default async function OriginPage({ params }: { params: Promise<{ locale:
                         <div className="absolute inset-0 transition-opacity duration-700 ease-out group-hover:opacity-0" style={{ backgroundColor: p.accent }} />
                       </>
                     )}
-                    <span className="relative mono text-[10px] uppercase tracking-wide text-white/70">{p.category}</span>
+                    <span className="relative mono text-[11px] uppercase tracking-wide text-white/70">{p.category}</span>
                     <span className="relative display text-2xl" style={{ color: p.tint }}>{p.name}</span>
                   </Link>
                 </Reveal>

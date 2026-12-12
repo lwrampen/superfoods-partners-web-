@@ -127,7 +127,7 @@ export default async function RecipePage({ params }: { params: Promise<{ locale:
             <dl className="mono mt-10 flex flex-wrap gap-px overflow-hidden rounded-xl border border-stone/15 bg-stone/15 text-sm">
               {facts.map((f) => (
                 <div key={f.label} className="flex-1 basis-[130px] bg-sand px-4 py-3">
-                  <dt className="text-[10px] uppercase tracking-wide text-stone/50">{f.label}</dt>
+                  <dt className="text-[11px] uppercase tracking-wide text-stone/50">{f.label}</dt>
                   <dd className="mt-1 text-green">{f.value}</dd>
                 </div>
               ))}

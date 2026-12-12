@@ -107,7 +107,7 @@ function Dropdown({ className, locale, pathname }: { className: string; locale: 
               }`}
             >
               <span>{meta(l).native}</span>
-              <span className="mono text-[10px] uppercase tracking-wide text-stone/40">{meta(l).short}</span>
+              <span className="mono text-[11px] uppercase tracking-wide text-stone/40">{meta(l).short}</span>
             </Link>
           ))}
         </div>

@@ -52,7 +52,7 @@ export function TraceABatch() {
       <div className="grid gap-5 md:grid-cols-[0.92fr_1.08fr]">
         {/* LEFT — chain of custody */}
         <div className="flex flex-col rounded-2xl border border-stone/12 bg-white p-6 shadow-[0_1px_2px_rgba(20,39,27,0.05)]">
-          <span className="mono text-[10px] uppercase tracking-widest text-stone/50">{t("chain")}</span>
+          <span className="mono text-[11px] uppercase tracking-widest text-stone/50">{t("chain")}</span>
 
           <div className="relative mt-7 h-52">
             {/* rail */}
@@ -82,7 +82,7 @@ export function TraceABatch() {
           </div>
 
           <div className="mt-auto flex items-center justify-between border-t border-stone/10 pt-4">
-            <span className="mono text-[10px] uppercase tracking-wide text-stone/55">{p.origin}</span>
+            <span className="mono text-[11px] uppercase tracking-wide text-stone/55">{p.origin}</span>
             <span className="mono flex items-center gap-2 text-[11px] uppercase text-stone/70">
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: LIME }} /> {t("routed")}
             </span>
@@ -101,8 +101,8 @@ export function TraceABatch() {
             style={{ borderColor: `${p.accent}40` }}
           >
             <div className="flex items-center justify-between">
-              <span className="mono text-[10px] uppercase tracking-wide text-stone/55">{p.batch}</span>
-              <span className="mono text-[10px] uppercase" style={{ color: p.accent }}>
+              <span className="mono text-[11px] uppercase tracking-wide text-stone/55">{p.batch}</span>
+              <span className="mono text-[11px] uppercase" style={{ color: p.accent }}>
                 Verification Record™
               </span>
             </div>
@@ -112,7 +112,7 @@ export function TraceABatch() {
             <p className="mono mt-1 text-xs uppercase text-stone/70">
               {p.origin} · {p.coords}
             </p>
-            <p className="mono mt-6 text-[10px] uppercase tracking-widest text-stone/50">{t("testPanel")}</p>
+            <p className="mono mt-6 text-[11px] uppercase tracking-widest text-stone/50">{t("testPanel")}</p>
             <ul className="mt-3 space-y-2.5">
               {panel.map(([label, result], idx) => (
                 <motion.li
@@ -127,7 +127,7 @@ export function TraceABatch() {
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       transition={{ delay: 0.25 + idx * 0.26, type: "spring", stiffness: 380, damping: 14 }}
-                      className="flex h-4 w-4 items-center justify-center rounded-full text-[10px] text-white"
+                      className="flex h-4 w-4 items-center justify-center rounded-full text-[11px] text-white"
                       style={{ backgroundColor: p.accent }}
                     >
                       ✓
@@ -139,7 +139,7 @@ export function TraceABatch() {
               ))}
             </ul>
             <div className="mt-auto flex items-center justify-between border-t border-stone/10 pt-4">
-              <span className="mono text-[10px] uppercase text-stone/60">{p.certs}</span>
+              <span className="mono text-[11px] uppercase text-stone/60">{p.certs}</span>
               <span className="mono flex items-center gap-2 text-[11px] uppercase text-stone/70">
                 <span className="h-2 w-2 rounded-full" style={{ backgroundColor: LIME }} /> {t("routed")}
               </span>

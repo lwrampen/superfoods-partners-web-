@@ -108,7 +108,7 @@ export default async function BlendPage({ params }: { params: Promise<{ locale: 
           <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4">
             {specs.map((s) => (
               <div key={s.l}>
-                <p className="mono text-[10px] uppercase tracking-widest text-stone/50">{s.l}</p>
+                <p className="mono text-[11px] uppercase tracking-widest text-stone/50">{s.l}</p>
                 <p className="mt-2 text-base text-green">{s.v}</p>
               </div>
             ))}

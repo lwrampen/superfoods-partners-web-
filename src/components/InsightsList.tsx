@@ -23,7 +23,7 @@ export function InsightsList({ items, allLabel }: { items: InsightItem[]; allLab
   const [lead, ...rest] = shown;
 
   const chip = (active: boolean) =>
-    `mono border px-3 py-1.5 text-[11px] uppercase tracking-wide transition-colors ${
+    `mono border px-3 py-2 text-[11px] uppercase tracking-wide transition-colors ${
       active ? "border-green bg-green text-oat" : "border-stone/30 text-stone hover:border-green hover:text-green"
     }`;
 
@@ -62,10 +62,10 @@ export function InsightsList({ items, allLabel }: { items: InsightItem[]; allLab
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-sand">
               {p.hero && <Image src={p.hero} alt={p.heroAlt} fill sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />}
             </div>
-            <span className="mono mt-4 text-[10px] uppercase tracking-widest text-stone/60">{p.category}</span>
+            <span className="mono mt-4 text-[11px] uppercase tracking-widest text-stone/60">{p.category}</span>
             <h2 className="mt-2 text-xl font-semibold leading-snug text-green">{p.title}</h2>
             <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone">{p.dek}</p>
-            <span className="mono mt-4 text-[10px] uppercase tracking-wide text-stone/50">{p.meta}</span>
+            <span className="mono mt-4 text-[11px] uppercase tracking-wide text-stone/50">{p.meta}</span>
           </Link>
         ))}
       </div>

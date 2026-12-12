@@ -81,7 +81,7 @@ export default async function PackagingPage({ params }: { params: Promise<{ loca
               {FORMATS.map(({ key, Art }) => (
                 <div key={key} className="flex flex-col items-center rounded-xl bg-oat p-4">
                   <Art className="h-28 w-24" />
-                  <span className="mono mt-2 text-[10px] uppercase tracking-widest text-stone/60">{t(`formats.${key}.title`)}</span>
+                  <span className="mono mt-2 text-[11px] uppercase tracking-widest text-stone/60">{t(`formats.${key}.title`)}</span>
                 </div>
               ))}
             </div>
@@ -93,7 +93,7 @@ export default async function PackagingPage({ params }: { params: Promise<{ loca
           <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-3">
             {(["moq", "branding", "documentation"] as const).map((f) => (
               <div key={f}>
-                <p className="mono text-[10px] uppercase tracking-widest text-stone/50">{t(`facts.${f}L`)}</p>
+                <p className="mono text-[11px] uppercase tracking-widest text-stone/50">{t(`facts.${f}L`)}</p>
                 <p className="mt-2 text-base text-green">{t(`facts.${f}V`, { kg: PACKAGING_MOQ_KG })}</p>
               </div>
             ))}

@@ -77,7 +77,7 @@ export function OriginMap() {
     <div className="rounded-xl border border-stone/15 bg-sand p-6">
       <div className="flex items-center justify-between">
         <p className="mono text-[11px] uppercase text-stone/70">Now sourcing</p>
-        <span className="mono flex items-center gap-1.5 text-[10px] uppercase text-amber">
+        <span className="mono flex items-center gap-1.5 text-[11px] uppercase text-amber">
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-amber" />
@@ -141,7 +141,7 @@ export function OriginMap() {
         <circle cx={HUB.x} cy={HUB.y} r={6} fill="#E0A23E" />
       </svg>
 
-      <p className="mono mt-3 text-[10px] uppercase text-stone/60">
+      <p className="mono mt-3 text-[11px] uppercase text-stone/60">
         1 hub · hong kong · 22.32°N 114.17°E
       </p>
     </div>

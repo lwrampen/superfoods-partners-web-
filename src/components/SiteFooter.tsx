@@ -33,12 +33,12 @@ export function SiteFooter() {
         <div className="grid grid-cols-2 gap-x-10 gap-y-8 sm:grid-cols-3">
           {/* Direct links to every product — a crawl path from every page. */}
           <div className="flex flex-col gap-4 text-sm">
-            <span className="mono text-[10px] uppercase tracking-wide text-oat/40">{t("catalogue")}</span>
+            <span className="mono text-[11px] uppercase tracking-wide text-oat/40">{t("catalogue")}</span>
             {LABEL_ORDER.map((id) => {
               const L = LABELS[id];
               return (
-                <div key={id} className="flex flex-col gap-1.5">
-                  <span className="mono flex items-center gap-1.5 text-[10px] uppercase tracking-wide text-oat/30">
+                <div key={id} className="flex flex-col gap-0">
+                  <span className="mono flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-oat/30">
                     <span
                       className="h-1.5 w-1.5 rounded-full"
                       style={{ backgroundColor: L.house ? "rgba(246,246,243,0.4)" : (L.accentOnDark ?? L.accent) }}
@@ -46,56 +46,56 @@ export function SiteFooter() {
                     {L.name}
                   </span>
                   {PRODUCTS.filter((p) => p.label === id).map((p) => (
-                    <Link key={p.slug} href={`/products/${p.slug}`} className="capitalize hover:text-oat">
+                    <Link key={p.slug} href={`/products/${p.slug}`} className="block py-2 capitalize hover:text-oat">
                       {p.name.toLowerCase()}
                     </Link>
                   ))}
                 </div>
               );
             })}
-            <Link href="/products" className="text-oat/50 hover:text-oat">{t("allProducts")}</Link>
+            <Link href="/products" className="block py-2 text-oat/50 hover:text-oat">{t("allProducts")}</Link>
           </div>
 
           {/* Direct links to every origin page, grouped by country. */}
           <div className="col-span-2 flex flex-col gap-3 text-sm sm:col-span-1">
-            <span className="mono text-[10px] uppercase tracking-wide text-oat/40">{t("origins")}</span>
+            <span className="mono text-[11px] uppercase tracking-wide text-oat/40">{t("origins")}</span>
             {Object.entries(ORIGINS_BY_COUNTRY).map(([country, origins]) => (
               <div key={country} className="flex flex-col gap-1">
-                <span className="mono text-[10px] uppercase text-oat/30">{tc.has(country) ? tc(country) : country}</span>
-                <div className="flex flex-wrap gap-x-3 gap-y-1">
+                <span className="mono text-[11px] uppercase text-oat/30">{tc.has(country) ? tc(country) : country}</span>
+                <div className="flex flex-wrap gap-x-3 gap-y-0">
                   {origins.map((o) => (
-                    <Link key={o.slug} href={`/origins/${o.slug}`} className="hover:text-oat">
+                    <Link key={o.slug} href={`/origins/${o.slug}`} className="inline-block py-2 hover:text-oat">
                       {o.name}
                     </Link>
                   ))}
                 </div>
               </div>
             ))}
-            <Link href="/origins" className="mt-1 text-oat/50 hover:text-oat">{t("allOrigins")}</Link>
+            <Link href="/origins" className="block py-2 text-oat/50 hover:text-oat">{t("allOrigins")}</Link>
           </div>
 
-          <div className="flex flex-col gap-2 text-sm">
-            <span className="mono text-[10px] uppercase tracking-wide text-oat/40">{t("company")}</span>
-            <Link href="/blending" className="hover:text-oat">{t("blending")}</Link>
-            <Link href="/packaging" className="hover:text-oat">{t("packaging")}</Link>
-            {allRecipes().length ? <Link href="/recipes" className="hover:text-oat">{t("recipes")}</Link> : null}
-            <Link href="/verification" className="hover:text-oat">{t("verification")}</Link>
-            <Link href="/company" className="hover:text-oat">{t("about")}</Link>
-            <Link href="/contact" className="hover:text-oat">{t("contact")}</Link>
+          <div className="flex flex-col gap-0 text-sm">
+            <span className="mono pb-1 text-[11px] uppercase tracking-wide text-oat/40">{t("company")}</span>
+            <Link href="/blending" className="block py-2 hover:text-oat">{t("blending")}</Link>
+            <Link href="/packaging" className="block py-2 hover:text-oat">{t("packaging")}</Link>
+            {allRecipes().length ? <Link href="/recipes" className="block py-2 hover:text-oat">{t("recipes")}</Link> : null}
+            <Link href="/verification" className="block py-2 hover:text-oat">{t("verification")}</Link>
+            <Link href="/company" className="block py-2 hover:text-oat">{t("about")}</Link>
+            <Link href="/contact" className="block py-2 hover:text-oat">{t("contact")}</Link>
             <div className="mono mt-3 text-[11px] uppercase leading-relaxed text-oat/50">
               <p className="text-oat/40">{t("locations")}</p>
               <p>
-                <Link href="/hong-kong" className="hover:text-oat">Hong Kong</Link> · Amsterdam · Los Angeles
+                <Link href="/hong-kong" className="inline-block py-1.5 hover:text-oat">Hong Kong</Link> · Amsterdam · Los Angeles
               </p>
             </div>
-            <Link href="/contact" className="mt-2 inline-block text-amber hover:underline">{t("requestQuote")}</Link>
+            <Link href="/contact" className="mt-2 inline-block py-2 text-amber hover:underline">{t("requestQuote")}</Link>
           </div>
         </div>
       </div>
       {/* Registered operating entities — every company is Superfoods Partners */}
       <div className="border-t border-oat/10">
         <div className="mx-auto max-w-6xl px-6 py-8">
-          <span className="mono text-[10px] uppercase tracking-wide text-oat/40">{t("entities")}</span>
+          <span className="mono text-[11px] uppercase tracking-wide text-oat/40">{t("entities")}</span>
           <div className="mt-3 grid gap-6 sm:grid-cols-3">
             {ENTITIES.map((e) => (
               <div key={e.code}>

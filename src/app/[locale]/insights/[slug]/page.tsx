@@ -160,7 +160,7 @@ export default async function InsightPost({
                   <thead>
                     <tr>
                       {tbl.columns.map((c, ci) => (
-                        <th key={ci} className="mono border-b border-stone/15 bg-sand px-4 py-3 text-left text-[10px] uppercase tracking-wide text-stone/60">{c}</th>
+                        <th key={ci} className="mono border-b border-stone/15 bg-sand px-4 py-3 text-left text-[11px] uppercase tracking-wide text-stone/60">{c}</th>
                       ))}
                     </tr>
                   </thead>
