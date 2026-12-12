@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
-import { TinArt, PouchArt } from "@/components/PackagingArt";
 
 export type ServiceLink = { name: string; href: string };
 export type ServicesCopy = {
@@ -72,42 +71,50 @@ export function ServicesMenu({ copy }: { copy: ServicesCopy }) {
           open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-1 opacity-0"
         }`}
       >
-        <div className="grid grid-cols-1 overflow-hidden rounded-2xl border border-stone/15 bg-oat shadow-[0_30px_80px_-40px_rgba(20,39,27,0.5)] sm:grid-cols-[1.15fr_1fr]">
-          {/* blending */}
-          <div className="p-7">
-            <Link href={blending.href} className="group block">
-              <span className="display text-lg text-green">{blending.title}</span>
-              <span className="mt-1 block text-sm leading-relaxed text-stone">{blending.desc}</span>
+        <div className="overflow-hidden border border-stone/15 bg-oat shadow-[0_30px_80px_-40px_rgba(20,39,27,0.5)]">
+          <ul className="grid grid-cols-2 gap-x-6 p-4">
+            <li>
+              <Link href={blending.href} className="group flex h-full items-start gap-4 px-3 py-3 transition-colors hover:bg-sand">
+                <span aria-hidden className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-green text-oat">
+                  <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="7" cy="10" r="4.5" /><circle cx="13" cy="10" r="4.5" /></svg>
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-[15px] font-semibold leading-tight text-green">{blending.title}</span>
+                  <span className="mt-0.5 block text-[13px] leading-snug text-stone/80">{blending.desc}</span>
+                </span>
+              </Link>
+            </li>
+            <li>
+              <Link href={packaging.href} className="group flex h-full items-start gap-4 px-3 py-3 transition-colors hover:bg-sand">
+                <span aria-hidden className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-lime text-forest">
+                  <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="4.5" y="6" width="11" height="10" rx="1.5" /><path d="M7 6V4.5h6V6" /></svg>
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-[15px] font-semibold leading-tight text-green">{packaging.title}</span>
+                  <span className="mt-0.5 block text-[13px] leading-snug text-stone/80">{packaging.desc}</span>
+                </span>
+              </Link>
+            </li>
+          </ul>
+          <ul className="mono flex flex-wrap gap-x-5 gap-y-1 border-t border-stone/15 px-7 pt-4 text-[11px] uppercase tracking-wide text-stone/70">
+            {blending.items.map((b) => (
+              <li key={b.href}>
+                <Link href={b.href} className="transition-colors hover:text-green">{b.name}</Link>
+              </li>
+            ))}
+          </ul>
+          <div className="grid grid-cols-2 gap-x-6 px-4 pb-2 pt-2">
+            <Link href={blending.href} className="group block px-3 py-3 transition-colors hover:bg-sand">
+              <span className="block text-[15px] font-semibold text-green">
+                {blending.more} <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+              </span>
             </Link>
-            <ul className="mt-4 flex flex-col gap-0.5 border-t border-stone/10 pt-3">
-              {blending.items.map((b) => (
-                <li key={b.href}>
-                  <Link
-                    href={b.href}
-                    className="group flex items-center justify-between gap-2 rounded-md py-1 text-sm text-stone transition-colors hover:text-green"
-                  >
-                    {b.name}
-                    <span className="text-stone/30 opacity-0 transition-opacity group-hover:opacity-100">→</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <Link href={blending.href} className="mono mt-4 inline-block text-[11px] uppercase tracking-wide text-green">
-              {blending.more} →
+            <Link href={packaging.href} className="group block px-3 py-3 transition-colors hover:bg-sand">
+              <span className="block text-[15px] font-semibold text-green">
+                {packaging.more} <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+              </span>
             </Link>
           </div>
-          {/* packaging */}
-          <Link href={packaging.href} className="group flex flex-col justify-between bg-sand p-7 transition-colors hover:bg-sand/70">
-            <span>
-              <span className="display block text-lg text-green">{packaging.title}</span>
-              <span className="mt-1 block text-sm leading-relaxed text-stone">{packaging.desc}</span>
-            </span>
-            <span className="mt-5 flex gap-2">
-              <TinArt className="h-16 w-14" />
-              <PouchArt className="h-16 w-14" />
-            </span>
-            <span className="mono mt-4 inline-block text-[11px] uppercase tracking-wide text-green">{packaging.more} →</span>
-          </Link>
         </div>
       </div>
     </div>

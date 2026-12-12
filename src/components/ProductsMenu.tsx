@@ -3,33 +3,25 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 
-export type MenuProduct = { slug: string; name: string };
-export type MenuGroup = {
-  id: string;
-  name: string;
-  house: boolean;
-  accent?: string;
-  items: MenuProduct[];
-};
+export type MenuProduct = { slug: string; name: string; tagline: string; accent: string; tint: string };
 export type MenuCopy = {
-  specialist: string;
-  house: string;
   byOrigin: string;
   allOrigins: string;
   allProducts: string;
   originsNote: string;
+  productsNote: string;
 };
 
-// Desktop "Products" mega-menu: the catalogue by label, with an origins rail.
-// Copy arrives pre-translated as props (same pattern as MobileMenu) so this
-// stays a purely presentational client component.
+// Desktop "Products" menu, in the Pure Matcha Partners manner: one row per product with its colour, its name and
+// one line on what it is; the two overview links at the foot. Copy arrives pre-translated as props (same pattern as
+// MobileMenu) so this stays a purely presentational client component.
 export function ProductsMenu({
   label,
-  groups,
+  items,
   copy,
 }: {
   label: string;
-  groups: MenuGroup[];
+  items: MenuProduct[];
   copy: MenuCopy;
 }) {
   const [open, setOpen] = useState(false);
@@ -87,59 +79,43 @@ export function ProductsMenu({
       </button>
 
       <div
-        className={`absolute left-0 top-[calc(100%+0.9rem)] z-50 w-[min(88vw,720px)] transition-all duration-150 ${
+        className={`absolute left-1/2 top-[calc(100%+0.9rem)] z-50 w-[min(92vw,700px)] -translate-x-1/2 transition-all duration-150 ${
           open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-1 opacity-0"
         }`}
       >
-        <div className="grid grid-cols-1 overflow-hidden rounded-2xl border border-stone/15 bg-oat shadow-[0_30px_80px_-40px_rgba(20,39,27,0.5)] sm:grid-cols-[1.7fr_1fr]">
-          {/* products, grouped by label */}
-          <div className="grid grid-cols-2 gap-x-6 gap-y-7 p-7">
-            {groups.map((g) => (
-              <div key={g.id}>
-                <div className="flex items-center gap-2">
+        <div className="overflow-hidden border border-stone/15 bg-oat shadow-[0_30px_80px_-40px_rgba(20,39,27,0.5)]">
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-1 p-4">
+            {items.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/products/${p.slug}`}
+                  className="group flex items-center gap-4 px-3 py-3 transition-colors hover:bg-sand"
+                >
                   <span
-                    className="h-2 w-2 rounded-full"
-                    style={{ backgroundColor: g.house ? "#16240F" : g.accent }}
+                    aria-hidden
+                    className="h-10 w-10 shrink-0 rounded-md border border-stone/10"
+                    style={{ background: `linear-gradient(135deg, ${p.accent} 55%, ${p.tint} 55%)` }}
                   />
-                  <span className="display text-sm text-green">{g.name}</span>
-                </div>
-                <p className="mono mt-1 mb-3 text-[9px] uppercase tracking-widest text-stone/40">
-                  {g.house ? copy.house : copy.specialist}
-                </p>
-                <ul className="flex flex-col gap-0.5">
-                  {g.items.map((p) => (
-                    <li key={p.slug}>
-                      <Link
-                        href={`/products/${p.slug}`}
-                        className="group flex items-center justify-between gap-2 rounded-md py-1 text-sm capitalize text-stone transition-colors hover:text-green"
-                      >
-                        {p.name.toLowerCase()}
-                        <span className="text-stone/30 opacity-0 transition-opacity group-hover:opacity-100">
-                          →
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                  <span className="min-w-0">
+                    <span className="block text-[15px] font-semibold leading-tight text-green">{p.name.charAt(0) + p.name.slice(1).toLowerCase()}</span>
+                    <span className="mt-0.5 line-clamp-2 block text-[13px] leading-snug text-stone/80">{p.tagline}</span>
+                  </span>
+                </Link>
+              </li>
             ))}
-          </div>
-
-          {/* origins rail */}
-          <div className="flex flex-col gap-3 border-t border-stone/10 bg-sand p-7 sm:border-l sm:border-t-0">
-            <span className="mono text-[9px] uppercase tracking-widest text-stone/40">{copy.byOrigin}</span>
-            <p className="text-sm leading-relaxed text-stone/80">{copy.originsNote}</p>
-            <Link
-              href="/origins"
-              className="mono inline-flex items-center gap-1 text-[11px] uppercase tracking-wide text-green hover:underline"
-            >
-              {copy.allOrigins} →
+          </ul>
+          <div className="grid grid-cols-2 gap-x-6 border-t border-stone/15 bg-sand/60 px-4 py-2">
+            <Link href="/products" className="group block px-3 py-3 transition-colors hover:bg-sand">
+              <span className="block text-[15px] font-semibold text-green">
+                {copy.allProducts} <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+              </span>
+              <span className="mt-0.5 block text-[13px] text-stone/80">{copy.productsNote}</span>
             </Link>
-            <Link
-              href="/products"
-              className="mono mt-auto inline-flex items-center justify-center gap-1 rounded-lg bg-green px-3 py-2.5 text-[11px] uppercase tracking-wide text-oat transition-opacity hover:opacity-90"
-            >
-              {copy.allProducts} →
+            <Link href="/origins" className="group block px-3 py-3 transition-colors hover:bg-sand">
+              <span className="block text-[15px] font-semibold text-green">
+                {copy.byOrigin} <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">→</span>
+              </span>
+              <span className="mt-0.5 block text-[13px] text-stone/80">{copy.originsNote}</span>
             </Link>
           </div>
         </div>
