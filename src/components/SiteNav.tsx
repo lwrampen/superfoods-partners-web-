@@ -1,12 +1,13 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MobileMenu } from "@/components/MobileMenu";
 import { ProductsMenu } from "@/components/ProductsMenu";
 import { ServicesMenu, type ServicesCopy } from "@/components/ServicesMenu";
 import { BLENDS, BLEND_MOQ_KG } from "@/data/blends";
 import { LangSwitch } from "@/components/LangSwitch";
-import { PRODUCTS, LABELS, ORIGIN_LIST, type LabelId } from "@/data/catalog";
+import { PRODUCTS, ORIGIN_LIST } from "@/data/catalog";
+import { localizeProduct } from "@/data/content.i18n";
 
 // Products + Origins now live inside the Products mega-menu, so the flat nav
 // carries only the remaining top-level destinations.
@@ -19,10 +20,10 @@ const NAV = [
 // Client portal (Shopify) shared with Pure Matcha Partners
 const SHOP_URL = "https://shop.purematchapartners.com";
 
-const LABEL_ORDER: LabelId[] = ["pmp", "pup", "sfp"];
-
 export function SiteNav() {
   const t = useTranslations("nav");
+  const tc = useTranslations("catalog");
+  const locale = useLocale();
   const links = NAV.map((l) => ({ label: t(l.key), href: l.href }));
   const tb = useTranslations("blending");
   const services: ServicesCopy = {
@@ -39,19 +40,15 @@ export function SiteNav() {
 
   // Slim, serialisable data for the (client) menus — the full catalogue never
   // reaches the client bundle.
-  const productGroups = LABEL_ORDER.map((id) => ({
-    id,
-    name: LABELS[id].name,
-    house: LABELS[id].house,
-    accent: LABELS[id].accent,
-    items: PRODUCTS.filter((p) => p.label === id).map((p) => ({ slug: p.slug, name: p.name })),
-  }));
+  const productItems = PRODUCTS.map((p) => {
+    const lp = localizeProduct(p, locale);
+    return { slug: p.slug, name: lp.name, tagline: lp.tagline, accent: p.accent, tint: p.tint };
+  });
   const menuCopy = {
-    specialist: t("specialist"),
-    house: t("house"),
     byOrigin: t("byOrigin"),
     allOrigins: t("allOrigins"),
     allProducts: t("allProducts"),
+    productsNote: tc("lines", { count: PRODUCTS.length }),
     originsNote: t("originsNote", {
       origins: ORIGIN_LIST.length,
       countries: new Set(ORIGIN_LIST.map((o) => o.country)).size,
@@ -65,7 +62,7 @@ export function SiteNav() {
           <Image src="/logos/sfp-lockup-dark.svg" alt="Superfoods Partners" width={109} height={40} priority />
         </Link>
         <div className="hidden items-center gap-8 md:flex">
-          <ProductsMenu label={t("products")} groups={productGroups} copy={menuCopy} />
+          <ProductsMenu label={t("products")} items={productItems} copy={menuCopy} />
           <ServicesMenu copy={services} />
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="text-sm text-stone transition-colors hover:text-green">
@@ -91,7 +88,7 @@ export function SiteNav() {
             login={{ href: SHOP_URL, label: t("login") }}
             productsLabel={t("products")}
             originsLabel={t("origins")}
-            productGroups={productGroups}
+            productItems={productItems}
             copy={menuCopy}
             services={services}
           />

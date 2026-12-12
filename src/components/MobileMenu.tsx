@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Link } from "@/i18n/navigation";
 import { LangSwitch } from "@/components/LangSwitch";
-import type { MenuGroup, MenuCopy } from "@/components/ProductsMenu";
+import type { MenuProduct, MenuCopy } from "@/components/ProductsMenu";
 import type { ServicesCopy } from "@/components/ServicesMenu";
 
 type NavLink = { label: string; href: string };
@@ -15,7 +15,7 @@ export function MobileMenu({
   login,
   productsLabel,
   originsLabel,
-  productGroups,
+  productItems,
   copy,
   services,
 }: {
@@ -24,7 +24,7 @@ export function MobileMenu({
   login?: { href: string; label: string };
   productsLabel: string;
   originsLabel: string;
-  productGroups: MenuGroup[];
+  productItems: MenuProduct[];
   copy: MenuCopy;
   services: ServicesCopy;
 }) {
@@ -120,33 +120,23 @@ export function MobileMenu({
                       className="overflow-hidden border-b border-stone/10"
                     >
                       <div className="flex flex-col gap-4 py-4">
-                        {productGroups.map((g) => (
-                          <div key={g.id}>
-                            <div className="flex items-center gap-2">
-                              <span
-                                className="h-2 w-2 rounded-full"
-                                style={{ backgroundColor: g.house ? "#16240F" : g.accent }}
-                              />
-                              <span className="display text-sm text-green">{g.name}</span>
-                              <span className="mono text-[9px] uppercase tracking-widest text-stone/40">
-                                {g.house ? copy.house : copy.specialist}
-                              </span>
-                            </div>
-                            <ul className="mt-2 flex flex-col">
-                              {g.items.map((p) => (
-                                <li key={p.slug}>
-                                  <Link
-                                    href={`/products/${p.slug}`}
-                                    onClick={close}
-                                    className="block py-1.5 pl-4 text-sm capitalize text-stone transition-colors hover:text-green"
-                                  >
-                                    {p.name.toLowerCase()}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        ))}
+                        <ul className="flex flex-col">
+                          {productItems.map((p) => (
+                            <li key={p.slug}>
+                              <Link href={`/products/${p.slug}`} onClick={close} className="flex items-center gap-3 py-2.5">
+                                <span
+                                  aria-hidden
+                                  className="h-8 w-8 shrink-0 rounded-md border border-stone/10"
+                                  style={{ background: `linear-gradient(135deg, ${p.accent} 55%, ${p.tint} 55%)` }}
+                                />
+                                <span className="min-w-0">
+                                  <span className="block text-[15px] font-semibold leading-tight text-green">{p.name.charAt(0) + p.name.slice(1).toLowerCase()}</span>
+                                  <span className="line-clamp-2 block text-[13px] leading-snug text-stone/80">{p.tagline}</span>
+                                </span>
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
                         <div className="flex flex-col gap-1 pt-1">
                           <Link
                             href="/products"
