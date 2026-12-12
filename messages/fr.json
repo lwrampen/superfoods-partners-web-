@@ -54,6 +54,16 @@
     "Egypt": "Égypte"
   },
   "home": {
+    "faq": {
+      "items": [
+        { "q": "Que puis-je commander, et en quelles quantités ?", "a": "Des quantités d’échantillon jusqu’aux conteneurs complets, cotées et conditionnées en kg ou en lb. Les blends sur mesure démarrent à 100 kg." },
+        { "q": "Quels documents accompagnent chaque lot ?", "a": "Chaque lot est expédié avec un certificat d’analyse et un Verification Record, ce qui permet de le retracer jusqu’au lot." },
+        { "q": "D’où vient votre produit ?", "a": "De 13 origines dans 4 pays, gérées à la source. Nous travaillons avec des producteurs, et chaque lot est analysé et documenté avant l’expédition." },
+        { "q": "Quel est le délai de livraison, et à quelles conditions ?", "a": "Le délai habituel est de 2 à 4 semaines, coté FOB, CIF ou DDP." },
+        { "q": "Proposez-vous de la marque privée et des blends sur mesure ?", "a": "Oui. Nous développons avec vous des blends sur mesure dès 100 kg et pouvons livrer sous votre propre marque, avec boîtes, sachets et emballages personnalisés à votre image." },
+        { "q": "Comment obtenir un échantillon ou un devis ?", "a": "Envoyez votre cahier des charges via le formulaire de demande. Une personne vous répond dans votre fuseau horaire, avec un rapport de laboratoire et un devis sous 48 heures." }
+      ]
+    },
     "metaTitle": "Fournisseur grossiste de matcha et superaliments — de la source à l'échelle",
     "metaDescription": "Matcha et superaliments en poudre en gros pour fabricants — sourcés en direct, chaque lot testé en laboratoire (JAS, EU & USDA Organic) et rendus constants par une production guidée par la science, l'assemblage et le support d'application. De l'échantillon au conteneur complet. Demandez un devis.",
     "heroEyebrow": "Superaliments en poudre · une maison d'ingrédients moderne",

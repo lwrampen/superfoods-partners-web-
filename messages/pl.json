@@ -54,6 +54,16 @@
     "Egypt": "Egipt"
   },
   "home": {
+    "faq": {
+      "items": [
+        { "q": "Co mogę zamówić i w jakich ilościach?", "a": "Od ilości próbnych po pełne kontenery, wyceniane i pakowane w kg lub lb. Blendy na zamówienie zaczynają się od 100 kg." },
+        { "q": "Jakie dokumenty dołączamy do każdej partii?", "a": "Każda partia jest wysyłana ze świadectwem analizy i Verification Record, dzięki czemu można ją prześledzić do konkretnej partii." },
+        { "q": "Skąd pochodzi Wasz produkt?", "a": "Z 13 źródeł w 4 krajach, zarządzanych u źródła. Współpracujemy z plantatorami, a każda partia jest badana i dokumentowana przed wysyłką." },
+        { "q": "Jak długo trwa dostawa i na jakich warunkach?", "a": "Typowy czas realizacji to 2–4 tygodnie, wycena FOB, CIF lub DDP." },
+        { "q": "Czy oferujecie private label i blendy na zamówienie?", "a": "Tak. Opracowujemy z Tobą blendy na zamówienie od 100 kg i możemy dostarczać pod Twoją marką, z puszkami, saszetkami i opakowaniami z Twoim brandingiem." },
+        { "q": "Jak dostać próbkę lub wycenę?", "a": "Wyślij specyfikację przez formularz zapytania. Odpowiada konkretna osoba, w Twojej strefie czasowej, z raportem laboratoryjnym i wyceną w ciągu 48 godzin." }
+      ]
+    },
     "metaTitle": "Hurtowy dostawca matchy i superfoods — od źródła do skali",
     "metaDescription": "Matcha i superfoods w proszku hurtowo dla producentów — z bezpośredniego źródła, każda partia badana laboratoryjnie (JAS, EU i USDA Organic) i ujednolicona dzięki produkcji opartej na nauce, blendowaniu i wsparciu aplikacyjnym. Od próbki po pełny kontener. Poproś o wycenę.",
     "heroEyebrow": "Superfoods w proszku · nowoczesny dom składników",

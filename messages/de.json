@@ -54,6 +54,16 @@
     "Egypt": "Ägypten"
   },
   "home": {
+    "faq": {
+      "items": [
+        { "q": "Was kann ich bestellen, und in welchen Mengen?", "a": "Von Mustermengen bis zu vollen Containern, angeboten und verpackt in kg oder lb. Individuelle Blends gibt es ab 100 kg." },
+        { "q": "Welche Unterlagen gehören zu jeder Charge?", "a": "Jede Charge wird mit einem Analysezertifikat und einem Verification Record geliefert, sodass sie bis zur Charge zurückverfolgt werden kann." },
+        { "q": "Woher kommt Ihr Produkt?", "a": "Aus 13 Ursprüngen in 4 Ländern, direkt am Ursprung gesteuert. Wir arbeiten mit Anbauern zusammen, und jede Charge wird vor dem Versand geprüft und dokumentiert." },
+        { "q": "Wie lange dauert die Lieferung, und zu welchen Bedingungen?", "a": "Die übliche Lieferzeit beträgt 2–4 Wochen, angeboten FOB, CIF oder DDP." },
+        { "q": "Bieten Sie Private Label und individuelle Blends an?", "a": "Ja. Wir entwickeln mit Ihnen individuelle Blends ab 100 kg und können unter Ihrer eigenen Marke liefern, mit Dosen, Beuteln und individuellen Verpackungen in Ihrem Branding." },
+        { "q": "Wie bekomme ich ein Muster oder ein Angebot?", "a": "Senden Sie Ihre Spezifikation über das Anfrageformular. Eine Person antwortet in Ihrer Zeitzone, mit Laborbericht und Angebot innerhalb von 48 Stunden." }
+      ]
+    },
     "metaTitle": "Matcha- & Superfood-Großhandel — von der Quelle bis zur Skalierung",
     "metaDescription": "Matcha- und Superfood-Pulver in großen Mengen für Hersteller — direkt bezogen, jede Charge laborgeprüft (JAS, EU & USDA Organic) und durch wissenschaftlich fundierte Produktion, Blending und Anwendungssupport konsistent gemacht. Vom Muster bis zum vollen Container. Angebot anfordern.",
     "heroEyebrow": "Superfood-Pulver · ein modernes Ingredient House",

@@ -54,6 +54,16 @@
     "Egypt": "Egypt"
   },
   "home": {
+    "faq": {
+      "items": [
+        { "q": "What can I order, and in what quantities?", "a": "From sample quantities up to full containers, quoted and packed in kg or lb. Custom blends start at 100 kg." },
+        { "q": "What documents come with each batch?", "a": "Every batch ships with a certificate of analysis and a Verification Record, so it can be traced back to the batch." },
+        { "q": "Where does your product come from?", "a": "From 13 origins across 4 countries, managed at source. We work with growers, and every batch is tested and documented before it ships." },
+        { "q": "How long does delivery take, and on what terms?", "a": "Typical lead time is 2–4 weeks, quoted FOB, CIF or DDP." },
+        { "q": "Do you offer private label and custom blends?", "a": "Yes. We develop custom blends with you from 100 kg and can supply under your own label, with tins, pouches and custom packaging carrying your branding." },
+        { "q": "How do I get a sample or a quote?", "a": "Send your spec through the request form. A person replies in your timezone, with a lab report and quote within 48 hours." }
+      ]
+    },
     "metaTitle": "Matcha & Superfood Wholesale Supplier — From Source to Scale",
     "metaDescription": "Pure ingredients, formulated to thrive. Bulk matcha and superfood powders for manufacturers — sourced direct, lab-tested every batch (JAS, EU & USDA Organic), and made consistent through science-led production, blending and application support. From sample to full container. Request a quote.",
     "heroEyebrow": "Superfood powders · a modern ingredient house",
