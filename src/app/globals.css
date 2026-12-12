@@ -6,10 +6,10 @@
      Token names kept from v2 for back-compat; values remapped to v4.            */
   --color-forest: #16240f;  /* anchor: koppen, tekst op licht, donkere vlakken */
   --color-green: #16240f;   /* alias van forest (back-compat)                   */
-  --color-offwhite: #f6f6f3;
+  --color-offwhite: #ffffff;
   --color-white: #ffffff;
-  --color-oat: #f6f6f3;     /* was canvas oat → v4 off-white (back-compat)      */
-  --color-sand: #eceae2;    /* subtiele card/section-tint                       */
+  --color-oat: #ffffff;     /* page background: white (was off-white #f6f6f3, read as grey) */
+  --color-sand: #f3f6ee;    /* subtle section tint: a fresh pale green, not grey      */
   --color-stone: #565b4e;   /* muted green-grey — secundaire tekst              */
   --color-lime: #8cc541;    /* v4 accent                                        */
   --color-amber: #8cc541;   /* DEPRECATED alias → lime (oude .*-amber klassen)  */

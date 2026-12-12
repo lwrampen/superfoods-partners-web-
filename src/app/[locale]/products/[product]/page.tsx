@@ -233,7 +233,7 @@ export default async function ProductPage({
 
           {/* Spec sheet */}
           <section className="mx-auto max-w-6xl px-6 py-14 md:py-20">
-            <div className="p-6 text-green md:p-10" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+            <div className="p-6 text-green md:p-10" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #ffffff)` }}>
               <p className="mono text-[11px] uppercase tracking-widest text-stone/70">— {t("atGlance")}</p>
               <div className="mt-6 grid gap-12 md:grid-cols-2">
                 <div>
@@ -301,7 +301,7 @@ export default async function ProductPage({
             </div>
             <ul className="mt-10 grid gap-5 md:grid-cols-2">
               {countryGroups.map((g) => (
-                <li key={g.country} className="relative overflow-hidden p-6 text-green md:p-8" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+                <li key={g.country} className="relative overflow-hidden p-6 text-green md:p-8" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #ffffff)` }}>
                   <CountryShapes names={[g.baseCountry]} className="pointer-events-none absolute -right-4 top-4 h-[85%] w-[45%] opacity-25" />
                   <h3 className="display relative text-4xl">{g.country}</h3>
                   <ul className="mono relative mt-4 flex flex-wrap gap-2 text-[10px] uppercase">
@@ -415,7 +415,7 @@ export default async function ProductPage({
 
           {/* Taste it first */}
           <section className="mx-auto max-w-6xl px-6 pb-14 md:pb-20">
-            <div className="flex flex-col items-start justify-between gap-8 p-8 text-green md:flex-row md:items-center md:p-12" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #f6f6f3)` }}>
+            <div className="flex flex-col items-start justify-between gap-8 p-8 text-green md:flex-row md:items-center md:p-12" style={{ backgroundColor: `color-mix(in srgb, ${p.tint} 30%, #ffffff)` }}>
               <div>
                 <h2 className="display text-4xl md:text-6xl">{thome("ctaQuote")}</h2>
                 <p className="mt-3 max-w-md text-stone">{t("labReport")}</p>
