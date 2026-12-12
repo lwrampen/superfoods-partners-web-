@@ -122,7 +122,7 @@ export function RfqForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-4 rounded-xl border border-stone/15 bg-sand p-6 sm:grid-cols-2 md:p-8">
+    <form onSubmit={onSubmit} className="grid gap-4 rounded-xl border border-stone/15 bg-white p-6 shadow-[0_30px_80px_-50px_rgba(20,39,27,0.35)] sm:grid-cols-2 md:p-8">
       {/* honeypot */}
       <input type="text" name="company_website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
       {service && <input type="hidden" name="service" value={service} />}
