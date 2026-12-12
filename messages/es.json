@@ -54,6 +54,16 @@
     "Egypt": "Egipto"
   },
   "home": {
+    "faq": {
+      "items": [
+        { "q": "¿Qué puedo pedir y en qué cantidades?", "a": "Desde cantidades de muestra hasta contenedores completos, cotizados y envasados en kg o lb. Los blends a medida empiezan en 100 kg." },
+        { "q": "¿Qué documentos acompañan a cada lote?", "a": "Cada lote se envía con un certificado de análisis y un Verification Record, para que pueda rastrearse hasta el lote." },
+        { "q": "¿De dónde procede su producto?", "a": "De 13 orígenes en 4 países, gestionados en origen. Trabajamos con productores y cada lote se analiza y se documenta antes de enviarse." },
+        { "q": "¿Cuánto tarda la entrega y en qué condiciones?", "a": "El plazo habitual es de 2–4 semanas, cotizado FOB, CIF o DDP." },
+        { "q": "¿Ofrecen marca privada y blends a medida?", "a": "Sí. Desarrollamos con usted blends a medida desde 100 kg y podemos suministrar con su propia marca, con latas, bolsas y envases personalizados con su imagen." },
+        { "q": "¿Cómo consigo una muestra o un presupuesto?", "a": "Envíe sus especificaciones a través del formulario de solicitud. Una persona le responde en su zona horaria, con un informe de laboratorio y un presupuesto en 48 horas." }
+      ]
+    },
     "metaTitle": "Proveedor mayorista de matcha y superalimentos — del origen a la escala",
     "metaDescription": "Matcha y superalimentos en polvo a granel para fabricantes — de origen directo, con cada lote analizado en laboratorio (JAS, EU y USDA Organic) y hechos consistentes mediante producción con base científica, blending y soporte de aplicación. De la muestra al contenedor completo. Solicita presupuesto.",
     "heroEyebrow": "Superalimentos en polvo · una casa de ingredientes moderna",

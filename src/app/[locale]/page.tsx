@@ -55,7 +55,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const t = await getTranslations("home");
   const tp = await getTranslations("promises");
   const tbl = await getTranslations("blending");
+  const tIns = await getTranslations("insights");
 
+  const faqItems = t.raw("faq.items") as { q: string; a: string }[];
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
   const promiseItems = tp.raw("items") as { t: string; d: string }[];
   const peopleItems = t.raw("peopleItems") as { t: string; d: string }[];
   const peopleStrip = t.raw("peopleStrip") as { src: string; alt: string; cap: string }[];
@@ -394,6 +401,30 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 ))}
               </div>
             </Reveal>
+          </div>
+        </section>
+
+        {/* FAQ — the questions a buyer asks first, answered in one line each (also as FAQPage schema) */}
+        <section className="bg-white">
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+          <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
+            <div className="grid gap-10 md:grid-cols-[1fr_1.6fr] md:gap-14">
+              <div>
+                <Marker n="(06)" label="FAQ" />
+                <h2 className="display text-4xl leading-[0.98] text-green md:text-5xl">{tIns("faqHeading")}</h2>
+              </div>
+              <div className="border-y border-stone/15">
+                {faqItems.map((f, i) => (
+                  <details key={f.q} className="group border-b border-stone/15 last:border-b-0" {...(i === 0 ? { open: true } : {})}>
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg font-medium text-green [&::-webkit-details-marker]:hidden">
+                      {f.q}
+                      <span aria-hidden className="mono grid h-8 w-8 shrink-0 place-items-center rounded-full border border-stone/25 text-lg leading-none text-stone transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <p className="max-w-xl pb-6 leading-relaxed text-stone">{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
