@@ -4,27 +4,10 @@ import { Link } from "@/i18n/navigation";
 import { alternatesFor } from "@/i18n/paths";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
-import { Reveal } from "@/components/Reveal";
-import { CATEGORIES, PRODUCTS, ORIGINS, LABELS } from "@/data/catalog";
-import { localizeProduct, localizeOrigin, categoryLabel } from "@/data/content.i18n";
-
-// Small label chip for a product card (on the coloured accent background).
-// The label's accent marks a specialist label; the house reads as a quiet default.
-function CardLabelChip({ labelId }: { labelId: keyof typeof LABELS }) {
-  const L = LABELS[labelId];
-  return (
-    <span
-      className="mono shrink-0 rounded-full border px-2 py-0.5 text-[9px] uppercase leading-none tracking-wide"
-      style={
-        L.house
-          ? { borderColor: "rgba(255,255,255,0.28)", color: "rgba(255,255,255,0.75)" }
-          : { borderColor: L.accentOnDark ?? L.accent, color: L.accentOnDark ?? L.accent }
-      }
-    >
-      {L.name}
-    </span>
-  );
-}
+import Image from "next/image";
+import { BTN } from "@/components/btn";
+import { CATEGORIES, PRODUCTS, ORIGINS } from "@/data/catalog";
+import { localizeProduct, localizeOrigin, categoryLabel, formLabel } from "@/data/content.i18n";
 
 export async function generateMetadata({
   params,
@@ -40,96 +23,112 @@ export async function generateMetadata({
   };
 }
 
-function ProductTile({ slug, locale }: { slug: string; locale: string }) {
-  const p = localizeProduct(PRODUCTS.find((x) => x.slug === slug)!, locale);
-  const origin = localizeOrigin(ORIGINS[p.originSlugs[0]], locale);
-  return (
-    <Link
-      href={`/products/${p.slug}`}
-      className="group relative flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-xl p-6 transition-transform duration-300 hover:-translate-y-1.5"
-      style={{ backgroundColor: p.accent }}
-    >
-      {p.img && (
-        <>
-          <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: `url(${p.img})` }}
-          />
-          <div className="absolute inset-0 transition-opacity duration-700 ease-out group-hover:opacity-0" style={{ backgroundColor: p.accent }} />
-        </>
-      )}
-      <div className="relative flex items-start justify-between gap-2">
-        <span className="mono text-[10px] uppercase tracking-wide text-white/70">{p.category}</span>
-        <CardLabelChip labelId={p.label} />
-      </div>
-      <span className="relative">
-        <span className="block display text-3xl leading-tight" style={{ color: p.tint }}>{p.name}</span>
-        <span className="mono mt-2 flex items-center gap-1 text-[10px] uppercase text-white/80">
-          {origin.name.toUpperCase()} · {origin.country.toUpperCase()}
-          <span className="opacity-0 transition-all duration-300 group-hover:translate-x-1 group-hover:opacity-100">→</span>
-        </span>
-      </span>
-    </Link>
-  );
-}
-
 export default async function CatalogPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("catalog");
+  const tnav = await getTranslations("nav");
+  const thome = await getTranslations("home");
+
+  // products in category order, numbered like the Pure Matcha Partners range page
+  const ordered = CATEGORIES.flatMap((cat) => PRODUCTS.filter((p) => p.category === cat));
+  const firstOfCategory = new Map(CATEGORIES.map((cat) => [cat, PRODUCTS.find((p) => p.category === cat)?.slug]));
 
   return (
     <>
       <SiteNav />
       <main className="flex-1">
-        <section className="mx-auto max-w-6xl px-6 pt-16 pb-12 md:pt-24">
-          <Reveal>
-            <div className="flex items-center gap-3">
-              <span className="mono text-[11px] text-amber">(01)</span>
-              <span className="h-px w-8 bg-stone/30" />
-              <span className="mono text-[11px] uppercase tracking-widest text-stone/60">{t("eyebrow")}</span>
+        <section className="mx-auto max-w-6xl px-6 pt-14 pb-10 md:pt-20">
+          <p className="mono text-[11px] uppercase tracking-widest text-stone/60">— {t("eyebrow")}</p>
+          <div className="mt-6 grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-end">
+            <h1 className="display text-5xl leading-[0.95] text-green md:text-7xl">{t("heading")}</h1>
+            <div>
+              <p className="text-lg leading-relaxed text-stone">{t("intro")}</p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link href="/contact?need=samples" className={BTN.solid}>
+                  {thome("ctaQuote")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
+                </Link>
+                <Link href="/contact" className={`${BTN.solid} !bg-transparent !text-green border border-green/50 hover:!bg-green/5`}>
+                  {tnav("requestVolume")}
+                  <span aria-hidden className={BTN.arrow}>→</span>
+                </Link>
+              </div>
             </div>
-            <h1 className="mt-5 max-w-2xl display text-4xl leading-tight text-green md:text-5xl">
-              {t("heading")}
-            </h1>
-            <p className="mt-5 max-w-xl text-lg text-stone">
-              {t("intro")}
-            </p>
-          </Reveal>
+          </div>
+          {/* jump to a family */}
+          <nav aria-label={t("eyebrow")} className="mono mt-10 flex flex-wrap gap-2 border-t border-stone/15 pt-5 text-[11px] uppercase tracking-wide">
+            {CATEGORIES.map((cat) => {
+              const first = firstOfCategory.get(cat);
+              if (!first) return null;
+              return (
+                <a key={cat} href={`#p-${first}`} className="border border-stone/30 px-3 py-1.5 text-stone transition-colors hover:border-green hover:text-green">
+                  {categoryLabel(cat, locale)}
+                </a>
+              );
+            })}
+          </nav>
         </section>
 
-        {CATEGORIES.map((cat) => {
-          const items = PRODUCTS.filter((p) => p.category === cat);
-          if (!items.length) return null;
-          const catLabel = categoryLabel(cat, locale);
-          return (
-            <section key={cat} className="mx-auto max-w-6xl px-6 pb-16">
-              <Reveal className="mb-6 flex items-center gap-3">
-                <h2 className="display text-xl text-green">{catLabel}</h2>
-                <span className="mono text-[11px] uppercase text-stone/40">{t("lines", { count: items.length })}</span>
-              </Reveal>
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                {items.map((p, i) => (
-                  <Reveal key={p.slug} delay={i * 0.07}>
-                    <ProductTile slug={p.slug} locale={locale} />
-                  </Reveal>
-                ))}
-              </div>
-            </section>
-          );
-        })}
+        <section className="mx-auto max-w-6xl space-y-5 px-6 pb-16">
+          {ordered.map((base, i) => {
+            const p = localizeProduct(base, locale);
+            const countries = [...new Set(base.originSlugs.map((sl) => localizeOrigin(ORIGINS[sl], locale).country))];
+            const flip = i % 2 === 1;
+            return (
+              <Link
+                key={p.slug}
+                id={`p-${p.slug}`}
+                href={`/products/${p.slug}`}
+                className="group grid scroll-mt-24 overflow-hidden md:min-h-[380px] md:grid-cols-2"
+                style={{ backgroundColor: p.accent }}
+              >
+                <div className={`relative flex flex-col justify-between gap-8 p-7 md:p-10 ${flip ? "md:order-2" : ""}`}>
+                  <span className="mono text-[11px] uppercase tracking-widest text-white/70">
+                    {String(i + 1).padStart(2, "0")} · {p.category}
+                  </span>
+                  <div>
+                    <h2 className="display text-5xl leading-[0.9] md:text-7xl" style={{ color: p.tint }}>
+                      {p.name}
+                    </h2>
+                    <p className="mt-4 max-w-md text-lg leading-snug text-white/90">{p.tagline}</p>
+                    <ul className="mono mt-5 flex flex-wrap gap-2 text-[10px] uppercase tracking-wide">
+                      {[p.forms.map((f) => formLabel(f, locale)).join(" & "), countries.join(" · ")].filter(Boolean).map((c) => (
+                        <li key={c} className="border px-2.5 py-1" style={{ borderColor: `${p.tint}88`, color: p.tint }}>
+                          {c}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <span className="mono inline-flex w-fit items-center gap-3 bg-lime px-5 py-3 text-[12px] font-medium uppercase tracking-[0.16em] text-forest transition-colors group-hover:bg-oat">
+                    {t("explore")}
+                    <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+                  </span>
+                </div>
+                <div className={`relative min-h-[240px] ${flip ? "md:order-1" : ""}`}>
+                  {p.img && (
+                    <Image
+                      src={p.img}
+                      alt={p.name}
+                      fill
+                      sizes="(min-width: 768px) 560px, 100vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                  )}
+                </div>
+              </Link>
+            );
+          })}
+        </section>
 
         <section className="bg-sand">
-          <div className="mx-auto max-w-6xl px-6 py-20 text-center">
-            <Reveal>
-              <h2 className="display text-3xl text-green">{t("ctaHeading")}</h2>
-              <p className="mx-auto mt-4 max-w-lg text-stone">
-                {t("ctaBody")}
-              </p>
-              <Link href="/contact" className="mt-8 inline-block rounded-lg bg-green px-6 py-3.5 text-sm font-medium text-oat transition-opacity hover:opacity-90">
-                {t("ctaButton")}
-              </Link>
-            </Reveal>
+          <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+            <h2 className="display text-4xl text-green md:text-5xl">{t("ctaHeading")}</h2>
+            <p className="mt-4 max-w-lg text-stone">{t("ctaBody")}</p>
+            <Link href="/contact" className={`${BTN.solid} mt-8`}>
+              {t("ctaButton")}
+              <span aria-hidden className={BTN.arrow}>→</span>
+            </Link>
           </div>
         </section>
       </main>

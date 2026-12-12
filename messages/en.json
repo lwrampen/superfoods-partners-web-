@@ -468,6 +468,7 @@
     "heading": "Bulk matcha & superfoods, verified at origin.",
     "intro": "Category → product → variant. Every line lab-tested, documented and available from sample to full container.",
     "lines": "{count, plural, one {# line} other {# lines}}",
+    "explore": "Explore",
     "ctaHeading": "Don't see your origin?",
     "ctaBody": "Our catalogue spans 13 origins across 4 countries — and our sourcing network reaches further. Tell us what you need and we'll find, verify and document it.",
     "ctaButton": "Contact us"

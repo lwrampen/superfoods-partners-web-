@@ -468,6 +468,7 @@
     "heading": "Matcha et superaliments en gros, vérifiés en origine.",
     "intro": "Catégorie → produit → variante. Chaque ligne analysée en laboratoire, documentée et disponible de l'échantillon au conteneur complet.",
     "lines": "{count, plural, one {# ligne} other {# lignes}}",
+    "explore": "Découvrir",
     "ctaHeading": "Vous ne voyez pas votre origine ?",
     "ctaBody": "Notre catalogue couvre 13 origines dans 4 pays — et notre réseau de sourcing va plus loin. Dites-nous ce qu'il vous faut et nous le trouverons, le vérifierons et le documenterons.",
     "ctaButton": "Nous contacter"

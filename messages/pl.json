@@ -468,6 +468,7 @@
     "heading": "Matcha i superfoods hurtowo, zweryfikowane u źródła.",
     "intro": "Kategoria → produkt → wariant. Każda pozycja badana laboratoryjnie, udokumentowana i dostępna od próbki po pełny kontener.",
     "lines": "{count, plural, one {# linia} few {# linie} many {# linii} other {# linii}}",
+    "explore": "Zobacz",
     "ctaHeading": "Nie widzisz swojego źródła?",
     "ctaBody": "Nasz katalog obejmuje 13 źródeł w 4 krajach — a nasza sieć sourcingowa sięga dalej. Powiedz nam, czego potrzebujesz, a znajdziemy to, zweryfikujemy i udokumentujemy.",
     "ctaButton": "Kontakt"
