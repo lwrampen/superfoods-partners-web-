@@ -468,6 +468,7 @@
     "heading": "Matcha y superalimentos a granel, verificados en origen.",
     "intro": "Categoría → producto → variante. Cada línea analizada en laboratorio, documentada y disponible desde la muestra hasta el contenedor completo.",
     "lines": "{count, plural, one {# línea} other {# líneas}}",
+    "explore": "Explorar",
     "ctaHeading": "¿No ve su origen?",
     "ctaBody": "Nuestro catálogo abarca 13 orígenes en 4 países — y nuestra red de abastecimiento llega más lejos. Díganos qué necesita y lo encontraremos, verificaremos y documentaremos.",
     "ctaButton": "Contacto"
