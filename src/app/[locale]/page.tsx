@@ -203,7 +203,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     href={r.href}
                     className="group flex h-full flex-col rounded-xl border border-oat/15 bg-oat/[0.03] p-7 transition-colors hover:border-amber/50 hover:bg-oat/[0.06]"
                   >
-                    <span className="mono text-[10px] uppercase tracking-widest text-amber">{r.tag}</span>
+                    <span className="mono text-[11px] uppercase tracking-widest text-amber">{r.tag}</span>
                     <h3 className="display mt-4 text-2xl text-oat">{r.who}</h3>
                     <p className="mt-3 flex-1 text-sm leading-relaxed text-oat/70">{r.body}</p>
                     <span className="mono mt-6 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wide text-oat/80 transition-colors group-hover:text-amber">

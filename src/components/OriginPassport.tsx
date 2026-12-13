@@ -48,14 +48,14 @@ export function OriginPassport({
                 <line x1="4" y1="28" x2="52" y2="28" stroke={accent} strokeWidth="0.4" />
                 <circle cx="35" cy="22" r="3" fill="#E0A23E" />
               </svg>
-              <span className="mono text-[9px] uppercase tracking-widest text-stone/45">{t("originLabel")} · {o.countryCode}</span>
+              <span className="mono text-[11px] uppercase tracking-widest text-stone/45">{t("originLabel")} · {o.countryCode}</span>
               <div className="mt-5 display text-2xl text-green">{o.name}</div>
               <div className="mono text-[11px] uppercase tracking-wide text-stone/55">{o.country}</div>
               <div className="mono mt-2 text-[12px] tabular-nums text-stone/70">{o.coords}</div>
               {notes?.[o.slug] && (
                 <p className="mt-4 text-sm leading-relaxed text-stone">{notes[o.slug]}</p>
               )}
-              <div className="mono mt-5 flex items-center gap-2 border-t border-stone/10 pt-4 text-[10px] uppercase tracking-wide text-stone/50">
+              <div className="mono mt-5 flex items-center gap-2 border-t border-stone/10 pt-4 text-[11px] uppercase tracking-wide text-stone/50">
                 <span className="h-2 w-2 rounded-full bg-amber" />
                 {t("verified")}
               </div>

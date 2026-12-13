@@ -94,7 +94,7 @@ export default async function VerificationPage({ params }: { params: Promise<{ l
             <ul className="mt-6 space-y-3">
               {panel.map((p) => (
                 <li key={p} className="flex items-start gap-3 text-stone">
-                  <span className="mt-0.5 flex h-4 w-4 flex-none items-center justify-center rounded-full bg-green text-[10px] text-oat">✓</span>
+                  <span className="mt-0.5 flex h-4 w-4 flex-none items-center justify-center rounded-full bg-green text-[11px] text-oat">✓</span>
                   {p}
                 </li>
               ))}
@@ -102,7 +102,7 @@ export default async function VerificationPage({ params }: { params: Promise<{ l
           </Reveal>
           <Reveal delay={0.1}>
             <div className="rounded-xl border border-stone/15 bg-white p-6">
-              <p className="mono text-[10px] uppercase tracking-wide text-stone/50">{t("recordEyebrow")}</p>
+              <p className="mono text-[11px] uppercase tracking-wide text-stone/50">{t("recordEyebrow")}</p>
               <p className="mt-3 leading-relaxed text-stone">
                 {t("recordBody")}
               </p>

@@ -92,7 +92,7 @@ export default async function PureUbePartnersPage({ params }: { params: Promise<
               {base.img && (
                 <Image src={base.img} alt={ube.gallery?.[0]?.alt ?? "Ube purple yam powder"} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" priority />
               )}
-              <p className="mono absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent px-5 pt-10 pb-4 text-[10px] uppercase tracking-widest text-white/85">
+              <p className="mono absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent px-5 pt-10 pb-4 text-[11px] uppercase tracking-widest text-white/85">
                 {LABEL.endorsement}
               </p>
             </div>
@@ -104,7 +104,7 @@ export default async function PureUbePartnersPage({ params }: { params: Promise<
           <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4">
             {facts.map((f) => (
               <div key={f.l}>
-                <p className="mono text-[10px] uppercase tracking-widest text-stone/50">{f.l}</p>
+                <p className="mono text-[11px] uppercase tracking-widest text-stone/50">{f.l}</p>
                 <p className="mt-2 text-base text-green">{f.v}</p>
               </div>
             ))}
@@ -168,7 +168,7 @@ export default async function PureUbePartnersPage({ params }: { params: Promise<
             <Link href="/contact" className="mt-8 inline-block rounded-lg bg-green px-6 py-3.5 text-sm font-medium text-oat transition-opacity hover:opacity-90">
               {t("ctaPrimary")}
             </Link>
-            <p className="mono mt-10 text-[10px] uppercase tracking-widest text-stone/50">{LABEL.endorsement}</p>
+            <p className="mono mt-10 text-[11px] uppercase tracking-widest text-stone/50">{LABEL.endorsement}</p>
           </Reveal>
         </section>
       </main>

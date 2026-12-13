@@ -118,7 +118,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
               className="object-cover object-[48%_50%]"
             />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest via-forest/0 to-forest/0 md:bg-gradient-to-r md:from-forest/60 md:via-forest/0" />
-            <p className="mono absolute right-4 bottom-4 hidden text-[10px] uppercase tracking-[0.2em] text-oat/80 md:block">
+            <p className="mono absolute right-4 bottom-4 hidden text-[11px] uppercase tracking-[0.2em] text-oat/80 md:block">
               {t("hero.imgCaption")}
             </p>
           </div>
@@ -147,7 +147,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                   {t("hero.ctaSecondary")}
                 </a>
               </div>
-              <p className="mono mt-12 text-[10px] uppercase tracking-[0.2em] text-oat/50">{t("hero.footer")}</p>
+              <p className="mono mt-12 text-[11px] uppercase tracking-[0.2em] text-oat/50">{t("hero.footer")}</p>
             </Reveal>
           </div>
         </section>
@@ -162,7 +162,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
             <div className="mt-12 grid gap-5 md:grid-cols-3">
               <Reveal className="h-full">
                 <article className="flex h-full flex-col border-t-4 border-lime bg-sand p-7">
-                  <p className="mono text-[10px] uppercase tracking-[0.2em] text-stone/70">{t("who.labelTag")}</p>
+                  <p className="mono text-[11px] uppercase tracking-[0.2em] text-stone/70">{t("who.labelTag")}</p>
                   <h3 className="display mt-3 text-3xl text-forest">Pure Matcha Partners</h3>
                   <p className="mt-4 flex-1 leading-relaxed text-stone">{t("who.labelBody")}</p>
                   <a
@@ -177,10 +177,10 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
               </Reveal>
               <Reveal delay={0.06} className="h-full">
                 <article className="flex h-full flex-col border-t-4 border-forest bg-forest p-7 text-oat">
-                  <p className="mono text-[10px] uppercase tracking-[0.2em] text-lime">{t("who.houseTag")}</p>
+                  <p className="mono text-[11px] uppercase tracking-[0.2em] text-lime">{t("who.houseTag")}</p>
                   <h3 className="display mt-3 text-3xl">Superfoods Partners</h3>
                   <p className="mt-4 flex-1 leading-relaxed text-oat/75">{t("who.houseBody")}</p>
-                  <p className="mono mt-6 text-[10px] uppercase tracking-[0.2em] text-oat/50">{t("who.endorse")}</p>
+                  <p className="mono mt-6 text-[11px] uppercase tracking-[0.2em] text-oat/50">{t("who.endorse")}</p>
                 </article>
               </Reveal>
               <Reveal delay={0.12} className="h-full">
@@ -217,7 +217,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                 <dl className="mt-10 grid grid-cols-3 gap-px overflow-hidden bg-oat/10">
                   {stats.map((s, i) => (
                     <div key={i} className="border-t-4 border-lime bg-forest py-4 pr-2 pl-3 first:pl-0 sm:py-5 sm:pr-4 sm:pl-4 sm:first:pl-0 lg:first:pl-4">
-                      <dt className="mono text-[10px] uppercase tracking-[0.2em] text-oat/55">{s.n}</dt>
+                      <dt className="mono text-[11px] uppercase tracking-[0.2em] text-oat/55">{s.n}</dt>
                       <dd className="display mt-2 text-[1.9rem] leading-none text-oat sm:text-5xl">
                         <CountUp value={STAT_VALUES[i].value} suffix={STAT_VALUES[i].suffix} />
                       </dd>
@@ -236,7 +236,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                     className="object-cover object-[58%_50%]"
                   />
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest/70 via-transparent to-transparent" />
-                  <figcaption className="mono absolute bottom-4 left-4 text-[10px] uppercase tracking-[0.2em] text-oat/85">
+                  <figcaption className="mono absolute bottom-4 left-4 text-[11px] uppercase tracking-[0.2em] text-oat/85">
                     {t("global.imgCaption")}
                   </figcaption>
                 </figure>
@@ -257,7 +257,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                     className="object-cover object-[50%_70%]"
                   />
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest/70 via-transparent to-transparent" />
-                  <figcaption className="mono absolute bottom-4 left-4 text-[10px] uppercase tracking-[0.2em] text-oat/85">
+                  <figcaption className="mono absolute bottom-4 left-4 text-[11px] uppercase tracking-[0.2em] text-oat/85">
                     {t("global.chinaCaption")}
                   </figcaption>
                 </figure>
@@ -266,7 +266,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                 {origins.map((o, i) => (
                   <Reveal key={i} delay={i * 0.04} className="h-full">
                     <div className="h-full border-t-4 border-lime bg-oat/[0.05] p-4 md:p-5">
-                      <p className="mono text-[10px] uppercase tracking-[0.18em] text-lime">{o.c}</p>
+                      <p className="mono text-[11px] uppercase tracking-[0.18em] text-lime">{o.c}</p>
                       <p className="mt-2 text-lg font-semibold leading-tight text-oat">{o.n}</p>
                       <p className="mt-2 text-sm leading-snug text-oat/65">{o.d}</p>
                     </div>
@@ -400,17 +400,17 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                           <span aria-hidden className={`display absolute -bottom-4 right-3 select-none leading-none ${featured ? "text-[10rem]" : "text-[8rem]"} ${"img" in r ? "text-white/[0.32]" : "text-white/[0.16]"}`}>
                             {String(i + 1).padStart(2, "0")}
                           </span>
-                          <span className="mono absolute left-6 top-5 text-[10px] uppercase tracking-[0.22em] text-white/90 [text-shadow:0_1px_3px_rgba(0,0,0,.45)]">
+                          <span className="mono absolute left-6 top-5 text-[11px] uppercase tracking-[0.22em] text-white/90 [text-shadow:0_1px_3px_rgba(0,0,0,.45)]">
                             {String(i + 1).padStart(2, "0")} / {String(RANGE.length).padStart(2, "0")}
                           </span>
                         </div>
                         <div className="flex flex-1 flex-col p-6">
-                          <p className="mono text-[10px] uppercase tracking-[0.18em]" style={{ color: r.color }}>
+                          <p className="mono text-[11px] uppercase tracking-[0.18em]" style={{ color: r.color }}>
                             {t(`range.items.${r.key}.tag`)}
                           </p>
                           <h3 className="display mt-2 text-3xl text-forest">{t(`range.items.${r.key}.name`)}</h3>
                           <p className="mt-3 leading-relaxed text-stone">{t(`range.items.${r.key}.body`)}</p>
-                          <p className="mono mt-5 text-[10px] uppercase tracking-[0.18em] text-stone/60">{t("range.appsLabel")}</p>
+                          <p className="mono mt-5 text-[11px] uppercase tracking-[0.18em] text-stone/60">{t("range.appsLabel")}</p>
                           <p className="mt-1.5 text-sm leading-relaxed text-forest">{t(`range.items.${r.key}.apps`)}</p>
                           {"slug" in r && (
                             <Link
@@ -446,7 +446,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                 </Reveal>
               </li>
             </ul>
-            <p className="mono mt-2 px-6 text-[10px] uppercase tracking-[0.2em] text-stone/50 md:hidden">{t("range.swipe")}</p>
+            <p className="mono mt-2 px-6 text-[11px] uppercase tracking-[0.2em] text-stone/50 md:hidden">{t("range.swipe")}</p>
           </div>
         </section>
 
@@ -470,7 +470,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
               {adv.map((a, i) => (
                 <Reveal key={i} delay={i * 0.06} className="h-full">
                   <article className="h-full border-t-4 bg-oat/[0.05] p-7" style={{ borderColor: ADV_COLORS[i] }}>
-                    <p className="mono text-[10px] uppercase tracking-[0.2em] text-oat/55">{a.tag}</p>
+                    <p className="mono text-[11px] uppercase tracking-[0.2em] text-oat/55">{a.tag}</p>
                     <h3 className="mt-3 text-xl font-semibold text-oat">{a.t}</h3>
                     <p className="mt-3 leading-relaxed text-oat/75">{a.d}</p>
                     <p className="mt-4 text-sm font-semibold leading-relaxed text-oat/90">{a.x}</p>
@@ -492,7 +492,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
               {apps.map((a, i) => (
                 <Reveal key={i} delay={i * 0.05} className="h-full">
                   <article className="h-full border-t-4 bg-sand p-6" style={{ borderColor: APP_COLORS[i] }}>
-                    <p className="mono text-[10px] uppercase tracking-[0.2em]" style={{ color: APP_COLORS[i] }}>
+                    <p className="mono text-[11px] uppercase tracking-[0.2em]" style={{ color: APP_COLORS[i] }}>
                       {String(i + 1).padStart(2, "0")} — {t("work.category")}
                     </p>
                     <h3 className="display mt-3 text-2xl leading-tight text-forest">{a.t}</h3>
@@ -515,7 +515,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                     />
                   </div>
                   <div className="p-7">
-                    <p className="mono text-[10px] uppercase tracking-[0.2em] text-stone/70">{t("work.rdEyebrow")}</p>
+                    <p className="mono text-[11px] uppercase tracking-[0.2em] text-stone/70">{t("work.rdEyebrow")}</p>
                     <h3 className="display mt-3 text-3xl leading-tight text-forest">{t("work.rdHeading")}</h3>
                     <p className="mt-3 leading-relaxed text-stone">{t("work.rdBody")}</p>
                     <ol className="mt-5 space-y-3">
@@ -533,7 +533,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
               </Reveal>
               <Reveal delay={0.08} className="h-full">
                 <article className="flex h-full flex-col bg-forest p-7 text-oat">
-                  <p className="mono text-[10px] uppercase tracking-[0.2em] text-lime">{t("work.procEyebrow")}</p>
+                  <p className="mono text-[11px] uppercase tracking-[0.2em] text-lime">{t("work.procEyebrow")}</p>
                   <h3 className="display mt-3 text-3xl leading-tight">{t("work.procHeading")}</h3>
                   <p className="mt-3 leading-relaxed text-oat/75">{t("work.procBody")}</p>
                   <ul className="mt-6 grid grid-cols-2 gap-2">
@@ -563,7 +563,7 @@ export default async function SamplePage({ params }: { params: Promise<{ locale:
                   className="object-cover object-[85%_50%]"
                 />
                 <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest/70 via-transparent to-transparent" />
-                <figcaption className="mono absolute bottom-4 left-4 text-[10px] uppercase tracking-[0.2em] text-oat/85">
+                <figcaption className="mono absolute bottom-4 left-4 text-[11px] uppercase tracking-[0.2em] text-oat/85">
                   {t("path.imgCaption")}
                 </figcaption>
               </figure>

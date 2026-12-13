@@ -42,14 +42,14 @@ export function BlendSwatch({
         </div>
       ))}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/25" />
-      <p className="mono absolute left-5 top-4 text-[10px] uppercase tracking-widest" style={{ color: a.tint }}>
+      <p className="mono absolute left-5 top-4 text-[11px] uppercase tracking-widest" style={{ color: a.tint }}>
         {labels[0]}
       </p>
-      <p className="mono absolute bottom-4 right-5 text-[10px] uppercase tracking-widest" style={{ color: b.tint }}>
+      <p className="mono absolute bottom-4 right-5 text-[11px] uppercase tracking-widest" style={{ color: b.tint }}>
         + {labels[1]}
       </p>
       {caption && (
-        <p className="mono absolute bottom-4 left-5 max-w-[55%] text-[10px] uppercase tracking-widest text-white/80">{caption}</p>
+        <p className="mono absolute bottom-4 left-5 max-w-[55%] text-[11px] uppercase tracking-widest text-white/80">{caption}</p>
       )}
     </div>
   );

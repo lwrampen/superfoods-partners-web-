@@ -284,7 +284,7 @@ export function TradeGlobe() {
         <span className="min-w-0">
           <span className="flex items-baseline gap-2">
             <span className="display text-base text-green">{l.name}</span>
-            <span className="mono text-[10px] uppercase tracking-wide text-stone/50">{l.sub}</span>
+            <span className="mono text-[11px] uppercase tracking-wide text-stone/50">{l.sub}</span>
           </span>
           <span className="mono mt-0.5 block truncate text-[11px] text-stone/70">{l.detail}</span>
         </span>
@@ -313,7 +313,7 @@ export function TradeGlobe() {
             <span className="mono text-[11px] uppercase tracking-widest text-stone/55">
               {inView ? "Loading sourcing map…" : "Our sourcing & markets, mapped"}
             </span>
-            <span className="mono text-[10px] uppercase tracking-wide text-stone/40">Drag to rotate · tap a point</span>
+            <span className="mono text-[11px] uppercase tracking-wide text-stone/40">Drag to rotate · tap a point</span>
           </div>
         )}
         {ready && (
@@ -367,7 +367,7 @@ export function TradeGlobe() {
             <button
               type="button"
               onClick={() => setSelected(null)}
-              className="mono text-[10px] uppercase tracking-wide text-amber transition-opacity hover:opacity-75"
+              className="mono text-[11px] uppercase tracking-wide text-amber transition-opacity hover:opacity-75"
             >
               Reset view
             </button>
@@ -375,14 +375,14 @@ export function TradeGlobe() {
         </div>
         <div className="-mr-1 space-y-3 overflow-y-auto pr-1">
           <div>
-            <p className="mono mb-2 flex items-center gap-2 px-1 text-[10px] uppercase tracking-widest text-stone/55">
+            <p className="mono mb-2 flex items-center gap-2 px-1 text-[11px] uppercase tracking-widest text-stone/55">
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: GREEN_DOT }} />
               Sourcing · {SOURCING.length}
             </p>
             <div className="space-y-1.5">{SOURCING.map((l) => row(l, GREEN_DOT))}</div>
           </div>
           <div>
-            <p className="mono mb-2 flex items-center gap-2 px-1 text-[10px] uppercase tracking-widest text-stone/55">
+            <p className="mono mb-2 flex items-center gap-2 px-1 text-[11px] uppercase tracking-widest text-stone/55">
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: AMBER }} />
               Markets · {SELLING.length}
             </p>

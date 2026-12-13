@@ -19,7 +19,7 @@ function Chip({
   return (
     <button
       onClick={onClick}
-      className="mono rounded-lg border px-3 py-1.5 text-[11px] uppercase transition-colors"
+      className="mono rounded-lg border px-3 py-2 text-[11px] uppercase transition-colors"
       style={{
         borderColor: active ? accent : "rgba(90,94,83,0.25)",
         color: active ? accent : "#5A5E53",
@@ -53,7 +53,7 @@ export function VariantSelector({ product }: { product: Product }) {
     <div className="rounded-xl border border-stone/15 bg-white p-6">
       {product.grades && (
         <div className="mb-5">
-          <p className="mono mb-2 text-[10px] uppercase tracking-wide text-stone/50">{t("grade")}</p>
+          <p className="mono mb-2 text-[11px] uppercase tracking-wide text-stone/50">{t("grade")}</p>
           <div className="flex flex-wrap gap-2">
             {product.grades.map((g) => (
               <Chip key={g} active={grade === g} accent={product.accent} onClick={() => setGrade(g)}>{g}</Chip>
@@ -63,7 +63,7 @@ export function VariantSelector({ product }: { product: Product }) {
       )}
 
       <div className="mb-5">
-        <p className="mono mb-2 text-[10px] uppercase tracking-wide text-stone/50">{t("origin")}</p>
+        <p className="mono mb-2 text-[11px] uppercase tracking-wide text-stone/50">{t("origin")}</p>
         <div className="flex flex-wrap gap-2">
           {origins.map((o) => (
             <Chip key={o.slug} active={originSlug === o.slug} accent={product.accent} onClick={() => pickOrigin(o.slug)}>
@@ -74,7 +74,7 @@ export function VariantSelector({ product }: { product: Product }) {
       </div>
 
       <div className="mb-6">
-        <p className="mono mb-2 text-[10px] uppercase tracking-wide text-stone/50">{t("certification")}</p>
+        <p className="mono mb-2 text-[11px] uppercase tracking-wide text-stone/50">{t("certification")}</p>
         <div className="flex flex-wrap gap-2">
           {forms.map((f) => (
             <Chip key={f} active={form === f} accent={product.accent} onClick={() => setForm(f)}>{formLabel(f, locale)}</Chip>
@@ -86,7 +86,7 @@ export function VariantSelector({ product }: { product: Product }) {
         <span className="mono text-[11px] uppercase text-stone/60">{t("sku")}</span>
         <span className="mono text-sm" style={{ color: product.accent }}>{sku}</span>
       </div>
-      <p className="mono mt-2 text-[10px] uppercase text-stone/40">{t("moqLine", { coords: origin.coords })}</p>
+      <p className="mono mt-2 text-[11px] uppercase text-stone/40">{t("moqLine", { coords: origin.coords })}</p>
     </div>
   );
 }

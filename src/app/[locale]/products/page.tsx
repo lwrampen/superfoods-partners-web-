@@ -62,7 +62,7 @@ export default async function CatalogPage({ params }: { params: Promise<{ locale
               const first = firstOfCategory.get(cat);
               if (!first) return null;
               return (
-                <a key={cat} href={`#p-${first}`} className="border border-stone/30 px-3 py-1.5 text-stone transition-colors hover:border-green hover:text-green">
+                <a key={cat} href={`#p-${first}`} className="border border-stone/30 px-3 py-2 text-stone transition-colors hover:border-green hover:text-green">
                   {categoryLabel(cat, locale)}
                 </a>
               );
@@ -92,7 +92,7 @@ export default async function CatalogPage({ params }: { params: Promise<{ locale
                       {p.name}
                     </h2>
                     <p className="mt-4 max-w-md text-lg leading-snug text-white/90">{p.tagline}</p>
-                    <ul className="mono mt-5 flex flex-wrap gap-2 text-[10px] uppercase tracking-wide">
+                    <ul className="mono mt-5 flex flex-wrap gap-2 text-[11px] uppercase tracking-wide">
                       {[p.forms.map((f) => formLabel(f, locale)).join(" & "), countries.join(" · ")].filter(Boolean).map((c) => (
                         <li key={c} className="border px-2.5 py-1" style={{ borderColor: `${p.tint}88`, color: p.tint }}>
                           {c}

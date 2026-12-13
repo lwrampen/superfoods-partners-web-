@@ -61,11 +61,11 @@ export default async function RecipesPage({ params }: { params: Promise<{ locale
                         </div>
                       ) : null}
                       <div className="flex flex-1 flex-col p-6">
-                        <span className="mono text-[10px] uppercase tracking-wide text-amber">{t(`categories.${r.category}` as never)}</span>
+                        <span className="mono text-[11px] uppercase tracking-wide text-amber">{t(`categories.${r.category}` as never)}</span>
                         <h2 className="display mt-3 text-2xl leading-tight text-green">{pick(r.title, locale)}</h2>
                         <p className="mt-3 flex-1 text-sm leading-relaxed text-stone">{pick(r.summary, locale)}</p>
                         {total ? (
-                          <span className="mono mt-5 text-[10px] uppercase tracking-wide text-stone/50">{t("totalTime", { mins: total })}</span>
+                          <span className="mono mt-5 text-[11px] uppercase tracking-wide text-stone/50">{t("totalTime", { mins: total })}</span>
                         ) : null}
                       </div>
                     </Link>

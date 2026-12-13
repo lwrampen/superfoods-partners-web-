@@ -121,7 +121,7 @@ export default async function HongKongPage({ params }: { params: Promise<{ local
               {base.img && (
                 <Image src={base.img} alt={ube.gallery?.[0]?.alt ?? "Ube purple yam powder"} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" priority />
               )}
-              <p className="mono absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent px-5 pt-10 pb-4 text-[10px] uppercase tracking-widest text-white/85">
+              <p className="mono absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent px-5 pt-10 pb-4 text-[11px] uppercase tracking-widest text-white/85">
                 {t("imgCaption")}
               </p>
             </div>
@@ -135,7 +135,7 @@ export default async function HongKongPage({ params }: { params: Promise<{ local
               <span className="mono text-[11px] uppercase tracking-widest text-stone/60">{t("stockEyebrow")}</span>
               <h2 className="display mt-4 text-4xl leading-tight text-green">{t("stockHeading")}</h2>
               <address className="mt-4 not-italic text-stone">
-                <span className="mono text-[10px] uppercase tracking-widest text-stone/50">{t("addressLabel")}</span>
+                <span className="mono text-[11px] uppercase tracking-widest text-stone/50">{t("addressLabel")}</span>
                 <br />
                 {ADDRESS.street}, {ADDRESS.locality}, {ADDRESS.country}
               </address>
@@ -143,7 +143,7 @@ export default async function HongKongPage({ params }: { params: Promise<{ local
             <div className="mt-10 grid gap-6 md:grid-cols-2">
               <Reveal>
                 <div className={card}>
-                  <p className="mono text-[10px] uppercase tracking-widest" style={{ color: base.accent }}>{t("ubeBrand")}</p>
+                  <p className="mono text-[11px] uppercase tracking-widest" style={{ color: base.accent }}>{t("ubeBrand")}</p>
                   <h3 className="display mt-3 text-2xl text-green">{t("ubeTitle")}</h3>
                   <p className="mt-3 leading-relaxed text-stone">{t("ubeBody")}</p>
                   <Link href="/products/ube" className="mt-5 inline-block text-sm font-medium text-green underline-offset-4 hover:underline">
@@ -153,7 +153,7 @@ export default async function HongKongPage({ params }: { params: Promise<{ local
               </Reveal>
               <Reveal delay={0.06}>
                 <div className={card}>
-                  <p className="mono text-[10px] uppercase tracking-widest text-stone/60">{t("pmpBrand")}</p>
+                  <p className="mono text-[11px] uppercase tracking-widest text-stone/60">{t("pmpBrand")}</p>
                   <h3 className="display mt-3 text-2xl text-green">{t("pmpTitle")}</h3>
                   <p className="mt-3 leading-relaxed text-stone">{t("pmpBody")}</p>
                   <a href={pmpHk(locale)} target="_blank" rel="noopener" className="mt-5 inline-block text-sm font-medium text-green underline-offset-4 hover:underline">
@@ -217,7 +217,7 @@ export default async function HongKongPage({ params }: { params: Promise<{ local
                   <Image src={m.photo} alt={m.name} width={80} height={80} className="h-20 w-20 shrink-0 rounded-full object-cover" />
                   <div className="min-w-0 text-sm">
                     <p className="text-lg font-medium text-green">{m.name}</p>
-                    <p className="mono text-[10px] uppercase tracking-widest text-stone/50">{t("roleSales")}</p>
+                    <p className="mono text-[11px] uppercase tracking-widest text-stone/50">{t("roleSales")}</p>
                     <p className="mt-2 break-words text-stone">
                       {t("emailLabel")}: <a href={`mailto:${m.email}`} className="text-green underline-offset-4 hover:underline">{m.email}</a>
                     </p>
