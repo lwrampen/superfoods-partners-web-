@@ -772,7 +772,7 @@ export const STATIC_POSTS: InsightPost[] = [
     ),
     metaDescription: L(
       "What is ube? A purple yam (Dioscorea alata) with a natural violet colour. What ube powder is and how manufacturers use it in drinks, bakery and ice cream.",
-      "Ube ist lila Yamswurzel (Dioscorea alata) — weder Taro noch lila Süßkartoffel. Was Ube-Pulver ist, sein natürliches Violett, der vanilleartige Geschmack und wie Hersteller es verwenden.",
+      "Ube ist lila Yamswurzel (Dioscorea alata), weder Taro noch lila Süßkartoffel. Was Ube-Pulver ist, seine Farbe, sein Geschmack und die Verwendung.",
       "El ube es ñame morado (Dioscorea alata) — no es taro ni camote morado. Qué es el ube en polvo, su violeta natural, su sabor tipo vainilla y cómo lo usan los fabricantes.",
       "L'ube est une igname pourpre (Dioscorea alata) — ni taro, ni patate douce violette. Ce qu'est la poudre d'ube, son violet naturel, son goût vanillé et comment les fabricants l'utilisent.",
       "Ube to fioletowy pochrzyn (Dioscorea alata) — ani taro, ani fioletowy batat. Czym jest ube w proszku, jego naturalny fiolet, waniliowy smak i jak używają go producenci.",
@@ -1138,7 +1138,7 @@ export const STATIC_POSTS: InsightPost[] = [
     authorRole: EZ("Supply chain & sourcing", "供應鏈與採購"),
     title: EZ("Ube vs taro vs purple sweet potato: how to tell them apart when you source", "Ube、芋頭與紫薯有何不同？採購時如何分辨"),
     metaTitle: EZ("Ube vs Taro vs Yam vs Purple Sweet Potato: Differences", "Ube vs 芋頭 vs 紫薯：三者差別一次看懂"),
-    metaDescription: EZ("Ube is a purple yam (Dioscorea alata), not taro and not a sweet potato. How ube, taro, yam and purple sweet potato differ, and what to check on a spec.", "Ube 是紫山藥（Dioscorea alata），不是芋頭，也不是紫薯。了解 ube、芋頭、山藥與紫薯的差異，以及採購時規格書要確認什麼。"),
+    metaDescription: EZ("Ube (紫山藥, purple yam, Dioscorea alata) is not taro or a sweet potato (紫薯). How ube, taro and yam differ and what to check on a spec.", "Ube 是紫山藥（Dioscorea alata），不是芋頭，也不是紫薯。了解 ube、芋頭、山藥與紫薯的差異，以及採購時規格書要確認什麼。"),
     dek: EZ("Three purple-to-lilac roots are sold under overlapping names. For a manufacturer the difference decides colour, flavour and what the label can say.", "三種紫色到淡紫色的根莖類，常以重疊的名稱販售。對製造商而言，這些差異決定了色澤、風味，以及標示上能寫什麼。"),
     lede: EZ("Ube, taro and purple sweet potato are three different plants. Ube is a purple yam (Dioscorea alata), taro is a corm (Colocasia esculenta), and purple sweet potato is a sweet potato (Ipomoea batatas). Only ube combines a vivid natural violet with a soft, vanilla-like sweetness, so when you buy ube powder the botanical name on the specification is the first thing to check.", "Ube、芋頭與紫薯是三種不同的植物。Ube 是紫山藥（Dioscorea alata），芋頭是球莖（Colocasia esculenta），紫薯是甘薯（Ipomoea batatas）。只有 ube 同時具備鮮豔的天然紫色與柔和的香草般甜味，因此採購 ube 粉時，規格書上的學名是第一個要確認的項目。"),
     sections: [
@@ -1341,7 +1341,7 @@ export const STATIC_POSTS: InsightPost[] = [
     authorRole: ED("Supply chain & sourcing", "Beschaffung"),
     title: ED("What does ube taste like? A flavour guide for product developers", "Wie schmeckt Ube? Ein Geschmacksleitfaden für Produktentwickler"),
     metaTitle: ED("What Does Ube Taste Like? Ube Flavor Guide for B2B", "Wie schmeckt Ube? Ube-Geschmack für B2B erklärt"),
-    metaDescription: ED("Ube tastes soft, sweet and vanilla-like with a coconut note. How its flavour differs from taro and purple sweet potato, and how to build it into drinks, bakery and desserts.", "Ube schmeckt weich, süß und vanilleartig mit einer Kokosnote. Wie sich der Geschmack von Taro und lila Süßkartoffel unterscheidet und wie Sie ihn in Getränken, Backwaren und Desserts aufbauen."),
+    metaDescription: ED("Ube tastes soft, sweet and vanilla-like with a coconut note. How it differs from taro and purple sweet potato, and how to use it in drinks and bakery.", "Ube schmeckt weich, süß und vanilleartig mit Kokosnote. Wie er sich von Taro und lila Süßkartoffel unterscheidet und wie Sie ihn in Getränken einsetzen."),
     dek: ED("\"Ube flavor\" is searched tens of thousands of times a month, yet the word covers very different things. Here is what the ingredient itself tastes like and how to build it into a product.", "Nach „Ube flavor“ wird jeden Monat zehntausendfach gesucht, doch das Wort steht für sehr Unterschiedliches. Hier steht, wie die Zutat selbst schmeckt und wie Sie den Geschmack in ein Produkt bringen."),
     lede: ED("Ube tastes soft and sweet, with a vanilla-like character and a gentle coconut note, and only a mild earthiness underneath. That is the flavour of ube powder made from purple yam (Dioscorea alata). It is quieter than its colour suggests, which is the main thing a product developer needs to plan for.", "Ube schmeckt weich und süß, mit einem vanilleartigen Charakter und einer sanften Kokosnote, darunter nur eine milde Erdigkeit. Das ist der Geschmack von Ube-Pulver aus lila Yamswurzel (Dioscorea alata). Er ist leiser, als seine Farbe vermuten lässt, und genau darauf muss sich ein Produktentwickler einstellen."),
     sections: [
