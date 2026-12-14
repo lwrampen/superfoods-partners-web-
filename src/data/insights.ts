@@ -2043,6 +2043,148 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["jasmine-tea-powder", "oolong-tea-powder", "earl-grey-tea-powder"],
   },
+  {
+    slug: "ube-powder-vs-ube-extract-vs-ube-paste-which-format",
+    date: "2026-12-14",
+    author: "Wanjin",
+    readingMins: 5,
+    hero: "/products/ube.jpg",
+    heroAlt: EZ("Ube purple yam powder, milled to a naturally violet colour", "Ube 紫山藥粉，研磨成天然紫色"),
+    category: EZ("Ingredient guide", "原料指南"),
+    authorRole: EZ("Supply chain & sourcing", "供應鏈與採購"),
+    primaryKeyword: "ube powder vs ube extract",
+    title: EZ(
+      "Ube powder vs ube extract vs ube paste: which format for which job",
+      "Ube 粉、ube 香精與 ube 抹醬：各適合什麼用途",
+    ),
+    metaTitle: EZ("Ube Powder vs Ube Extract vs Paste: Which Format?", "Ube 粉 vs 香精 vs 抹醬：該選哪種形態？"),
+    metaDescription: EZ(
+      "Ube extract is a flavouring, ube paste a cooked product, ube powder the milled yam. How the three differ and what to specify when you buy ube powder.",
+      "Ube 香精是香料、ube 抹醬是熟製品、ube 粉則是研磨的山藥。三者有何不同，以及採購 ube 粉時該指定什麼。",
+    ),
+    dek: EZ(
+      "People search for ube extract, ube paste and ube powder as if they were the same thing. For a manufacturer they are three different ingredients with three different jobs.",
+      "大家搜尋 ube 香精、ube 抹醬和 ube 粉時，往往當作同一樣東西。但對製造商而言，這是三種不同的原料，各有各的用途。",
+    ),
+    lede: EZ(
+      "Ube extract is typically a flavouring, ube paste (halaya) is a cooked, ready-to-use product, and ube powder is the purple yam (Dioscorea alata) dried and milled into a fine violet powder. If you want ube to be a real ingredient in your product, with its own colour, sweetness and a documented origin, powder is the format to look at. If you only need a flavour note, an extract or flavouring does a different job.",
+      "Ube 香精通常是一種香料，ube 抹醬（halaya）是煮製好、可直接使用的產品，而 ube 粉則是紫山藥（Dioscorea alata）乾燥後研磨成的細緻紫色粉末。如果你希望 ube 成為產品中真正的原料，帶有自己的色澤、甜味與可追溯的產地，就應該看粉末這個形態。如果你只需要一點風味，香精或香料的作用則不同。",
+    ),
+    sections: [
+      {
+        heading: EZ("Three formats, three jobs", "三種形態，三種用途"),
+        body: [
+          EZ(
+            "Ube extract is usually sold as a concentrated liquid used to add flavour. It is a flavouring, and the label tells you what is in it. Some ube extracts rely on added flavourings and colours to imitate the idea of ube, so the ingredient list matters more than the name.",
+            "Ube 香精通常以濃縮液體的形式販售，用來增添風味。它屬於香料，成分標示會告訴你裡面有什麼。有些 ube 香精依靠添加的香料與色素來模仿 ube 的印象，所以成分表比名稱更重要。",
+          ),
+          EZ(
+            "Ube paste, or halaya, is the yam cooked down into a sweet, moist jam. It is a finished component that goes straight into fillings and desserts, and it brings its own sugar and moisture with it.",
+            "Ube 抹醬（halaya）是把山藥煮成甜而濕潤的果醬。它是現成的組件，可直接放進內餡與甜點，同時也帶有自己的糖分和水分。",
+          ),
+          EZ(
+            "Ube powder is the mature purple yam dried and milled. It is a dry ingredient: the colour and the soft, vanilla-like sweetness come from the yam itself, not from an additive, and you dose it by weight.",
+            "Ube 粉是成熟的紫山藥乾燥後研磨而成。它是一種乾性原料：色澤與柔和如香草般的甜味來自山藥本身，而不是添加物，並且可以按重量計量使用。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What changes when you move from extract to powder", "從香精換成粉末，會有什麼改變"),
+        body: [
+          EZ(
+            "The first change is that the ingredient now does more than flavour. A little ube powder can make a product look strongly purple while the taste stays mild, so judge flavour by tasting, not by colour. Powder also brings its own sweetness, so build the recipe around the powder first and add sweetener last.",
+            "第一個改變是這個原料不再只負責風味。少量 ube 粉就能讓產品看起來紫得鮮明，但味道仍然溫和，所以要靠試吃而不是看顏色來判斷風味。粉末本身也帶有甜味，因此配方應先以粉末為基礎，最後再加甜味劑。",
+          ),
+          EZ(
+            "The second change is the base. Natural colour can shift with acidity, and a dry powder needs to hydrate properly in the base you use, whether that is dairy, a plant milk, a batter or a filling. Test in the exact base, and check colour and flavour after heat, freezing or storage. Powder is not a one-to-one swap for an extract, so approve a sample in your own recipe before you scale.",
+            "第二個改變是基底。天然色澤會隨酸度而變化，乾粉也需要在你使用的基底中充分水合，無論是乳製品、植物奶、麵糊還是內餡。請在實際使用的基底中測試，並檢查加熱、冷凍或儲存之後的色澤與風味。粉末並不能與香精一比一替換，所以量產前請先在自己的配方中核可樣品。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What the label can say", "標示上能寫什麼"),
+        body: [
+          EZ(
+            "\"Ube flavoured\" and \"made with ube\" are not the same claim. A product that tastes and looks like ube because it contains ube should name the ingredient, and the specification behind it should name the plant. If a supplier says only \"purple yam\" or \"purple potato\", ask which plant it is, because ube, taro and purple sweet potato are three different plants.",
+            "「Ube 風味」與「含有 ube」並不是同一種宣稱。一個因為含有 ube 而吃起來、看起來像 ube 的產品，應該標明原料，其背後的規格書也應寫明是哪種植物。如果供應商只寫「紫山藥」或「紫色馬鈴薯」，請追問究竟是哪一種植物，因為 ube、芋頭和紫薯是三種不同的植物。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("When powder is the right choice", "什麼時候該選粉末"),
+        body: [
+          EZ(
+            "Powder suits products where ube is a headline ingredient and the result has to be the same across batches, shifts and outlets: bakery and viennoiserie, ice cream and gelato, lattes and ready-to-drink beverages, fillings and confectionery, cheesecake and desserts, pancakes and waffles. A dry format weighs out the same every time and moves in cartons, which is easier to scale than a wet product.",
+            "當 ube 是產品的主角，而且必須在不同批次、班次與分店之間維持一致時，粉末就很適合：烘焙與維也納酥點、冰淇淋與義式冰淇淋、拿鐵與即飲飲品、內餡與糖果、起司蛋糕與甜點、鬆餅與格子鬆餅。乾性原料每次秤重都一致，以紙箱運送，比濕性產品更容易放大規模。",
+          ),
+          EZ(
+            "If your product only needs a flavour note, an extract may be the simpler tool. We supply ube as a powder milled from the yam, and we will tell you plainly if the format you describe is not one we supply.",
+            "如果你的產品只需要一點風味，香精可能是更簡單的工具。我們供應的是由山藥研磨而成的 ube 粉，如果你描述的形態不是我們供應的，我們也會直接告訴你。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What to specify when you ask for ube powder", "詢問 ube 粉時該指定什麼"),
+        body: [
+          EZ(
+            "Ask for the botanical name (Dioscorea alata), the origin, and whether you need organic or conventional. Our ube comes from the Philippines and China, with organic from China and conventional from both. Then state the pack size, from 1 kg foil to 25 kg cartons and full containers, and ask for the certificate of analysis for the batch you receive.",
+            "請指定學名（Dioscorea alata）、產地，以及你需要有機還是常規。我們的 ube 來自菲律賓與中國，有機來自中國，常規則兩地皆有。接著說明包裝規格，從 1 公斤鋁箔包到 25 公斤紙箱與整櫃，並索取所收批次的分析證明書。",
+          ),
+          EZ(
+            "Every batch ships with a certificate of analysis and a Verification Record. The powder is on our ube product page, and the label behind it is Pure Ube Partners. Tell us the application and the base, and we will recommend the right material.",
+            "每個批次都附有分析證明書與 Verification Record。粉末在我們的 ube 產品頁，其背後的品牌是 Pure Ube Partners。請告訴我們用途與基底，我們會建議合適的原料。",
+          ),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: EZ("Ube extract", "Ube 香精"), value: EZ("Typically a flavouring; check the ingredient list", "通常是香料；請查看成分表") },
+      { label: EZ("Ube paste (halaya)", "Ube 抹醬（halaya）"), value: EZ("Cooked, sweet, moist, ready to use", "煮製、甜、濕潤，可直接使用") },
+      { label: EZ("Ube powder", "Ube 粉"), value: EZ("Purple yam, Dioscorea alata, dried and milled", "紫山藥 Dioscorea alata，乾燥後研磨") },
+      { label: EZ("Our ube origins", "我們的 ube 產地"), value: EZ("Philippines and China", "菲律賓與中國") },
+      { label: EZ("Grades", "等級"), value: EZ("Organic and conventional", "有機與常規") },
+      { label: EZ("Packaging", "包裝"), value: EZ("1 kg foil, 25 kg carton, full container", "1 公斤鋁箔包、25 公斤紙箱、整櫃") },
+      { label: EZ("Per batch", "每個批次"), value: EZ("Certificate of analysis + Verification Record", "分析證明書 + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: EZ("Is ube extract the same as ube powder?", "Ube 香精和 ube 粉一樣嗎？"),
+        a: EZ(
+          "No. Ube extract is typically a flavouring used to add taste, and some rely on added flavourings and colours. Ube powder is the purple yam (Dioscorea alata) dried and milled, so colour and flavour come from the yam itself.",
+          "不一樣。Ube 香精通常是用來增添風味的香料，有些依靠添加的香料與色素。Ube 粉則是紫山藥（Dioscorea alata）乾燥後研磨而成，色澤與風味來自山藥本身。",
+        ),
+      },
+      {
+        q: EZ("Can ube powder replace ube extract in a recipe?", "Ube 粉可以取代配方中的 ube 香精嗎？"),
+        a: EZ(
+          "It can often meet the same goal, but not one to one. Powder adds colour, sweetness and body as well as flavour, so adjust the recipe and approve a sample in your own base before you scale.",
+          "通常可以達到相同目標，但不能一比一替換。粉末除了風味，還會帶來色澤、甜味與口感，所以請調整配方，並在量產前於自己的基底中核可樣品。",
+        ),
+      },
+      {
+        q: EZ("What is ube paste, or halaya?", "什麼是 ube 抹醬（halaya）？"),
+        a: EZ(
+          "Ube halaya is the yam cooked down, typically with sugar and milk, into a sweet, moist jam. It is a finished component for fillings and desserts, whereas ube powder is a dry ingredient you dose by weight.",
+          "Ube halaya 是把山藥煮軟，通常加入糖和牛奶，做成甜而濕潤的果醬。它是用於內餡與甜點的現成組件，而 ube 粉則是可以按重量計量的乾性原料。",
+        ),
+      },
+      {
+        q: EZ("Do you supply ube extract or ube paste?", "你們供應 ube 香精或 ube 抹醬嗎？"),
+        a: EZ(
+          "We supply ube as a powder milled from purple yam (Dioscorea alata), in organic and conventional grades. If your product needs a different format, tell us and we will say whether we can help.",
+          "我們供應由紫山藥（Dioscorea alata）研磨而成的 ube 粉，有有機與常規等級。如果你的產品需要其他形態，請告訴我們，我們會說明能否協助。",
+        ),
+      },
+      {
+        q: EZ("What should I ask for when I buy ube powder?", "採購 ube 粉時該詢問什麼？"),
+        a: EZ(
+          "The botanical name (Dioscorea alata), the origin, organic or conventional, the pack size and the certificate of analysis for each batch. Then approve a sample in your own recipe before you scale.",
+          "學名（Dioscorea alata）、產地、有機或常規、包裝規格，以及每個批次的分析證明書。然後在量產前於自己的配方中核可樣品。",
+        ),
+      },
+    ],
+    relatedProducts: ["ube"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
