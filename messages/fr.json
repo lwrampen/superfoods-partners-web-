@@ -424,6 +424,7 @@
     "crumbCatalogue": "Catalogue",
     "andWord": "et",
     "guidesFor": "Guides sur {name}",
+    "ubeHubLink": "Qu'est-ce que la poudre d'ube ? Lire le guide",
     "metaOverride": {
       "ube": {
         "title": "Poudre d'ube en gros — bio et conventionnelle",
