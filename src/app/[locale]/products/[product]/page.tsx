@@ -196,6 +196,13 @@ export default async function ProductPage({
                 <p className="relative mt-8 max-w-xl text-lg leading-relaxed md:text-xl" style={{ color: p.tint }}>
                   {p.description}
                 </p>
+                {base.slug === "ube" && (
+                  <p className="relative mt-4">
+                    <Link href="/insights/what-is-ube-powder" className="mono text-[12px] uppercase tracking-widest underline decoration-white/40 underline-offset-4 transition-colors hover:decoration-white" style={{ color: p.tint }}>
+                      {t("ubeHubLink")} →
+                    </Link>
+                  </p>
+                )}
                 <ul className="mono relative mt-7 flex flex-wrap gap-2 text-[11px] uppercase tracking-wide">
                   {[
                     p.forms.map((f) => formLabel(f, locale)).join(" & "),
