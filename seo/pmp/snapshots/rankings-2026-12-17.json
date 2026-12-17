@@ -1,0 +1,2824 @@
+{
+ "date": "2026-12-17",
+ "results": [
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "bluecart.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "wholesale matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "faire.com",
+    "bluecart.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "tenzowholesale.co",
+    "bulk.matcha.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "etsy.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk matcha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "richingmatcha.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "ujichamatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "supplyleader.com",
+    "akimatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "aprikamatcha.com",
+    "wholesale.theteaheaven.com",
+    "botanicalcube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "bulk.matcha.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "wholesale.und-ny.com",
+    "onewithtea.com",
+    "faire.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha distributor",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "soarorganics.com",
+    "wholesale.und-ny.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "matcha wholesale uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "google.com",
+    "wholesale.eteaket.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "matcha supplier uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.co.uk",
+    "m.joybuy.co.uk",
+    "matchafactory.es"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kissatea.com",
+    "de.richingmatcha.com",
+    "de.ankorstore.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha lieferant",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "de.richingmatcha.com",
+    "the-matcha-shop.com",
+    "de.runkenatural.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "bio matcha großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matcha-magic.de",
+    "matcha-magic.de",
+    "wholesale.teamotea.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha groothandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bigmoca.nl",
+    "keichamatcha.com",
+    "asumimatcha.nl"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha inkopen",
+   "pos_sfp": null,
+   "pos_pmp": 16,
+   "top3": [
+    "horeca-teabar.nl",
+    "teathemoment.com",
+    "shinrintea.nl"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "matcha al por mayor",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "es.richingmatcha.com",
+    "es.richingmatcha.com",
+    "es.richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "proveedor de matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "asa-matcha.com",
+    "tiendadeleite.es",
+    "bigmoca.nl"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "grossiste matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "fr.ct-matcha.com",
+    "fr.richingmatcha.com",
+    "chtmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "matcha grossist",
+   "pos_sfp": null,
+   "pos_pmp": 15,
+   "top3": [
+    "born2matcha.com",
+    "matchafabrik.com",
+    "se.matchadeguitea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DK",
+   "location_code": "2208",
+   "language_code": "da",
+   "keyword": "matcha engros",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "da.richingmatcha.com",
+    "da.richingmatcha.com",
+    "da.richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "CH",
+   "location_code": "2756",
+   "language_code": "de",
+   "keyword": "matcha schweiz grosshandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchafactory.ch",
+    "graymarket.ch",
+    "spaziomusa.ch"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "matcha hurt",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "wholesale.teamotea.com",
+    "wiadomoscihandlowe.pl",
+    "wholesale.teamotea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "alibaba.com",
+    "bulk.matcha.com",
+    "laboratoire-pyc.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "white label matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchakyoto.com",
+    "accio.com",
+    "laboratoire-pyc.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha manufacturer",
+   "pos_sfp": null,
+   "pos_pmp": 17,
+   "top3": [
+    "bulk.matcha.com",
+    "matchamatcha.net",
+    "omakasejp.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha b2b",
+   "pos_sfp": null,
+   "pos_pmp": 23,
+   "top3": [
+    "matcha-dealer.com",
+    "kissatea.com",
+    "inmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "custom matcha blend",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "omakasejp.com",
+    "wholesale.theteaheaven.com",
+    "matchazuki.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "foodsguy.com",
+    "soarorganics.com",
+    "inpursuitoftea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 9900
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "inpursuitoftea.com",
+    "japan-food.jetro.go.jp",
+    "soarorganics.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "inpursuitoftea.com",
+    "adagioxl.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "weee.com",
+    "ebay.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha ratio",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "matchafound.com",
+    "oasisteaz.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha latte ratio",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "google.com",
+    "wakokoro-tea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "how many grams of matcha per latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "getpow.co",
+    "pinterest.com",
+    "1992sharetea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best matcha powder for latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "zotezo.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha for cafes",
+   "pos_sfp": null,
+   "pos_pmp": 24,
+   "top3": [
+    "bluecart.com",
+    "naturalorganicpros.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha grades",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial vs culinary matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "sugoisweets.com",
+    "cheerfulbuddha.com",
+    "maisonboseong.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "how matcha is made",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchasamurai.com",
+    "matchin.store",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2900
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "mulberry matcha",
+   "pos_sfp": null,
+   "pos_pmp": 5,
+   "top3": [
+    "teaandwhisk.com",
+    "umami-insider.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha microfoam",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchamasta.com",
+    "google.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "kettl.co",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha tea bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "ebay.com",
+    "etsy.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha tea wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "akimatcha.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha green tea wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "wholesale.theteaheaven.com",
+    "supplieroftea.com",
+    "matchaoutlet.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk matcha green tea powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "richingmatcha.com",
+    "supplyleader.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha tea supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "akimatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha tea manufacturers",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "akimatcha.com",
+    "runkenatural.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk ceremonial matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "etsy.com",
+    "supplyleader.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "japanese matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "wholesale-matcha.com",
+    "onmatchajapan.com",
+    "ujichamatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "buy matcha in bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "etsy.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic matcha bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "mantramatcha.com",
+    "supplyleader.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best bulk matcha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "reviewsxp.com",
+    "bestreviews.com",
+    "demeterherb.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "buy matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaoutlet.com",
+    "wholesale.theteaheaven.com",
+    "matcha-wholesale-supplier-os14sc18.durable.site"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label matcha tea",
+   "pos_sfp": null,
+   "pos_pmp": 18,
+   "top3": [
+    "wonnda.com",
+    "richingmatcha.com",
+    "wholesale.theteaheaven.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha wholesale private label",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "matchadirect.kyoto"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "greenteablends.com",
+    "nioteas.com",
+    "adventuresofselflove.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90500
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "iced matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "food4less.com",
+    "google.com",
+    "fitfoodiefinds.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha latte powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "jadeleafmatcha.com",
+    "coffeebean.com",
+    "amazon.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best matcha for lattes",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bonappetit.com",
+    "google.com",
+    "seriouseats.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder for matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bonappetit.com",
+    "coffeebean.com",
+    "seriouseats.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2900
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best milk for matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "mecenemarket.com",
+    "frothyfusion.com",
+    "yumimatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha latte mix",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matcha-spot.com",
+    "fromgifted.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "culinary matcha for lattes",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "facebook.com",
+    "google.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best hojicha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "hojicha.co",
+    "midorispring.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha latte powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "alldayieat.com",
+    "foodsguy.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic hojicha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "orchidstuffplus.com",
+    "ebay.com",
+    "omakase-forest.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha powder for baking",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "baker6coffee.com",
+    "bakersfarmbrew.com",
+    "cgjuicesandcoffee.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha matcha",
+   "pos_sfp": null,
+   "pos_pmp": 1,
+   "top3": [
+    "purematchapartners.com",
+    "health-bar.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Mulberry",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "mulberry matcha tea",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "joywinnatural.com",
+    "trendhunter.com",
+    "instagram.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Mulberry",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "mulberry matcha tea benefits",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "wellbeingnutrition.com",
+    "senchateabar.com",
+    "reddit.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "culinary matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "alovitox.com",
+    "matchafound.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "culinary matcha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "therawfoodworld.com",
+    "marshallshautesauce.com",
+    "harmonyhousewares.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder for cooking",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "myteashack.com",
+    "harmonyhousewares.com",
+    "matchasamurai.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "best culinary matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "milled.com",
+    "chowhound.com",
+    "foodeezjunction.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic culinary matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "thematchabowl.com",
+    "idahospicecompany.com",
+    "nordstrom.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Food & beverage",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "culinary quality matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "amazon.com",
+    "artfultea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial grade matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "divineingredients.com",
+    "ebay.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 74000
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "youtube.com",
+    "drinksmallhours.com",
+    "walmart.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "high quality matcha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "vegan-america.com",
+    "google.com",
+    "chefiso.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 22200
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "different grades of matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "akimatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "grades of matcha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic ceremonial matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organicoriginstea.com",
+    "tasteoftea.com",
+    "onewithtea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "high quality japanese matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "japanesegreenteain.com",
+    "elementmatcha.com",
+    "thekitchn.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 3600
+  },
+  {
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial japanese matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "pathofcha.com",
+    "ebay.com",
+    "onewithtea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "matcha powder wholesale uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "faire.com",
+    "ebay.co.uk",
+    "legacy.teapigs.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "hojicha powder uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "soarorganics.com",
+    "soarorganics.com",
+    "tea-direct.co.uk"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "hojicha uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "approvedfood.co.uk",
+    "naturaleuphoria.co.uk",
+    "ebay.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "fitaurashop.de",
+    "ebay.de",
+    "amazon.de"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 3600
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha pulver kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "theteamakers.de",
+    "meinebiowelt.de",
+    "meine-teemischung.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha tee kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.de",
+    "bestermatcha.de",
+    "ebay.de"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "bio matcha tee",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "gewuerze-buechel.de",
+    "teaandmore-online.com",
+    "kaffeeshop24.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha online kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "fitaurashop.de",
+    "joom.com",
+    "amazon.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha pulver bestellen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "purely-nutrition.de",
+    "theteamakers.de",
+    "vehgroshop.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "bio matcha kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "purely-nutrition.de",
+    "ebay.de",
+    "fitaurashop.de"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "japanischer matcha tee kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "japanwithlovestore.com",
+    "amazon.de",
+    "m.joybuy.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "tea-club.de",
+    "kuriositaetenladen.com",
+    "cosmopolitan.de"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 33100
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha latte pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "teaworld.de",
+    "barliife.de",
+    "amazon.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "bio matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "teaworld.de",
+    "b2-biomarkt.de",
+    "bioaufvorrat.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha pulver für latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.de",
+    "herbathek.com",
+    "barliife.de"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "hojicha pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "tee-traum.de",
+    "de.ct-matcha.com",
+    "templeofdesire.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bol.com",
+    "teaandmore-online.com",
+    "amazon.nl"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha poeder kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaparadijs.nl",
+    "nl.greenspringmarket.com",
+    "break-republic.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha thee kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ouwedurp.nl",
+    "bol.com",
+    "natuurlijkbesteld.nl"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "ceremonial matcha kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "denotenshop.nl",
+    "matcha.nl",
+    "22matcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "beste matcha poeder kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "theinfatuation.com",
+    "za.headtopics.com",
+    "yelp.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha poeder bestellen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.nl",
+    "amazon.nl",
+    "bioshi24.nl"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "natruedrinks.com",
+    "dekoffiemeester.nl",
+    "bruynooghe.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 6600
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ah.nl",
+    "simonlevelt.nl",
+    "vogue.nl"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 5400
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "hojicha poeder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nl.richingmatcha.com",
+    "matchaparadijs.nl",
+    "bol.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "comprar matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nishikidori.com",
+    "frisafran.com",
+    "cafesytes.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "comprar te matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nishikidori.com",
+    "area-gourmet.com",
+    "aitonagourmet.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "matcha donde comprar",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "futunatura.es",
+    "futunatura.es",
+    "amazon.es"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "te matcha al por mayor",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "es.richingmatcha.com",
+    "es.richingmatcha.com",
+    "es.richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "comprar te matcha ceremonial",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.es",
+    "terzaluna.com",
+    "nioteas.es"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "comprar matcha online",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "imagotribe.es",
+    "amazon.es",
+    "europages.es"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "es.everydaydose.com",
+    "gastrolabweb.com",
+    "naturalebio.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 8100
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "mocafino.es",
+    "kiyamatea.com",
+    "dondeemmacafe.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2400
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "hojicha beneficios",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "valleyoftea.com",
+    "valleyoftea.com",
+    "20minutos.es"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "acheter matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "vert-tiges.com",
+    "louis-herboristerie.com",
+    "sensaterra.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "acheter thé matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "laboutiqueduthe.com",
+    "parenthesecafe.fr",
+    "louis-herboristerie.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "matcha où acheter",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaexpress.fr",
+    "futunatura.fr",
+    "surlesquais.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "fournisseur matcha",
+   "pos_sfp": null,
+   "pos_pmp": 19,
+   "top3": [
+    "grossiste-de-the.fr",
+    "grossiste-the.com",
+    "matchamatcha.fr"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "mamanguide.com",
+    "alveus.eu",
+    "carofobe.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 18100
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "matcha latte glacé",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nathaliedeckert.com",
+    "paperblog.fr",
+    "fr.pinterest.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": 20,
+   "top3": [
+    "marmiton.org",
+    "fr.guiteamatcha.com",
+    "kochzauber.eu"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 9900
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "hojicha bienfaits",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "anatae.fr",
+    "kusmitea.com",
+    "pandatea.fr"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "hojicha bio",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ilovetheine.fr",
+    "auparadisduthe.com",
+    "fr.ankorstore.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "location_code": "2380",
+   "language_code": "it",
+   "keyword": "the matcha quale comprare",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "cortilia.it",
+    "teashop.com",
+    "thes-traditions.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "location_code": "2380",
+   "language_code": "it",
+   "keyword": "matcha comprare",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.it",
+    "joom.com",
+    "twgtea.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "IT",
+   "location_code": "2380",
+   "language_code": "it",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "puregoldprotein.it",
+    "patchamatcha.it",
+    "it.richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 18100
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "IT",
+   "location_code": "2380",
+   "language_code": "it",
+   "keyword": "matcha latte benefici",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "life-care.com",
+    "nutrizionistafrera.com",
+    "naturalebio.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "IT",
+   "location_code": "2380",
+   "language_code": "it",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaandco.it",
+    "versolio.com",
+    "dolcevitaonline.it"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "matcha hurtownia",
+   "pos_sfp": 18,
+   "pos_pmp": null,
+   "top3": [
+    "poland-export.pl",
+    "wholesale.teamotea.com",
+    "mynarum.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "foodia.net",
+    "yushen.pl",
+    "instagram.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 8100
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ciaba.pl",
+    "ciaba.pl",
+    "cozaherbata.pl"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 9900
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "matcha pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "joom.com",
+    "joom.com",
+    "bargear.se"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 6600
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "köp matcha pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "naturitas.se",
+    "joom.com",
+    "apotea.se"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "bästa matcha pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "expertentesten.de",
+    "google.com",
+    "zotezo.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 210
+  },
+  {
+   "cluster": "Matcha Europe",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "köp matcha te",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "thehuset.se",
+    "pricerunner.se",
+    "pricerunner.se"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Café & latte",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "matcha latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "greenteablends.com",
+    "nioteas.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 4400
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kryddlandet.se",
+    "cremashop.se",
+    "amazon.se"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "SE",
+   "location_code": "2752",
+   "language_code": "sv",
+   "keyword": "hojicha te",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nioteas.se",
+    "nioteas.se",
+    "sv.richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 170
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "matcha wholesale hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "yongmaoxing.com",
+    "ebrun.com",
+    "instagram.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "matcha supplier hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bemytea.com.hk",
+    "moretea.hk",
+    "facebook.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "matcha powder hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bemytea.com.hk",
+    "hkecoshop.com",
+    "hktvmall.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 210
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "ceremonial matcha hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchali.com",
+    "matchaeasy.com",
+    "hktvmall.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "matcha for cafes hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "hojicha powder hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "world.taobao.com",
+    "world.taobao.com",
+    "world.taobao.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "抹茶粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "importfood.net",
+    "sourcing.hktdc.com",
+    "bakingwarehouse.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "抹茶粉 供應商",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "zenfood.com.hk",
+    "bemytea.com.hk",
+    "sourcing.hktdc.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "抹茶 批發 香港",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "焙茶粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaeasy.com",
+    "ichanchem.com",
+    "kyotocandybox.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  }
+ ],
+ "cost_usd": 1.845
+}

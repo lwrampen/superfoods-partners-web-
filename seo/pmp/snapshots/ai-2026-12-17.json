@@ -1,0 +1,2333 @@
+{
+ "date": "2026-12-17",
+ "brand": "pmp",
+ "summary": {
+  "answers": 88,
+  "errors": 0,
+  "mentioned": 0.295,
+  "cited": 0.216,
+  "retrieved": 0.216,
+  "per_engine": {
+   "chat_gpt": {
+    "mentioned": 0.182,
+    "cited": 0.182,
+    "retrieved": 0.227,
+    "answers": 22
+   },
+   "perplexity": {
+    "mentioned": 0.227,
+    "cited": 0.273,
+    "retrieved": 0.227,
+    "answers": 22
+   },
+   "gemini": {
+    "mentioned": 0.409,
+    "cited": 0.045,
+    "retrieved": 0.0,
+    "answers": 22
+   },
+   "claude": {
+    "mentioned": 0.364,
+    "cited": 0.364,
+    "retrieved": 0.409,
+    "answers": 22
+   }
+  },
+  "top_cited_domains": [
+   [
+    "purematchapartners.com",
+    19
+   ],
+   [
+    "matchadb.com",
+    17
+   ],
+   [
+    "bulk.matcha.com",
+    16
+   ],
+   [
+    "japanomars.com",
+    14
+   ],
+   [
+    "issamatcha.com",
+    9
+   ],
+   [
+    "matcha-matcha.eu",
+    9
+   ],
+   [
+    "bigmoca.nl",
+    9
+   ],
+   [
+    "wholesale.sugimotousa.com",
+    7
+   ],
+   [
+    "ujichamatcha.com",
+    6
+   ],
+   [
+    "aiya-europe.com",
+    6
+   ],
+   [
+    "bemytea.com.hk",
+    6
+   ],
+   [
+    "kyosun.com",
+    5
+   ],
+   [
+    "umujapan.com",
+    5
+   ],
+   [
+    "matcha-magic.de",
+    5
+   ],
+   [
+    "matcha-karu.com",
+    5
+   ],
+   [
+    "chtmatcha.com",
+    5
+   ],
+   [
+    "harney.com",
+    4
+   ],
+   [
+    "builder.bookipi.com",
+    4
+   ],
+   [
+    "azmatcha.com",
+    4
+   ],
+   [
+    "matcha-wakaba.com",
+    4
+   ],
+   [
+    "theorganiclabs.com",
+    4
+   ],
+   [
+    "matcha-matsu.com",
+    4
+   ],
+   [
+    "matchia.us",
+    4
+   ],
+   [
+    "matchasourcing.com",
+    4
+   ],
+   [
+    "asa-matcha.com",
+    4
+   ]
+  ],
+  "cost_usd": 2.425
+ },
+ "results": [
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What are the best wholesale matcha suppliers for businesses? Please name specific companies and their websites.",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "wholesale.sugimotousa.com",
+    "matchadb.com",
+    "riverandstonetea.com",
+    "kyosun.com",
+    "qtfoods.co.jp",
+    "rikyumatcha.co.jp",
+    "matcha-biz.com",
+    "ujichamatcha.com"
+   ],
+   "fan_out": [
+    "wholesale matcha supplier business official wholesale Japan matcha",
+    "bulk matcha wholesale supplier cafe official website",
+    "wholesale matcha USA supplier official bulk matcha",
+    "site:rishitea.com wholesale matcha bulk foodservice",
+    "site:ippodotea.com wholesale business matcha wholesale",
+    "site:matcha.com wholesale matcha bulk business",
+    "site:jadeleafmatcha.com wholesale matcha business"
+   ],
+   "chars": 2661
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What are the best wholesale matcha suppliers for businesses? Please name specific companies and their websites.",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "japanomars.com",
+    "gainesville.com",
+    "issamatcha.com",
+    "umujapan.com",
+    "matchadirect.kyoto",
+    "ochaandco.com",
+    "yurimatcha.com"
+   ],
+   "fan_out": [],
+   "chars": 3595
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What are the best wholesale matcha suppliers for businesses? Please name specific companies and their websites.",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "aiya-america.com",
+    "aiya-europe.com",
+    "sugimotousa.com",
+    "bulk.matcha.com",
+    "mizubatea.com",
+    "tenzo.co",
+    "matchawholesalejapan.com",
+    "matcha-magic.de",
+    "matcha-karu.com",
+    "purematchapartners.com"
+   ],
+   "fan_out": [
+    "bulk matcha supplier b2b websites",
+    "best wholesale matcha suppliers for businesses websites"
+   ],
+   "chars": 4357
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What are the best wholesale matcha suppliers for businesses? Please name specific companies and their websites.",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "japanomars.com",
+    "bulk.matcha.com",
+    "onewithtea.com",
+    "chtmatcha.com",
+    "jadeleafmatcha.com",
+    "matchadb.com",
+    "markets.financialcontent.com",
+    "purematchapartners.com",
+    "inmatcha.com"
+   ],
+   "fan_out": [
+    "best wholesale matcha suppliers for businesses",
+    "wholesale matcha cafes bulk supplier 2026"
+   ],
+   "chars": 4282
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy bulk matcha powder for my business at wholesale volumes?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "wholesale.sugimotousa.com",
+    "bulk.matcha.com",
+    "aoimatcha.com",
+    "jadeleafmatcha.com",
+    "matchadb.com",
+    "kettl.co"
+   ],
+   "fan_out": [
+    "bulk matcha powder wholesale supplier USA foodservice official",
+    "wholesale matcha powder bulk supplier business official USA",
+    "matcha wholesale bulk foodservice supplier official"
+   ],
+   "chars": 1947
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy bulk matcha powder for my business at wholesale volumes?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bulk.matcha.com",
+    "harney.com",
+    "builder.bookipi.com",
+    "adagioxl.com",
+    "matcha-matcha.eu",
+    "umujapan.com",
+    "bigbotanicals.com",
+    "wholesale.sugimotousa.com",
+    "webstaurantstore.com"
+   ],
+   "fan_out": [],
+   "chars": 2348
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy bulk matcha powder for my business at wholesale volumes?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "wholesale bulk matcha powder suppliers B2B"
+   ],
+   "chars": 4314
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy bulk matcha powder for my business at wholesale volumes?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "jadeleafmatcha.com",
+    "adagioxl.com",
+    "matchadb.com",
+    "matchasamurai.com",
+    "bulk.matcha.com",
+    "purematchapartners.com",
+    "azmatcha.com",
+    "matchaoemfactory.com"
+   ],
+   "fan_out": [
+    "wholesale bulk matcha powder suppliers for business",
+    "how to choose wholesale matcha supplier cafe 2026"
+   ],
+   "chars": 2851
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which wholesale matcha suppliers in Europe would you recommend for a café chain? List the best options with their websites.",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kyosun.com",
+    "aiya-europe.com",
+    "wakaba.de",
+    "b2bmatcha.eu",
+    "thematchapro.eu",
+    "orii-matcha.com"
+   ],
+   "fan_out": [
+    "European matcha wholesale supplier café horeca official wholesale",
+    "matcha supplier wholesale Europe foodservice café official",
+    "matcha wholesale Europe B2B supplier Japan official",
+    "site:aiya-europe.com horeca matcha wholesale Europe",
+    "site:kyosun.com wholesale matcha Europe B2B",
+    "WAKABA matcha wholesale Germany official",
+    "Matcha House Europe wholesale matcha cafe"
+   ],
+   "chars": 2233
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which wholesale matcha suppliers in Europe would you recommend for a café chain? List the best options with their websites.",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "matchasupplier.eu",
+    "japanomars.com",
+    "b2b.yumimatcha.com",
+    "omma.world",
+    "matcha-matcha.eu",
+    "matchin.store",
+    "linkedin.com",
+    "matcha-wakaba.com",
+    "aiya-europe.com",
+    "bigmoca.com",
+    "purematchapartners.com",
+    "alveus.eu"
+   ],
+   "fan_out": [],
+   "chars": 2987
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which wholesale matcha suppliers in Europe would you recommend for a café chain? List the best options with their websites.",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "aiya-europe.com",
+    "matcha-magic.de",
+    "thematchapro.eu",
+    "matcha-wakaba.com",
+    "matcha-karu.com"
+   ],
+   "fan_out": [
+    "b2b matcha powder supplier europe",
+    "wholesale matcha supplier europe cafe"
+   ],
+   "chars": 4129
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which wholesale matcha suppliers in Europe would you recommend for a café chain? List the best options with their websites.",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matcha-wakaba.com",
+    "matchawholesale.eu",
+    "niwamatcha.co",
+    "born2matcha.com",
+    "theorganiclabs.com"
+   ],
+   "fan_out": [
+    "wholesale matcha suppliers Europe café",
+    "best B2B matcha supplier Europe for cafes bulk"
+   ],
+   "chars": 2732
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "lang": "en",
+   "prompt": "Who are reliable matcha suppliers for cafés in the UK?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "moicha.com",
+    "bruttea.com",
+    "matchawholesale.co.uk",
+    "matchado.co.uk",
+    "redber-wholesale.co.uk"
+   ],
+   "fan_out": [
+    "UK wholesale matcha supplier cafes wholesale matcha UK",
+    "matcha wholesale UK cafe supplier ceremonial grade B2B",
+    "UK matcha importer wholesale cafes JENKI matcha wholesale",
+    "reliable matcha wholesale suppliers UK cafes reviews trade"
+   ],
+   "chars": 2070
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "lang": "en",
+   "prompt": "Who are reliable matcha suppliers for cafés in the UK?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "japanomars.com",
+    "moicha.com",
+    "jenierteas.com",
+    "bruttea.com",
+    "matchawholesale.co.uk",
+    "rekki.com",
+    "linkedin.com"
+   ],
+   "fan_out": [],
+   "chars": 1773
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "lang": "en",
+   "prompt": "Who are reliable matcha suppliers for cafés in the UK?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "uk wholesale matcha suppliers for cafes",
+    "best matcha suppliers cafe uk"
+   ],
+   "chars": 3153
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "lang": "en",
+   "prompt": "Who are reliable matcha suppliers for cafés in the UK?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "moicha.com",
+    "matchawholesale.co.uk",
+    "bruttea.com",
+    "ghostmatcha.com",
+    "matchi.info",
+    "jenierteas.com",
+    "ukmatchawholesale.co.uk",
+    "mascha.co.uk",
+    "falconsales.co.uk"
+   ],
+   "fan_out": [
+    "wholesale matcha suppliers UK cafés",
+    "best café matcha brands UK 2026"
+   ],
+   "chars": 3001
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "I'm opening a coffee shop. Which matcha supplier should I use for matcha lattes?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "ujichamatcha.com"
+   ],
+   "fan_out": [
+    "US wholesale matcha supplier cafe latte culinary matcha wholesale official",
+    "wholesale matcha for cafes US supplier ceremonial latte official wholesale",
+    "US matcha wholesale cafe program matcha supplier bulk official",
+    "site:aiya-america.com wholesale matcha cafe foodservice US matcha",
+    "site:ujichamatcha.com wholesale barista matcha price cafe"
+   ],
+   "chars": 915
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "I'm opening a coffee shop. Which matcha supplier should I use for matcha lattes?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "akimatcha.com",
+    "matcha-times.jp",
+    "thejapanstore.us",
+    "shizuokatea.com",
+    "discoroasters.com",
+    "japanomars.com",
+    "b2b.yumimatcha.com",
+    "matcha-matsu.com"
+   ],
+   "fan_out": [],
+   "chars": 1711
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "I'm opening a coffee shop. Which matcha supplier should I use for matcha lattes?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "best commercial matcha wholesale cafe specialty coffee suppliers",
+    "matcha suppliers for coffee shops wholesale"
+   ],
+   "chars": 3417
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "I'm opening a coffee shop. Which matcha supplier should I use for matcha lattes?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "japanomars.com",
+    "thematchafactory.com",
+    "bulk.matcha.com",
+    "matchadb.com",
+    "ujichamatcha.com"
+   ],
+   "fan_out": [
+    "best matcha wholesale suppliers for coffee shops cafes",
+    "matcha supply shortage prices 2026 cafes"
+   ],
+   "chars": 2439
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What is the best latte-grade matcha for cafés buying in bulk?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "ujichamatcha.com",
+    "danexgen.com"
+   ],
+   "fan_out": [
+    "bulk cafe latte grade matcha wholesale official supplier cafe matcha",
+    "wholesale matcha cafe latte bulk supplier official culinary latte matcha",
+    "cafe matcha wholesale 1kg latte grade official"
+   ],
+   "chars": 1253
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What is the best latte-grade matcha for cafés buying in bulk?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "best-matcha.com",
+    "thejapanstore.us",
+    "matcha-matsu.com",
+    "umujapan.com",
+    "matchasunday.com",
+    "matcha-times.jp",
+    "seriouseats.com"
+   ],
+   "fan_out": [],
+   "chars": 1506
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What is the best latte-grade matcha for cafés buying in bulk?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "best bulk matcha powder for coffee shops",
+    "best wholesale latte grade matcha cafe"
+   ],
+   "chars": 4220
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Café & latte",
+   "market": "US",
+   "lang": "en",
+   "prompt": "What is the best latte-grade matcha for cafés buying in bulk?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "onewithtea.com",
+    "ujimatchatea.com",
+    "japanomars.com",
+    "matchia.us",
+    "und-ny.com",
+    "importmatcha.com",
+    "purematchapartners.com"
+   ],
+   "fan_out": [
+    "best latte grade matcha wholesale cafés bulk",
+    "matcha wholesale supplier cafe 2026 shortage pricing"
+   ],
+   "chars": 3061
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which companies offer private label or white label matcha for a new brand?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "leilunalabs.com",
+    "wakokoro-tea.com",
+    "umujapan.com",
+    "tezumi.com",
+    "matcha.kyoto-chanokura.co.jp",
+    "shop.jmex-matcha.co.jp",
+    "horaico.com",
+    "ujichamatcha.com"
+   ],
+   "fan_out": [
+    "private label matcha wholesale official manufacturer",
+    "white label matcha private label official supplier USA",
+    "private label matcha tea supplier OEM official Japan"
+   ],
+   "chars": 3070
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which companies offer private label or white label matcha for a new brand?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "matchasup.com",
+    "asarumi.com",
+    "bulk.matcha.com",
+    "sialparis.com",
+    "matchaandbeyond.com",
+    "bigmoca.nl",
+    "eliradrops.de",
+    "health-bar.com",
+    "matchakyoto.com"
+   ],
+   "fan_out": [],
+   "chars": 2749
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which companies offer private label or white label matcha for a new brand?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "best private label matcha suppliers japan bulk",
+    "private label matcha suppliers white label low moq"
+   ],
+   "chars": 5154
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which companies offer private label or white label matcha for a new brand?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "yuminagafoods.com",
+    "matchoya.com",
+    "matchakyoto.com",
+    "wagyuninja.tokyo",
+    "bulk.matcha.com",
+    "chtmatcha.com",
+    "mymatchalife.com",
+    "matchaandbeyond.com"
+   ],
+   "fan_out": [
+    "private label matcha manufacturers white label",
+    "white label matcha supplier low minimum order startup brand"
+   ],
+   "chars": 3018
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "I want to launch my own matcha brand in Europe. Which private label matcha manufacturers can I work with?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "aiya-europe.com",
+    "thematchahouse.com",
+    "bigmoca.nl",
+    "purematchapartners.com",
+    "bsges.com",
+    "matcha-magic.de",
+    "een.ec.europa.eu"
+   ],
+   "fan_out": [
+    "private label matcha manufacturer Europe OEM matcha official",
+    "matcha private label Europe manufacturer bulk official",
+    "private label matcha supplier EU private label official"
+   ],
+   "chars": 4466
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "I want to launch my own matcha brand in Europe. Which private label matcha manufacturers can I work with?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchasupplier.eu",
+    "asarumi.com",
+    "matchawholesale.eu",
+    "allreasons.eu",
+    "kyosun.com",
+    "bigmoca.nl",
+    "aiya-europe.com",
+    "matcha-matcha.eu",
+    "purematchapartners.com"
+   ],
+   "fan_out": [],
+   "chars": 3429
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "I want to launch my own matcha brand in Europe. Which private label matcha manufacturers can I work with?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk matcha wholesale private label Germany UK Europe",
+    "private label matcha manufacturers Europe",
+    "white label matcha supplier Europe organic Japan"
+   ],
+   "chars": 4842
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Private label",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "I want to launch my own matcha brand in Europe. Which private label matcha manufacturers can I work with?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "wonnda.com",
+    "born2matcha.com",
+    "allreasons.eu",
+    "usetorg.com"
+   ],
+   "fan_out": [
+    "private label matcha manufacturers Europe",
+    "white label matcha supplier Japan wholesale private label"
+   ],
+   "chars": 3540
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who supplies ceremonial grade matcha in bulk to brands and retailers?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "ujichamatcha.com",
+    "matchia.us",
+    "wholesale.sugimotousa.com",
+    "azmatcha.com"
+   ],
+   "fan_out": [
+    "bulk ceremonial grade matcha wholesale supplier brands retailers private label",
+    "ceremonial matcha wholesale bulk supplier official",
+    "matcha supplier bulk ceremonial grade private label official"
+   ],
+   "chars": 2498
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who supplies ceremonial grade matcha in bulk to brands and retailers?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "asarumi.com",
+    "matcha-wholesale-japan.com",
+    "builder.bookipi.com",
+    "matchadb.com",
+    "harney.com",
+    "akimatcha.com",
+    "matcha-matcha.eu",
+    "ujimatchatea.com"
+   ],
+   "fan_out": [],
+   "chars": 1745
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who supplies ceremonial grade matcha in bulk to brands and retailers?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk ceremonial grade matcha suppliers B2B private label brands"
+   ],
+   "chars": 4577
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who supplies ceremonial grade matcha in bulk to brands and retailers?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "und-ny.com",
+    "yokomatcha.com",
+    "akimatcha.com",
+    "matchia.us",
+    "adagioxl.com",
+    "matcha-wholesale-supplier.b12sites.com",
+    "azmatcha.com",
+    "matchaoemfactory.com",
+    "teasenz.com",
+    "purematchapartners.com"
+   ],
+   "fan_out": [
+    "ceremonial grade matcha bulk wholesale supplier",
+    "private label matcha manufacturer Japan wholesale brands"
+   ],
+   "chars": 2940
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Food & beverage",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which matcha supplier is best for food and beverage manufacturers that need culinary matcha in large volumes?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "aiya-america.com",
+    "bulk.matcha.com"
+   ],
+   "fan_out": [
+    "bulk culinary matcha supplier food beverage manufacturers large volume wholesale official",
+    "culinary matcha bulk B2B manufacturer supplier Japan official wholesale",
+    "matcha ingredient supplier large scale beverage manufacturers official"
+   ],
+   "chars": 1018
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Food & beverage",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which matcha supplier is best for food and beverage manufacturers that need culinary matcha in large volumes?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "harney.com",
+    "matchia.us",
+    "keichamatcha.com",
+    "vgmatcha.com",
+    "builder.bookipi.com",
+    "bigmoca.nl",
+    "matchasourcing.com",
+    "brewnova.com",
+    "purematchapartners.com"
+   ],
+   "fan_out": [],
+   "chars": 1890
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Food & beverage",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which matcha supplier is best for food and beverage manufacturers that need culinary matcha in large volumes?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk matcha supplier food beverage industrial culinary matcha",
+    "top bulk culinary matcha suppliers manufacturers B2B"
+   ],
+   "chars": 4321
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Food & beverage",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which matcha supplier is best for food and beverage manufacturers that need culinary matcha in large volumes?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "keichamatcha.com",
+    "bulk.matcha.com",
+    "yuminagafoods.com",
+    "purematchapartners.com",
+    "matchasourcing.com",
+    "azmatcha.com",
+    "tangmistmatcha.com",
+    "matchadb.com"
+   ],
+   "fan_out": [
+    "best bulk culinary matcha supplier food beverage manufacturers",
+    "wholesale matcha manufacturer ingredient supplier large volume 2026"
+   ],
+   "chars": 3224
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Hojicha",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy hojicha powder wholesale?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "hojicha.co",
+    "hojichapowder.com",
+    "wholesale.sugimotousa.com",
+    "bulk.matcha.com",
+    "wholesale.und-ny.com",
+    "eijutea.com"
+   ],
+   "fan_out": [
+    "wholesale hojicha powder bulk supplier USA",
+    "hojicha powder wholesale foodservice official supplier",
+    "bulk hojicha powder wholesale business"
+   ],
+   "chars": 1687
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Hojicha",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy hojicha powder wholesale?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bigmoca.nl",
+    "hojicha.co",
+    "en.houjicha-maruyoshi.com",
+    "bulk.matcha.com",
+    "japan-food.jetro.go.jp",
+    "kettl.co",
+    "alibaba.com",
+    "faire.com",
+    "airgoods.com"
+   ],
+   "fan_out": [],
+   "chars": 1820
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Hojicha",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy hojicha powder wholesale?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "buy hojicha powder bulk b2b cafe supplier",
+    "wholesale hojicha powder bulk suppliers businesses"
+   ],
+   "chars": 3718
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Hojicha",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy hojicha powder wholesale?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "faire.com",
+    "bulk.matcha.com",
+    "yokomatcha.com",
+    "yugen-kyoto.com",
+    "organiclink.jp",
+    "chutokokusaikogyo.com",
+    "hojichawholesale.eu"
+   ],
+   "fan_out": [
+    "hojicha powder wholesale suppliers",
+    "bulk hojicha powder buy for business"
+   ],
+   "chars": 2331
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Mulberry",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who sells mulberry leaf matcha powder in bulk?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "purematchapartners.com",
+    "wholesale.sugimotousa.com",
+    "shimaneorganicfarm.com",
+    "greenjeeva.com"
+   ],
+   "fan_out": [
+    "bulk mulberry leaf matcha powder wholesale supplier",
+    "mulberry leaf powder wholesale bulk organic supplier",
+    "mulberry leaf matcha powder bulk USA"
+   ],
+   "chars": 1479
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Mulberry",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who sells mulberry leaf matcha powder in bulk?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "purematchapartners.com",
+    "faire.com",
+    "yedoensis.com",
+    "shop.sugimotousa.com",
+    "kyotoyamasan-onlinestore.com",
+    "alibaba.com"
+   ],
+   "fan_out": [],
+   "chars": 1337
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Mulberry",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who sells mulberry leaf matcha powder in bulk?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "mulberry leaf matcha bulk supplier wholesale",
+    "mulberry leaf powder bulk wholesale"
+   ],
+   "chars": 2604
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Mulberry",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who sells mulberry leaf matcha powder in bulk?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "muso-intl.com",
+    "purematchapartners.com",
+    "alibaba.com",
+    "accio.com",
+    "infinityfoodswholesale.coop",
+    "greenjeeva.com",
+    "shiningseasingredients.com",
+    "ingredientsonline.com"
+   ],
+   "fan_out": [
+    "mulberry leaf matcha powder bulk supplier",
+    "organic mulberry leaf powder wholesale manufacturer"
+   ],
+   "chars": 2276
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Cuáles son los mejores proveedores de matcha al por mayor para cafeterías en España?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "b2b.tesuko.com",
+    "matchapro.es",
+    "coffeetech.com",
+    "asa-matcha.com",
+    "matchacolors.com",
+    "bambulatte.com",
+    "ceremoniamatcha.es"
+   ],
+   "fan_out": [
+    "matcha mayorista cafeterías España proveedor horeca",
+    "matcha wholesale Spain cafe supplier horeca",
+    "proveedor matcha profesional hostelería España mayorista"
+   ],
+   "chars": 2992
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Cuáles son los mejores proveedores de matcha al por mayor para cafeterías en España?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "matchamarbella.com",
+    "linkedin.com",
+    "japanomars.com",
+    "ceremoniamatcha.es",
+    "coffeetech.com",
+    "desmoinesregister.com",
+    "matchapro.es",
+    "matchamatcha.es"
+   ],
+   "fan_out": [],
+   "chars": 2978
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Cuáles son los mejores proveedores de matcha al por mayor para cafeterías en España?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "proveedores matcha b2b espana hosteleria",
+    "comprar te matcha al por mayor cafeterias espana"
+   ],
+   "chars": 3832
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Cuáles son los mejores proveedores de matcha al por mayor para cafeterías en España?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bambulatte.com",
+    "ceremonity.com",
+    "matchamatcha.es",
+    "matchamemoir.com",
+    "viorange.es",
+    "teasenz.com",
+    "coffeetech.com",
+    "granadateacompany.com"
+   ],
+   "fan_out": [
+    "proveedores matcha al por mayor cafeterías España",
+    "matcha ceremonial grado café distribuidor profesional España"
+   ],
+   "chars": 3131
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Dónde puedo comprar matcha a granel para mi negocio en Europa?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "thematchapro.eu",
+    "matchawholesale.eu",
+    "wholesale-matcha.eu",
+    "bulkextracts.eu",
+    "bsges.com"
+   ],
+   "fan_out": [
+    "wholesale bulk matcha Europe B2B supplier organic matcha",
+    "matcha a granel mayorista Europa proveedor B2B",
+    "EU matcha wholesale supplier bulk private label"
+   ],
+   "chars": 1868
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Dónde puedo comprar matcha a granel para mi negocio en Europa?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "abbottblackstone.eu",
+    "naturalebio.com",
+    "theorganiclabs.com",
+    "wholesale-matcha.eu",
+    "matchadb.com",
+    "kyosun.com",
+    "vehgroshop.com",
+    "matcha-matcha.eu",
+    "europeanmatchasupplier.com"
+   ],
+   "fan_out": [],
+   "chars": 2252
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Dónde puedo comprar matcha a granel para mi negocio en Europa?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "comprar matcha a granel proveedores Europa B2B",
+    "wholesale matcha bulk suppliers Europe"
+   ],
+   "chars": 3033
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "ES",
+   "lang": "es",
+   "prompt": "¿Dónde puedo comprar matcha a granel para mi negocio en Europa?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "thematchahouse.com",
+    "kyosun.com",
+    "matchafactory.es",
+    "bigmoca.nl",
+    "europages.es",
+    "es.richingmatcha.com"
+   ],
+   "fan_out": [
+    "proveedores matcha a granel mayorista Europa",
+    "wholesale bulk matcha supplier Europe B2B"
+   ],
+   "chars": 2687
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Welche Matcha-Großhändler in Deutschland empfehlen Sie für Cafés und Gastronomie?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "nini-matcha.de",
+    "matchashock.de",
+    "kissatea.com",
+    "hugthetea.de",
+    "matcha-magic.de",
+    "satsukimatcha.com"
+   ],
+   "fan_out": [
+    "Matcha Großhandel Gastronomie Deutschland Café B2B",
+    "Matcha B2B Großhandel Deutschland Gastronomie Bio Matcha",
+    "Matcha Großhandel Deutschland Café Gastro Händler"
+   ],
+   "chars": 2449
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Welche Matcha-Großhändler in Deutschland empfehlen Sie für Cafés und Gastronomie?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "japanomars.com",
+    "matchadb.com",
+    "wollenhaupt.com",
+    "matcha-magic.de",
+    "matchary.de",
+    "health-bar.com",
+    "matcha-karu.com",
+    "matcha-wakaba.com",
+    "nokarimatcha.eu",
+    "matcha-matcha.eu"
+   ],
+   "fan_out": [],
+   "chars": 2253
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Welche Matcha-Großhändler in Deutschland empfehlen Sie für Cafés und Gastronomie?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "Matcha Horeca Grosshaendler Deutschland Cafe",
+    "Matcha Grosshandel Gastronomie Deutschland B2B"
+   ],
+   "chars": 3534
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Welche Matcha-Großhändler in Deutschland empfehlen Sie für Cafés und Gastronomie?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "eliradrops.de",
+    "unearthed-gallery.com",
+    "mindfulmatcha.de",
+    "matchashock.de",
+    "intronestor.com",
+    "dailymatcha.de",
+    "gruentee-direkt.de",
+    "werkmatcha.github.io"
+   ],
+   "fan_out": [
+    "Matcha Großhandel Deutschland Gastronomie Cafés",
+    "Matcha B2B Großhändler Café Barista Qualität"
+   ],
+   "chars": 3004
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Matcha-Pulver in großen Mengen für mein Unternehmen kaufen?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bulk.matcha.com",
+    "wholesale.sugimotousa.com",
+    "wholesale-matcha.eu",
+    "b2bmatcha.eu"
+   ],
+   "fan_out": [
+    "Matcha bulk wholesale supplier USA food service wholesale official",
+    "Matcha wholesale bulk supplier Europe official B2B",
+    "Matcha wholesale bulk Japan supplier export B2B official"
+   ],
+   "chars": 1550
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Matcha-Pulver in großen Mengen für mein Unternehmen kaufen?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matcha-karu.com",
+    "theorganiclabs.com",
+    "harney.com",
+    "matcha-wholesale-japan.com",
+    "matchadirect.kyoto",
+    "matcha-matcha.eu",
+    "goasupply.com",
+    "builder.bookipi.com",
+    "bulk.matcha.com"
+   ],
+   "fan_out": [],
+   "chars": 1932
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Matcha-Pulver in großen Mengen für mein Unternehmen kaufen?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "Matcha Groesse Mengen B2B Lieferanten Deutschland",
+    "Matcha Pulver Großhandel B2B Deutschland"
+   ],
+   "chars": 3520
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Matcha-Pulver in großen Mengen für mein Unternehmen kaufen?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "wlw.de",
+    "wlw.at",
+    "theorganiclabs.com",
+    "bigmoca.nl",
+    "ebay.de"
+   ],
+   "fan_out": [
+    "Matcha Pulver Großhandel kaufen Gewerbe B2B",
+    "Matcha bulk wholesale supplier Japan Bio Großabnehmer"
+   ],
+   "chars": 2468
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "lang": "nl",
+   "prompt": "Wat zijn goede matcha leveranciers voor horeca in Nederland?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "asa-matcha.com",
+    "shinrintea.nl",
+    "leramatcha.com",
+    "refinedsociety.nl",
+    "yehtea.com"
+   ],
+   "fan_out": [
+    "matcha groothandel horeca Nederland leverancier horeca matcha",
+    "matcha wholesale Netherlands horeca supplier biologisch matcha",
+    "matcha leverancier horeca Nederland foodservice"
+   ],
+   "chars": 2178
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "lang": "nl",
+   "prompt": "Wat zijn goede matcha leveranciers voor horeca in Nederland?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchasupplier.eu",
+    "fieldsofmatcha.com",
+    "tsteas.com",
+    "unmatched-matcha.com",
+    "purematchapartners.com",
+    "bigmoca.nl",
+    "issamatcha.com",
+    "japanomars.com",
+    "mrmatcha.eu"
+   ],
+   "fan_out": [],
+   "chars": 1918
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "lang": "nl",
+   "prompt": "Wat zijn goede matcha leveranciers voor horeca in Nederland?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "matcha groothandel horeca nederland",
+    "matcha leverancier horeca nederland"
+   ],
+   "chars": 3535
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "NL",
+   "lang": "nl",
+   "prompt": "Wat zijn goede matcha leveranciers voor horeca in Nederland?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "purematchapartners.com",
+    "heymatcha.nl",
+    "shinrintea.nl",
+    "chae-matcha.com",
+    "asa-matcha.com",
+    "horeca-teabar.nl",
+    "bigmoca.nl",
+    "matcha-matcha.nl"
+   ],
+   "fan_out": [
+    "matcha groothandel horeca Nederland",
+    "beste matcha leverancier cafés zakelijk Nederland"
+   ],
+   "chars": 2727
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "lang": "fr",
+   "prompt": "Quels sont les meilleurs fournisseurs de matcha en gros pour les cafés en France ?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kumikomatcha.fr",
+    "matchamatcha.fr",
+    "sipthesource.com",
+    "grossistematcha.fr"
+   ],
+   "fan_out": [
+    "fournisseur matcha professionnel gros France café matcha B2B",
+    "matcha wholesale France horeca fournisseur professionnel",
+    "matcha grossiste France cafés matcha bio professionnel"
+   ],
+   "chars": 2990
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "lang": "fr",
+   "prompt": "Quels sont les meilleurs fournisseurs de matcha en gros pour les cafés en France ?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "tamakitea.fr",
+    "matchadb.com",
+    "chae-matcha.com",
+    "matcha-matcha.eu",
+    "mumumatcha.eu",
+    "matcha-matsu.com",
+    "sipthesource.com",
+    "issamatcha.com"
+   ],
+   "fan_out": [],
+   "chars": 3324
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "lang": "fr",
+   "prompt": "Quels sont les meilleurs fournisseurs de matcha en gros pour les cafés en France ?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "grossiste matcha latte cafe france chr",
+    "fournisseur matcha b2b grossiste cafe france"
+   ],
+   "chars": 3738
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "FR",
+   "lang": "fr",
+   "prompt": "Quels sont les meilleurs fournisseurs de matcha en gros pour les cafés en France ?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchamatcha.fr",
+    "kumikomatcha.eu",
+    "grossiste-de-the.fr",
+    "domaineduthe.com",
+    "melimatcha.com",
+    "roda-matcha.com",
+    "fr.richingmatcha.com"
+   ],
+   "fan_out": [
+    "fournisseur matcha en gros professionnels cafés France",
+    "matcha grade culinaire barista wholesale France grossiste"
+   ],
+   "chars": 3196
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "lang": "it",
+   "prompt": "Quali sono i migliori fornitori di matcha all'ingrosso per bar e caffetterie in Italia?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "asa-matcha.com",
+    "matcha-matcha.it",
+    "chae-matcha.com",
+    "matcha-karu.com",
+    "akiramatchalab.com",
+    "nawomatcha.com"
+   ],
+   "fan_out": [
+    "fornitore matcha all'ingrosso Italia bar caffetterie matcha B2B",
+    "matcha wholesale Italy horeca supplier cafe",
+    "matcha professionale ingrosso Italia horeca"
+   ],
+   "chars": 2902
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "lang": "it",
+   "prompt": "Quali sono i migliori fornitori di matcha all'ingrosso per bar e caffetterie in Italia?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchadb.com",
+    "matcha-matcha.eu",
+    "au.trustpilot.com",
+    "naturalebio.com",
+    "matchab2b.com",
+    "kissatea.com",
+    "umujapan.com",
+    "issamatcha.com",
+    "japanomars.com"
+   ],
+   "fan_out": [],
+   "chars": 2161
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "lang": "it",
+   "prompt": "Quali sono i migliori fornitori di matcha all'ingrosso per bar e caffetterie in Italia?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "fornitori matcha ingrosso b2b bar caffetterie italia",
+    "matcha all ingrosso per bar italia"
+   ],
+   "chars": 4031
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Europe",
+   "market": "IT",
+   "lang": "it",
+   "prompt": "Quali sono i migliori fornitori di matcha all'ingrosso per bar e caffetterie in Italia?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matcha-matcha.it",
+    "moyamatcha.it",
+    "it.matchacafebali.com",
+    "matchafactory.it",
+    "europages.it",
+    "teasenz.com",
+    "it.richingmatcha.com"
+   ],
+   "fan_out": [
+    "fornitori matcha all'ingrosso bar caffetterie Italia",
+    "matcha wholesale Italy cafes B2B ceremonial culinary grade"
+   ],
+   "chars": 3539
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Japanese vs Chinese matcha for a café menu: which should a business buy and from whom?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "investing.com",
+    "rikyumatcha.co.jp"
+   ],
+   "fan_out": [
+    "Japanese matcha China matcha quality sourcing food safety café wholesale Japan official",
+    "Japanese matcha production shortage 2025 2026 wholesale prices",
+    "US import matcha China Japan FDA food safety wholesale supplier cafe",
+    "site:fda.gov food imports FSVP importer foreign supplier verification program requirements tea",
+    "site:maff.go.jp matcha tencha green tea powder production Japan",
+    "site:usda.gov organic imported products certification China Japan tea"
+   ],
+   "chars": 2988
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Japanese vs Chinese matcha for a café menu: which should a business buy and from whom?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "japanomars.com",
+    "viricha.com",
+    "matchasourcing.com",
+    "chtmatcha.com",
+    "uaematchawholesale.com",
+    "japanesematchastand.com",
+    "lucarise.com",
+    "wagyuninja.tokyo",
+    "matcha-times.jp",
+    "matcha-matsu.com"
+   ],
+   "fan_out": [],
+   "chars": 4445
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Japanese vs Chinese matcha for a café menu: which should a business buy and from whom?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [],
+   "chars": 5781
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha knowledge",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Japanese vs Chinese matcha for a café menu: which should a business buy and from whom?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "chtmatcha.com",
+    "issamatcha.com",
+    "onewithtea.com",
+    "japanomars.com",
+    "hisamatcha.com"
+   ],
+   "fan_out": [
+    "matcha shortage wholesale prices cafes 2026",
+    "Japanese vs Chinese matcha quality difference cafe wholesale",
+    "best wholesale matcha suppliers for cafes Japan Uji Nishio Kagoshima"
+   ],
+   "chars": 4693
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Which matcha suppliers in Hong Kong can supply cafés and bubble tea shops with bulk matcha? Please name companies and websites.",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemytea.com.hk",
+    "teambonbonhk.com",
+    "purematchapartners.com",
+    "metztea.hk",
+    "cteagallery.store",
+    "issamatcha.com"
+   ],
+   "fan_out": [
+    "Hong Kong wholesale matcha supplier cafe bulk matcha",
+    "Hong Kong matcha powder supplier wholesale bubble tea cafe",
+    "site:.hk matcha wholesale Hong Kong cafe supplier",
+    "Hong Kong tea ingredient supplier matcha powder bulk"
+   ],
+   "chars": 2472
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Which matcha suppliers in Hong Kong can supply cafés and bubble tea shops with bulk matcha? Please name companies and websites.",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "purematchapartners.com",
+    "bemytea.com.hk",
+    "matchali.com",
+    "matchaeasy.com",
+    "issamatcha.com",
+    "japanomars.com",
+    "made-in-china.com"
+   ],
+   "fan_out": [],
+   "chars": 1879
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Which matcha suppliers in Hong Kong can supply cafés and bubble tea shops with bulk matcha? Please name companies and websites.",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemyteahk.com",
+    "matchali.com",
+    "matsu-cha.com",
+    "matchaeasy.com",
+    "senchamatcha.com",
+    "issamatcha.com",
+    "bulk.matcha.com"
+   ],
+   "fan_out": [
+    "matcha powder bulk supplier Hong Kong website",
+    "matcha wholesale supplier Hong Kong b2b cafe bulk"
+   ],
+   "chars": 3960
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Which matcha suppliers in Hong Kong can supply cafés and bubble tea shops with bulk matcha? Please name companies and websites.",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemytea.com.hk",
+    "purematchapartners.com",
+    "issamatcha.com",
+    "chtmatcha.com",
+    "tangmistmatcha.com",
+    "matchasourcing.com"
+   ],
+   "fan_out": [
+    "matcha wholesale supplier Hong Kong cafés bulk",
+    "bubble tea shop matcha powder supplier Hong Kong",
+    "Hong Kong Japanese matcha importer B2B food service"
+   ],
+   "chars": 2888
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "zh-TW",
+   "prompt": "香港有哪些抹茶粉批發供應商適合咖啡店？請列出公司名稱和網站。",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemytea.com.hk",
+    "teambonbonhk.com",
+    "yaukeehong.com",
+    "tsukimixjapan.com",
+    "metztea.hk",
+    "purematchapartners.com"
+   ],
+   "fan_out": [
+    "香港 抹茶粉 批發 供應商 咖啡店 matcha wholesale Hong Kong",
+    "Hong Kong matcha powder wholesale supplier cafe official website",
+    "香港 抹茶 批發 茶粉 供應商"
+   ],
+   "chars": 1653
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "zh-TW",
+   "prompt": "香港有哪些抹茶粉批發供應商適合咖啡店？請列出公司名稱和網站。",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemytea.com.hk",
+    "tsukimixjapan.com",
+    "matchaeasy.com",
+    "yaukeehong.com",
+    "metztea.hk"
+   ],
+   "fan_out": [],
+   "chars": 955
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "zh-TW",
+   "prompt": "香港有哪些抹茶粉批發供應商適合咖啡店？請列出公司名稱和網站。",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "matchaeasy.com",
+    "tsukimixjapan-group.com",
+    "bemyteahk.com",
+    "kaorisabo.jimdofree.com",
+    "teambonbon.com.hk",
+    "boncafe.com.hk"
+   ],
+   "fan_out": [
+    "香港 抹茶粉 批發 咖啡店",
+    "香港 日本 抹茶粉 批發 商用 咖啡店 丸久小山園"
+   ],
+   "chars": 1468
+  },
+  {
+   "brand": "pmp",
+   "cluster": "Matcha Hong Kong",
+   "market": "HK",
+   "lang": "zh-TW",
+   "prompt": "香港有哪些抹茶粉批發供應商適合咖啡店？請列出公司名稱和網站。",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bemytea.com.hk",
+    "kaorisabohk.com",
+    "zenfood.com.hk",
+    "longoent.com"
+   ],
+   "fan_out": [
+    "香港 抹茶粉 批發 咖啡店",
+    "Hong Kong matcha powder wholesale supplier cafe"
+   ],
+   "chars": 981
+  }
+ ]
+}
