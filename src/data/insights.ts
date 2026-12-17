@@ -1129,7 +1129,7 @@ export const STATIC_POSTS: InsightPost[] = [
   {
     slug: "ube-vs-taro-vs-purple-sweet-potato",
     date: "2026-10-26",
-    updated: "2026-12-02",
+    updated: "2026-12-17",
     author: "Wanjin",
     readingMins: 7,
     hero: "/products/ube.jpg",
@@ -1242,6 +1242,14 @@ export const STATIC_POSTS: InsightPost[] = [
         q: EZ("Do you supply taro powder and blends as well as ube?", "除了 ube，你們也供應芋頭粉與混合粉嗎？"),
         a: EZ("Yes. Alongside ube powder we supply taro powder and blends, and recommend the right one for your application before you order.", "是的。除了 ube 粉，我們也供應芋頭粉與混合粉，並在你下單前，針對你的應用推薦合適的選擇。"),
       },
+      {
+        q: EZ("Is purple sweet potato the same as taro?", "紫薯和芋頭一樣嗎？"),
+        a: EZ("No. Purple sweet potato is Ipomoea batatas, a sweet potato from the morning glory family. Taro is Colocasia esculenta, a corm from the arum family. They are different plants with a different flavour and flesh, and neither is ube (Dioscorea alata).", "不一樣。紫薯是 Ipomoea batatas，屬於旋花科的地瓜；芋頭是 Colocasia esculenta，屬於天南星科的球莖。兩者是不同的植物，風味與果肉也不同，而且都不是 ube（Dioscorea alata）。"),
+      },
+      {
+        q: EZ("What is the difference between yam, taro and sweet potato?", "山藥、芋頭和地瓜有什麼不同？"),
+        a: EZ("A true yam belongs to the genus Dioscorea, taro (Colocasia esculenta) is a corm, and a sweet potato (Ipomoea batatas) comes from the morning glory family. In North America orange-fleshed sweet potatoes are often sold as \"yams\", although they are sweet potatoes. Ube is a true yam, Dioscorea alata.", "真正的山藥屬於薯蕷屬（Dioscorea），芋頭（Colocasia esculenta）是球莖，地瓜（Ipomoea batatas）則來自旋花科。在北美，橘色果肉的地瓜常被稱為「yam」，但它們其實是地瓜。Ube 是真正的山藥，學名 Dioscorea alata。"),
+      },
     ],
     relatedProducts: ["ube"],
   },
@@ -1332,7 +1340,7 @@ export const STATIC_POSTS: InsightPost[] = [
   {
     slug: "what-does-ube-taste-like-ube-flavor-guide",
     date: "2026-11-09",
-    updated: "2026-12-02",
+    updated: "2026-12-17",
     author: "Wanjin",
     readingMins: 6,
     hero: "/products/ube.jpg",
@@ -1410,6 +1418,14 @@ export const STATIC_POSTS: InsightPost[] = [
       {
         q: ED("Which material is right for my product?", "Welches Material passt zu meinem Produkt?"),
         a: ED("It depends on the application. We supply ube, taro and blends, so tell us what you are making and we recommend the right material.", "Das hängt von der Anwendung ab. Wir liefern Ube, Taro und Mischungen. Sagen Sie uns, was Sie herstellen, und wir empfehlen das passende Material."),
+      },
+      {
+        q: ED("Does ube taste like coconut?", "Schmeckt Ube nach Kokos?"),
+        a: ED("Not as a flavour of its own. Ube is often described as soft and sweet with vanilla-like and nutty tones, sometimes compared to coconut, and it pairs naturally with milk, coconut and vanilla.", "Nicht als eigener Geschmack. Ube wird oft als weich und süß mit vanilleartigen und nussigen Tönen beschrieben, manchmal mit Kokos verglichen, und passt von Natur aus zu Milch, Kokos und Vanille."),
+      },
+      {
+        q: ED("Is ube sweet?", "Ist Ube süß?"),
+        a: ED("Yes, ube has a soft, rounded sweetness of its own. When you formulate with ube powder, build the recipe around the powder first and add sweetener last.", "Ja, Ube hat eine weiche, runde Eigensüße. Wenn Sie mit Ube-Pulver formulieren, bauen Sie das Rezept zuerst um das Pulver auf und geben Sie das Süßungsmittel zuletzt dazu."),
       },
     ],
     relatedProducts: ["ube"],
