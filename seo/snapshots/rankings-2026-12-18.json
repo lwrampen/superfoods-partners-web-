@@ -1,0 +1,2654 @@
+{
+ "date": "2026-12-18",
+ "results": [
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kettl.co",
+    "wholesale.jadeleafmatcha.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "wholesale matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "wholesale.theteaheaven.com",
+    "wholesale.sugimotousa.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1000
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "bulk.matcha.com",
+    "kettl.co"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "etsy.com",
+    "bulk.matcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "matchaoutlet.com",
+    "teakitamura.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha supplier",
+   "pos_sfp": null,
+   "pos_pmp": 28,
+   "top3": [
+    "bulk.matcha.com",
+    "bulk.matcha.com",
+    "facebook.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 590
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ceremonial matcha wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "bulk.matcha.com",
+    "etsy.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha distributor",
+   "pos_sfp": null,
+   "pos_pmp": 35,
+   "top3": [
+    "richingmatcha.com",
+    "akimatcha.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "japanese matcha supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchadepot.com",
+    "fujisanmatcha.com",
+    "onmatchajapan.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk organic matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "etsy.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "matcha wholesale uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchasamurai.com",
+    "matchadb.com",
+    "ebay.co.uk"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "bulk matcha uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "matchaplease.com",
+    "holleysfinefoods.com",
+    "legacy.teapigs.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "matcha groothandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bigmoca.nl",
+    "nl.richingmatcha.com",
+    "asumimatcha.nl"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "matcha großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kissatea.com",
+    "de.ankorstore.com",
+    "de.richingmatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "bio matcha großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "grossiste matcha",
+   "pos_sfp": null,
+   "pos_pmp": 28,
+   "top3": [
+    "fr.richingmatcha.com",
+    "fr.richingmatcha.com",
+    "french.alibaba.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "matcha en gros",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "fr.richingmatcha.com",
+    "fr.wellgreenherb.com",
+    "fr.richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "matcha al por mayor",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "es.ankorstore.com",
+    "es.ankorstore.com",
+    "funkymatcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "matcha hurt",
+   "pos_sfp": 41,
+   "pos_pmp": null,
+   "top3": [
+    "wholesale.teamotea.com",
+    "wholesale.teamotea.com",
+    "nordicfunctional.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "抹茶粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopee.tw",
+    "3winfood.com",
+    "shopee.tw"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label matcha",
+   "pos_sfp": null,
+   "pos_pmp": 23,
+   "top3": [
+    "tenzotea.co",
+    "faire.com",
+    "wonnda.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha manufacturer",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulk.matcha.com",
+    "google.com",
+    "omakasejp.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "white label matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "accio.com",
+    "laboratoire-pyc.com",
+    "tnkcogroup.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Private label",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label superfood powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "lifegardennutrition.com",
+    "shopmy.us",
+    "rawnaturalproducts.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "source-self.com",
+    "weee.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder wholesale",
+   "pos_sfp": 12,
+   "pos_pmp": null,
+   "top3": [
+    "wildernesspoets.com",
+    "bubbleteasupply.biz",
+    "faire.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 30
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "weee.com",
+    "botanicalsuppliers.com",
+    "organic-ube.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "purplepotionscoffee.com",
+    "xinchenbio.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "紫山藥粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "tenii-world.com",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 90
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "purple yam powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.com",
+    "source-self.com",
+    "ebay.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic ube powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "reveda.com",
+    "organic-ube.com",
+    "botanicalsuppliers.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "alibaba.com",
+    "organic-ube.com",
+    "agricelebes.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organic-ube.co.uk",
+    "ancientextracts.com",
+    "organic-ube.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Ube",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "ube pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "greenspringmarket.com",
+    "de.ankorstore.com",
+    "asa-matcha.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 5400
+  },
+  {
+   "cluster": "Ube",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "ube poeder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bio-ube.nl",
+    "nl.sostherb.com",
+    "bol.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "what is ube",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "slurrp.com",
+    "almostnordic.com",
+    "ubeness.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110000
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube vs taro",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "origine.eu",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 14800
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube vs purple sweet potato",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "reddit.com",
+    "organic-ube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "cozycornercharm.com",
+    "instagram.com",
+    "sessioncoffeedenver.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 8100
+  },
+  {
+   "cluster": "Ube info",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "ube是什麼",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "hsinfei.com",
+    "sunbrand-tw.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 480
+  },
+  {
+   "cluster": "Ube brand",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "pure ube partners",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "instagram.com",
+    "instagram.com",
+    "medikonda.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "teehuesli.org",
+    "teatelltruth.com",
+    "inpursuitoftea.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 9900
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "weee.com",
+    "richingmatcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk hojicha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "cgjuicesandcoffee.com",
+    "etsy.com",
+    "wooltariusa.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hojicha",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hojicha supplier",
+   "pos_sfp": 3,
+   "pos_pmp": null,
+   "top3": [
+    "teaforallreasons.com",
+    "mukoumatcha.com",
+    "superfoodspartners.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hibiscus powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kaashnaturals.com",
+    "etsy.com",
+    "gosupps.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hibiscus powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kaashnaturals.com",
+    "nutricargo.com",
+    "sacredplantco.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk superfood powders",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopmy.us",
+    "amazoniafood.com",
+    "powdergreens.net"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "superfood powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopmy.us",
+    "gnc.com",
+    "delidrinks.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "superfood ingredients supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "lion's mane powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "sunshinefungifarms.com",
+    "etsy.com",
+    "wal-mart.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "bulk mushroom powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "birchboys.com",
+    "underherb.com",
+    "bulkwholesalemushrooms.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Blending",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "custom tea blends",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "zeniatea.com",
+    "etsy.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 320
+  },
+  {
+   "cluster": "Blending",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "earl grey matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "google.com",
+    "azurematcha.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Blending",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "matcha protein powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "instacart.com",
+    "google.com",
+    "sproutliving.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Blending",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "jasmine matcha",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "richingmatcha.com",
+    "richingmatcha.com",
+    "teaty-store-demo.myshopify.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Packaging",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label tea",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "adagioxl.com",
+    "harristea.com",
+    "carawaytea.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Packaging",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "custom tea tins",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "bagsoflove.com",
+    "inkaspromo.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 110
+  },
+  {
+   "cluster": "Packaging",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "custom tea packaging",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "alphaglobalpackaging.com",
+    "pinterest.com",
+    "majorcustompackaging.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder supplier philippines",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "botanicalsuppliers.com",
+    "facebook.com",
+    "lazada.com.ph"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "ube粉",
+   "pos_sfp": 7,
+   "pos_pmp": null,
+   "top3": [
+    "shopee.tw",
+    "auraube.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": true,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hibiscus powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "grassrootsherbsupply.com",
+    "amazon.com",
+    "gosupps.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bobawarehouse.com",
+    "bobaguru.com",
+    "zonegoingfood.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "sacfoodsupplies.com",
+    "etsy.com",
+    "therestaurantsupplies.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube purple yam powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "botanicalsuppliers.com",
+    "novelherbfoods.com",
+    "qualifirst.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube flour",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "facebook.com",
+    "etsy.com",
+    "brit.co"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube extract",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "weee.com",
+    "shop.donquijotehawaii.com",
+    "secretpantryla.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "purple yam extract",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "yahoo.com",
+    "weee.com",
+    "vigorous-tech.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 12100
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "youtube.com",
+    "lollicupstore.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 4400
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "lion's mane powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.com",
+    "ebay.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 3600
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "solvangspice.com",
+    "etsy.com",
+    "deliciousliving.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 3600
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea tea powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "shop.outdooramerica.com",
+    "steep-society.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2900
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea flower powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "yanggebiotech.com",
+    "etsy.com",
+    "mydivinesanctuary.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2900
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro powder for milk tea",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bubbleteasupply.com",
+    "us.amazon.com",
+    "etsy.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "what is ube made of",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "aboutflavors.com",
+    "crumbles-paris.fr",
+    "facebook.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro milk tea powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "youtube.com",
+    "youtube.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube flavor extract",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "dolceflav.com",
+    "oooflavors.com",
+    "shopsoutheats.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro smoothie powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "oooflavors.com",
+    "us.amazon.com",
+    "google.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic lion's mane",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "vital500.org",
+    "trulyfree.com",
+    "mypure.co"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "what is ube food",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "almostnordic.com",
+    "blog.interfreshmarket.com",
+    "slurrp.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 480
+  },
+  {
+   "cluster": "Ube info",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "what is purple ube",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "thermomix.co.nz",
+    "google.com",
+    "stowawaymag.byu.edu"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder for baking",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.com",
+    "google.com",
+    "getsuckered.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Ube info",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "what is ube",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "facebook.com",
+    "muave.co.uk",
+    "thephilippinestoreglasgow.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 22200
+  },
+  {
+   "cluster": "Ube info",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube latte",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organic-ube.co.uk",
+    "houseoflatte.com",
+    "sessioncoffeedenver.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 2900
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube purple yam powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "coffeeworld.co.uk",
+    "buywholefoodsonline.co.uk",
+    "ebay.co.uk"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube flour",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organic-ube.co.uk",
+    "organic-ube.co.uk",
+    "ebay.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "purple yam powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "iloveube.com",
+    "ngherb.com",
+    "supplementasia.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1900
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "lion's mane powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "edensgate.co.uk",
+    "white-pine.co.uk",
+    "ebay.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1600
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube extract",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bahaykubo.co.uk",
+    "candyforkids.org",
+    "foodforfoodies.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "purple yam extract",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.co.uk",
+    "ebay.co.uk",
+    "amazon.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "pilzpulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "gewuerze-buechel.de",
+    "gourmetkult.de",
+    "michaskraeuterwelt.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Taro",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "taro pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kaufland.de",
+    "tryaladdin.com",
+    "amazon.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 480
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "superfoodpulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.de",
+    "foodsetter.de",
+    "innonature.eu"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "grünes superfood pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shop.leineapotheke.de",
+    "medi-now.de",
+    "apohall-shop.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Ube",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "ube pulver kaufen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "urbanteadealers.de",
+    "de.ankorstore.com",
+    "ling-asian-laden-online.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "lions mane pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "achterhof.de",
+    "tea-exclusive.de",
+    "amazon.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "hibiskuspulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "ceylonorganicstore.com",
+    "fyaril.de"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 170
+  },
+  {
+   "cluster": "Ube",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "ube en polvo",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ca.greenspringstore.com",
+    "bolinbiotech.com",
+    "es.sostherb.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 170
+  },
+  {
+   "cluster": "Taro",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "taro en polvo",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "google.com",
+    "yuanlaosi.es"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "flor de guisante azul",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "es.ingredients-lonier.com",
+    "floraqueen.es",
+    "tazayhoja.blog"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 140
+  },
+  {
+   "cluster": "Ube",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "igname violette",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "pureube.com",
+    "fr.linkedin.com",
+    "ubepurplelove.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 1300
+  },
+  {
+   "cluster": "Ube",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "poudre d'ube",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "pureube.com",
+    "ube-nolia.fr",
+    "nuancesube.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "poudre d'hibiscus",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "nigelle-bienetre.com",
+    "lapetiterevuedeclaire.com",
+    "erbology.co"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Taro",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "poudre de taro",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "fr.guanjiefruit.com",
+    "m.joybuy.fr",
+    "amazon.fr"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "soplówka jeżowata",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "jakwyleczyc.com",
+    "grzyb.store",
+    "biohaki.pl"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 27100
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "butterfly pea",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kratom-world.nl",
+    "prestige-euro-trade.com",
+    "nl.qyherb.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 880
+  },
+  {
+   "cluster": "Taro",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "taro poeder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "boboteashop.com",
+    "boboteashop.com",
+    "google.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "lions mane poeder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "vehgroshop.nl",
+    "ekoplaza.nl",
+    "nl.pit-pit.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 170
+  },
+  {
+   "cluster": "Taro",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "芋頭粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopee.tw",
+    "shopee.tw",
+    "shopee.tw"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "蝶豆花粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "momoshop.com.tw",
+    "shopee.tw",
+    "shopee.tw"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "猴頭菇粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ubiorganics.com",
+    "shopee.tw",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "洛神花粉",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopee.tw",
+    "momoshop.com.tw",
+    "postmall.com.tw"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 70
+  },
+  {
+   "cluster": "Ube",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "ube 粉",
+   "pos_sfp": 6,
+   "pos_pmp": null,
+   "top3": [
+    "youtube.com",
+    "auraube.com",
+    "52bline.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": true,
+   "ao_pmp": false,
+   "volume": 50
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "mydivinesanctuary.com",
+    "etsy.com",
+    "medikonda.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "etsy.com",
+    "seasaltsuperstore.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "butterfly pea flower powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "ebay.com",
+    "ebay.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "hibiscus powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.com",
+    "adagioxl.com",
+    "amazon.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic hibiscus powder bulk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "kaashnaturals.com",
+    "etsy.com",
+    "total-ingredients.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "lion's mane powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bulksupplements.com",
+    "ebay.com",
+    "ebay.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "mushroom powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "mountainroseherbs.com",
+    "dolcesuperfoods.com",
+    "herbco.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 20
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "private label mushroom powder",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "reliancevitamin.com",
+    "etsy.com",
+    "voxnutrition.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "organic ube powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "weee.com",
+    "seasonbiology.com",
+    "botanicalsuppliers.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "purple yam powder wholesale",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "supplyleader.com",
+    "fairirbiotech.com",
+    "botanicalsuppliers.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "purple yam powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bubbleteasupply.biz",
+    "amazon.com",
+    "chewco.co"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "ube powder manufacturer",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organic-ube.com",
+    "supplyleader.com",
+    "fairirbiotech.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Taro",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "taro powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "amazon.com",
+    "bobaguru.com",
+    "m.bestsuppliers.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "superfood powder supplier",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "delidrinks.com",
+    "mundosuperfoods.com",
+    "gnc.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
+   "keyword": "superfood powder private label",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shopmy.us",
+    "prod.aaw.com",
+    "truegether.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Ube",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "ube powder wholesale uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "organic-ube.co.uk",
+    "botanicalsuppliers.com",
+    "ebay.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "butterfly pea powder uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "shop.greenbotanica.com",
+    "qualifirst.com",
+    "leezafoods.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "lion's mane powder uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "white-pine.co.uk",
+    "hollandandbarrett.com",
+    "snowdenhealthcare.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 390
+  },
+  {
+   "cluster": "Superfood powders",
+   "market": "UK",
+   "location_code": "2826",
+   "language_code": "en",
+   "keyword": "superfood powder wholesale uk",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "faire.com",
+    "universalorganic.uk",
+    "econaturalproducts.co.uk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "ube pulver großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "botanicalsuppliers.com",
+    "botanicalsuppliers.com",
+    "accio.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hibiscus",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "hibiskuspulver großhandel",
+   "pos_sfp": 5,
+   "pos_pmp": null,
+   "top3": [
+    "topfruits.de",
+    "de.ankorstore.com",
+    "berlin-botanicals.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Mushroom powders",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "pilzpulver großhandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "pilzsammler.de",
+    "grafvonkronenberg.group",
+    "sw6.bio-heilpilze.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "DE",
+   "location_code": "2276",
+   "language_code": "de",
+   "keyword": "butterfly pea pulver",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "novelherbfoods.com",
+    "de.sxytorganic.com",
+    "de.yanggebiotech.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 40
+  },
+  {
+   "cluster": "Ube",
+   "market": "ES",
+   "location_code": "2724",
+   "language_code": "es",
+   "keyword": "ube en polvo al por mayor",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "botanicalsuppliers.com",
+    "botanicalsuppliers.com",
+    "etsy.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "FR",
+   "location_code": "2250",
+   "language_code": "fr",
+   "keyword": "poudre d'ube en gros",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "ube poeder kopen",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "denotenshop.nl",
+    "theeje.nl",
+    "ube25.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Ube",
+   "market": "NL",
+   "location_code": "2528",
+   "language_code": "nl",
+   "keyword": "ube poeder groothandel",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "me-and-ube.com",
+    "matchaandco.nl",
+    "yhealthbio.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Ube",
+   "market": "PL",
+   "location_code": "2616",
+   "language_code": "pl",
+   "keyword": "ube w proszku",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "bee.pl",
+    "ube-nolia.com",
+    "etsy.com"
+   ],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 260
+  },
+  {
+   "cluster": "Butterfly pea",
+   "market": "TW",
+   "location_code": "2158",
+   "language_code": "zh-TW",
+   "keyword": "蝶豆花粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "pcdetail.taobao.com",
+    "pcdetail.taobao.com",
+    "buzzdaily.tw"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "ube powder hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "hystore.cc",
+    "app.foodbuyer.com.hk",
+    "app.foodbuyer.com.hk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 10
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "superfood powder wholesale hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [],
+   "ai_overview": false,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "en",
+   "keyword": "butterfly pea powder hong kong",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "hktvmall.com",
+    "navafresh.hk",
+    "hktvmall.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "紫山藥粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "google.com",
+    "world.taobao.com",
+    "world.taobao.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "蝶豆花粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "taobao.com",
+    "taobao.com",
+    "detail.1688.com"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  },
+  {
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "location_code": "2344",
+   "language_code": "zh-TW",
+   "keyword": "芋頭粉 批發",
+   "pos_sfp": null,
+   "pos_pmp": null,
+   "top3": [
+    "app.foodbuyer.com.hk",
+    "app.foodbuyer.com.hk",
+    "fokhing.com.hk"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": null
+  }
+ ],
+ "cost_usd": 1.986
+}

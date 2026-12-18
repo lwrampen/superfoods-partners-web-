@@ -1,0 +1,1445 @@
+{
+ "date": "2026-12-18",
+ "brand": "sfp",
+ "summary": {
+  "answers": 52,
+  "errors": 0,
+  "mentioned": 0.135,
+  "cited": 0.096,
+  "retrieved": 0.115,
+  "per_engine": {
+   "chat_gpt": {
+    "mentioned": 0.077,
+    "cited": 0.077,
+    "retrieved": 0.154,
+    "answers": 13
+   },
+   "perplexity": {
+    "mentioned": 0.154,
+    "cited": 0.154,
+    "retrieved": 0.154,
+    "answers": 13
+   },
+   "gemini": {
+    "mentioned": 0.154,
+    "cited": 0.0,
+    "retrieved": 0.0,
+    "answers": 13
+   },
+   "claude": {
+    "mentioned": 0.154,
+    "cited": 0.154,
+    "retrieved": 0.154,
+    "answers": 13
+   }
+  },
+  "top_cited_domains": [
+   [
+    "theorganiclabs.com",
+    16
+   ],
+   [
+    "ube-nolia.com",
+    11
+   ],
+   [
+    "allreasons.eu",
+    9
+   ],
+   [
+    "bigmoca.nl",
+    9
+   ],
+   [
+    "kapsoo-ube.com",
+    8
+   ],
+   [
+    "chewco.co",
+    7
+   ],
+   [
+    "specialtyfood.com",
+    5
+   ],
+   [
+    "superfoodspartners.com",
+    5
+   ],
+   [
+    "faire.com",
+    5
+   ],
+   [
+    "wholesale-tea-supplier.com",
+    5
+   ],
+   [
+    "medikonda.com",
+    4
+   ],
+   [
+    "ubesuperfood.com",
+    4
+   ],
+   [
+    "supplier-ube.com",
+    4
+   ],
+   [
+    "alibaba.com",
+    4
+   ],
+   [
+    "naturalinbio.com",
+    4
+   ],
+   [
+    "herbco.com",
+    4
+   ],
+   [
+    "botanicalcube.com",
+    3
+   ],
+   [
+    "philippineube.com",
+    3
+   ],
+   [
+    "npnutra.com",
+    3
+   ],
+   [
+    "vidafarm.vn",
+    3
+   ],
+   [
+    "vovanglobal.de",
+    3
+   ],
+   [
+    "ingredientsonline.com",
+    3
+   ],
+   [
+    "webstaurantstore.com",
+    3
+   ],
+   [
+    "bubbleteasupply.com",
+    3
+   ],
+   [
+    "cms.chewco.co",
+    2
+   ]
+  ],
+  "cost_usd": 1.464
+ },
+ "results": [
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy ube powder wholesale for my bakery or brand?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kapsoo-ube.com",
+    "specialtyfood.com",
+    "botanicalcube.com",
+    "medikonda.com",
+    "jansfood.com"
+   ],
+   "fan_out": [
+    "wholesale ube powder bulk supplier bakery USA",
+    "bulk purple yam ube powder wholesale foodservice supplier",
+    "private label ube powder supplier wholesale"
+   ],
+   "chars": 1954
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy ube powder wholesale for my bakery or brand?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "allreasons.eu",
+    "ube-nolia.com",
+    "superfoodspartners.com",
+    "philippineube.com",
+    "bigmoca.nl",
+    "specialtyfood.com",
+    "faire.com",
+    "npnutra.com"
+   ],
+   "fan_out": [],
+   "chars": 2139
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy ube powder wholesale for my bakery or brand?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "allreasons.eu",
+    "theorganiclabs.com",
+    "ubedia.com",
+    "ube-nolia.com",
+    "cms.chewco.co",
+    "faire.com"
+   ],
+   "fan_out": [
+    "bulk purple yam powder wholesale supplier",
+    "buy wholesale ube powder bulk bakery"
+   ],
+   "chars": 3927
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy ube powder wholesale for my bakery or brand?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kapsoo-ube.com",
+    "ubesuperfood.com",
+    "supplier-ube.com",
+    "ube-nolia.com",
+    "vidafarm.vn",
+    "chewco.co",
+    "bigmoca.nl",
+    "wholesale-tea-supplier.com"
+   ],
+   "fan_out": [
+    "ube powder wholesale bulk supplier",
+    "buy bulk ube powder for bakery"
+   ],
+   "chars": 2538
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are the best bulk ube powder suppliers? Please name companies and websites.",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "axelfarm.com",
+    "theuberepublic.com",
+    "kapsoo-ube.com",
+    "sacfoodsupplies.com",
+    "astoria-aces.com",
+    "chewco.co"
+   ],
+   "fan_out": [
+    "bulk ube powder supplier wholesale dehydrated purple yam powder company",
+    "ube powder wholesale bulk supplier USA food ingredients",
+    "commercial ube powder supplier Philippines export"
+   ],
+   "chars": 2601
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are the best bulk ube powder suppliers? Please name companies and websites.",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "ubesupplier.eu",
+    "futuremarketinsights.com",
+    "accio.com",
+    "alibaba.com",
+    "theorganiclabs.com",
+    "specialtyfood.com",
+    "chewco.co"
+   ],
+   "fan_out": [],
+   "chars": 2959
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are the best bulk ube powder suppliers? Please name companies and websites.",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kapsoo-ube.com",
+    "ubesuperfood.com",
+    "ube-nolia.com",
+    "theorganiclabs.com",
+    "allreasons.eu",
+    "cms.chewco.co",
+    "botanicalcube.com",
+    "texture-maker.com"
+   ],
+   "fan_out": [
+    "purple yam powder wholesale suppliers websites",
+    "bulk ube powder suppliers"
+   ],
+   "chars": 3687
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are the best bulk ube powder suppliers? Please name companies and websites.",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "philippineube.com",
+    "supplier-ube.com",
+    "ubeafoods.com",
+    "kapsoo-ube.com",
+    "ubesuperfood.com",
+    "bigmoca.nl",
+    "wholesale-tea-supplier.com",
+    "vidafarm.vn",
+    "chewco.co"
+   ],
+   "fan_out": [
+    "bulk ube powder suppliers wholesale",
+    "ube powder manufacturer Philippines export bulk"
+   ],
+   "chars": 2771
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which suppliers sell ube (purple yam) powder in bulk in Europe?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "allreasons.eu",
+    "theorganiclabs.com",
+    "ubenederland.nl",
+    "grossiste-ube.com",
+    "bigmoca.nl"
+   ],
+   "fan_out": [
+    "bulk ube powder Europe supplier wholesale",
+    "ube powder wholesale Europe supplier 1kg",
+    "ube purple yam powder bulk Europe B2B"
+   ],
+   "chars": 2121
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which suppliers sell ube (purple yam) powder in bulk in Europe?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "ubesupplier.eu",
+    "theorganiclabs.com",
+    "ube-nolia.com",
+    "dti.gov.ph",
+    "faire.com"
+   ],
+   "fan_out": [],
+   "chars": 1686
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which suppliers sell ube (purple yam) powder in bulk in Europe?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "purple yam powder wholesale Europe",
+    "buy ube powder wholesale Germany Europe",
+    "ube powder bulk supplier Europe",
+    "dioscorea alata powder bulk Europe"
+   ],
+   "chars": 3374
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which suppliers sell ube (purple yam) powder in bulk in Europe?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "theorganiclabs.com",
+    "bigmoca.nl",
+    "ube-nolia.com",
+    "allreasons.eu",
+    "yoyofoods.fr"
+   ],
+   "fan_out": [
+    "ube purple yam powder bulk supplier Europe",
+    "wholesale ube powder EU distributor"
+   ],
+   "chars": 2520
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Ube-Pulver im Großhandel kaufen?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "ingredients-experts.com",
+    "vovanglobal.de",
+    "theorganiclabs.com",
+    "tee-grosshandel.de",
+    "ube-nolia.com"
+   ],
+   "fan_out": [
+    "Ube powder wholesale bulk supplier United States",
+    "Ube powder Großhandel Deutschland Lieferant",
+    "wholesale ube powder foodservice supplier"
+   ],
+   "chars": 1532
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Ube-Pulver im Großhandel kaufen?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "allreasons.eu",
+    "vovanglobal.de",
+    "specialtyfood.com",
+    "theorganiclabs.com",
+    "faire.com",
+    "alibaba.com",
+    "npnutra.com"
+   ],
+   "fan_out": [],
+   "chars": 1193
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Ube-Pulver im Großhandel kaufen?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "Ube powder B2B Europe distributor",
+    "Ube Pulver Großhandel Deutschland B2B",
+    "purple yam powder wholesale Europe"
+   ],
+   "chars": 3405
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "DE",
+   "lang": "de",
+   "prompt": "Wo kann ich Ube-Pulver im Großhandel kaufen?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bigmoca.nl",
+    "iyorafood.com",
+    "theorganiclabs.com",
+    "ube-nolia.com",
+    "m.german.alibaba.com",
+    "german.alibaba.com"
+   ],
+   "fan_out": [
+    "Ube Pulver Großhandel kaufen",
+    "ube powder wholesale supplier Europe"
+   ],
+   "chars": 2423
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which B2B suppliers sell superfood powders like ube",
+   "null": [
+    " butterfly pea and hibiscus in bulk?"
+   ],
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kapsoo-ube.com",
+    "npnutra.com",
+    "chewco.co",
+    "botanicalcube.com",
+    "theorganiclabs.com"
+   ],
+   "fan_out": [
+    "B2B wholesale supplier ube powder bulk superfood powders",
+    "bulk ingredient supplier purple yam ube powder wholesale B2B",
+    "wholesale superfood powders supplier ube powder foodservice",
+    "site:npnutra.com superfood powders wholesale bulk ingredients",
+    "US bulk superfood powder supplier wholesale ingredients ube",
+    "B2B supplier superfood powders bulk US acai spirulina matcha ube"
+   ],
+   "chars": 1605
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which B2B suppliers sell superfood powders like ube",
+   "null": [
+    " butterfly pea and hibiscus in bulk?"
+   ],
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "theorganiclabs.com",
+    "allreasons.eu",
+    "alibaba.com",
+    "bigmoca.nl",
+    "ube-nolia.com"
+   ],
+   "fan_out": [],
+   "chars": 1335
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which B2B suppliers sell superfood powders like ube",
+   "null": [
+    " butterfly pea and hibiscus in bulk?"
+   ],
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk superfood powder suppliers wholesale ube taro acai",
+    "b2b suppliers ube powder purple yam wholesale superfood"
+   ],
+   "chars": 3758
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which B2B suppliers sell superfood powders like ube",
+   "null": [
+    " butterfly pea and hibiscus in bulk?"
+   ],
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "kapsoo-ube.com",
+    "ubesuperfood.com",
+    "supplier-ube.com",
+    "wholesale-tea-supplier.com",
+    "ube-time.com",
+    "chewco.co",
+    "instant-tea-powder.com",
+    "vigorous-tech.com"
+   ],
+   "fan_out": [
+    "ube powder wholesale bulk supplier B2B",
+    "superfood powders bulk wholesale supplier manufacturers"
+   ],
+   "chars": 2594
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can a beverage brand source butterfly pea flower powder wholesale?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "whyz.com",
+    "greenspringbio.com",
+    "medikonda.com",
+    "piokausa.com",
+    "adagioxl.com",
+    "wholesale.oldtownspiceshop.com"
+   ],
+   "fan_out": [
+    "bulk wholesale butterfly pea flower powder supplier USA",
+    "butterfly pea flower powder wholesale organic supplier bulk",
+    "butterfly pea powder wholesale food ingredient manufacturer",
+    "site:californianaturalcolor.com butterfly pea powder beverage ingredient",
+    "site:wildhibiscus.com butterfly pea powder wholesale foodservice",
+    "site:knowde.com butterfly pea flower powder ingredient supplier"
+   ],
+   "chars": 2718
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can a beverage brand source butterfly pea flower powder wholesale?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "adagioxl.com",
+    "butterflypeateawholesale.com",
+    "yanggebiotech.com",
+    "naturalinbio.com",
+    "dolcesuperfoods.com",
+    "linkedin.com",
+    "bionutriciaextract.com"
+   ],
+   "fan_out": [],
+   "chars": 2210
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can a beverage brand source butterfly pea flower powder wholesale?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "butterfly pea flower extract water soluble bulk wholesale",
+    "wholesale butterfly pea flower powder food grade bulk suppliers"
+   ],
+   "chars": 4137
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can a beverage brand source butterfly pea flower powder wholesale?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "medikonda.com",
+    "ingredientsonline.com",
+    "whyz.com",
+    "arizoneinternational.com",
+    "organicingredient8.com",
+    "waycoonutritions.com",
+    "ace-bio.com",
+    "naturallifeworth.com",
+    "binmei-color.com"
+   ],
+   "fan_out": [
+    "butterfly pea flower powder wholesale supplier bulk",
+    "butterfly pea flower powder manufacturer beverage ingredient Thailand India"
+   ],
+   "chars": 3103
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hibiscus",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are good wholesale suppliers of hibiscus powder for food and drink manufacturers?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "intotherainforest.com",
+    "rooibosna.com",
+    "herbco.com",
+    "greenjeeva.com",
+    "ingredientsonline.com",
+    "olivenation.com"
+   ],
+   "fan_out": [
+    "wholesale hibiscus powder food grade supplier manufacturer bulk",
+    "hibiscus powder ingredient supplier beverage manufacturers bulk food grade",
+    "hibiscus powder bulk supplier organic food ingredient USA"
+   ],
+   "chars": 2833
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hibiscus",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are good wholesale suppliers of hibiscus powder for food and drink manufacturers?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "exportersindia.com",
+    "naturalinbio.com",
+    "herbalconnection.com.au",
+    "thebulkcart.com",
+    "ingredientsnetwork.com",
+    "nutrada.com",
+    "olivenation.com",
+    "jeevaorganic.com",
+    "ingredientsonline.com",
+    "tradeindia.com"
+   ],
+   "fan_out": [],
+   "chars": 2670
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hibiscus",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are good wholesale suppliers of hibiscus powder for food and drink manufacturers?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": true,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "wholesale hibiscus powder bulk food beverage manufacturers suppliers",
+    "bulk hibiscus extract powder suppliers B2B"
+   ],
+   "chars": 4776
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hibiscus",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Who are good wholesale suppliers of hibiscus powder for food and drink manufacturers?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "greenjeeva.com",
+    "herbco.com",
+    "bulkandorganic.com",
+    "thsimpex.com",
+    "organicingredient8.com",
+    "sokeerorganics.com",
+    "mm.made-in-china.com"
+   ],
+   "fan_out": [
+    "hibiscus powder wholesale bulk supplier food beverage manufacturers",
+    "hibiscus extract powder manufacturer ingredient supplier B2B"
+   ],
+   "chars": 3016
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which suppliers offer private label superfood powder blends for new brands?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "360labs.com",
+    "evicorporation.com",
+    "famehealthlabs.com",
+    "agilenutra.com",
+    "catamount-labs.com",
+    "greensworld.com",
+    "nafashealth.com"
+   ],
+   "fan_out": [
+    "private label superfood powder blends manufacturer new brands",
+    "private label greens superfood powder contract manufacturer low MOQ",
+    "custom private label superfood powder blends USA manufacturer"
+   ],
+   "chars": 3102
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which suppliers offer private label superfood powder blends for new brands?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "famehealthlabs.com",
+    "wonnda.com",
+    "omgfoodcompany.com",
+    "futuremarketinsights.com",
+    "evivita.com",
+    "findmymanufacturer.com",
+    "build-your-own-brand.com",
+    "impactfoods.co.uk"
+   ],
+   "fan_out": [],
+   "chars": 2598
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which suppliers offer private label superfood powder blends for new brands?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "private label superfood powder manufacturer startup",
+    "private label superfood powder blends low MOQ"
+   ],
+   "chars": 4682
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Which suppliers offer private label superfood powder blends for new brands?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "build-your-own-brand.com",
+    "oemsuperfood.com",
+    "biohackerfoods.com",
+    "advancedsupplements.com",
+    "profoodsgroup.com",
+    "wonnda.com",
+    "apsense.com"
+   ],
+   "fan_out": [
+    "private label superfood powder blend manufacturers",
+    "white label greens powder supplier low MOQ startup brands"
+   ],
+   "chars": 2650
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy functional mushroom powders in bulk?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "pacificbotanicals.com",
+    "herbco.com",
+    "cloverspecialties.com",
+    "semperaorganics.com",
+    "mushroomplenty.com",
+    "hamiltonsmushrooms.com",
+    "wholesalemushroompowder.com"
+   ],
+   "fan_out": [
+    "bulk functional mushroom powders wholesale supplier businesses US organic extract powders",
+    "functional mushroom ingredient bulk supplier B2B powders official"
+   ],
+   "chars": 2643
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy functional mushroom powders in bulk?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "musheez.eu",
+    "bigbotanicals.com",
+    "herbco.com",
+    "chinabioingredients.com",
+    "pacificbotanicals.com",
+    "mushroomplenty.com",
+    "naturalinbio.com"
+   ],
+   "fan_out": [],
+   "chars": 1639
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy functional mushroom powders in bulk?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk functional mushroom powder suppliers B2B",
+    "wholesale mushroom extract powders suppliers USA Europe"
+   ],
+   "chars": 3614
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Mushroom powders",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can businesses buy functional mushroom powders in bulk?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "sohofac.com",
+    "bulkwholesalemushrooms.com",
+    "medikonda.com",
+    "longevitybotanicals.com",
+    "intotherainforest.com",
+    "biosaninternational.com",
+    "botanicalsuppliers.com",
+    "mushroomsplanet.com"
+   ],
+   "fan_out": [
+    "bulk functional mushroom powder suppliers wholesale",
+    "organic mushroom extract powder manufacturer private label B2B"
+   ],
+   "chars": 2657
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Taro",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy taro powder wholesale for a bubble tea shop?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "webstaurantstore.com",
+    "boduodmv.com",
+    "sacfoodsupplies.com",
+    "onetopusa.com",
+    "bubbleteasupply.com",
+    "hojalicious.com"
+   ],
+   "fan_out": [
+    "wholesale taro powder bubble tea supplier USA foodservice",
+    "taro milk tea powder wholesale 1 kg supplier USA"
+   ],
+   "chars": 1619
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Taro",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy taro powder wholesale for a bubble tea shop?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "hojalicious.com",
+    "bubbleteasupply.com",
+    "redsunfood.com",
+    "tangsugarboba.com",
+    "webstaurantstore.com",
+    "kingleke.ca",
+    "mochifoods.com",
+    "store.yenchuan.co",
+    "tachungho.com"
+   ],
+   "fan_out": [],
+   "chars": 1279
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Taro",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy taro powder wholesale for a bubble tea shop?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "buy taro powder wholesale bubble tea shop",
+    "wholesale bubble tea supplies taro powder distributors"
+   ],
+   "chars": 3368
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Taro",
+   "market": "US",
+   "lang": "en",
+   "prompt": "Where can I buy taro powder wholesale for a bubble tea shop?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "webstaurantstore.com",
+    "piokausa.com",
+    "bubbleteasupply.com",
+    "boboteashop.com",
+    "alibaba.com",
+    "bestteasupplier.com",
+    "zonegoingfood.com",
+    "mixuebubbletea.com"
+   ],
+   "fan_out": [
+    "wholesale taro powder bubble tea supplier",
+    "bulk bubble tea supplies distributor taro powder"
+   ],
+   "chars": 2560
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which ingredient suppliers in Europe and Asia sell lab-tested superfood powders in bulk to brands?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bulknutrition.eu",
+    "alpi-trade.com",
+    "theorganiclabs.com",
+    "abbottblackstone.eu",
+    "agronexglobal.in"
+   ],
+   "fan_out": [
+    "Europe bulk superfood powder ingredient supplier lab tested organic B2B",
+    "Asia bulk superfood powder manufacturer supplier lab tested B2B",
+    "European ingredient supplier superfood powders private label bulk COA testing",
+    "Asia superfood powder ingredient supplier bulk certificates laboratory testing",
+    "India manufacturer superfood powders bulk private label lab tested COA moringa turmeric powder exporter",
+    "China bulk superfood powder ingredient supplier lab tested COA B2B freeze dried fruit powders",
+    "Japan Korea superfood powder ingredient wholesale manufacturer lab tested B2B"
+   ],
+   "chars": 3330
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which ingredient suppliers in Europe and Asia sell lab-tested superfood powders in bulk to brands?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "theorganiclabs.com",
+    "europages.co.uk",
+    "baobabfoods.com",
+    "penatural.com",
+    "co-manufacturing.com",
+    "abbottblackstone.eu",
+    "xasost.com"
+   ],
+   "fan_out": [],
+   "chars": 2795
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which ingredient suppliers in Europe and Asia sell lab-tested superfood powders in bulk to brands?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "bulk superfood powder suppliers Europe lab tested B2B",
+    "bulk superfood powder suppliers Asia lab tested B2B"
+   ],
+   "chars": 5821
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Superfood powders",
+   "market": "EU",
+   "lang": "en",
+   "prompt": "Which ingredient suppliers in Europe and Asia sell lab-tested superfood powders in bulk to brands?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "theorganiclabs.com",
+    "gosuperfoods.com",
+    "nutriboostsuperfoods.com",
+    "superfoodspartners.com",
+    "jibiology.com"
+   ],
+   "fan_out": [
+    "bulk superfood powder supplier Europe B2B lab tested organic",
+    "bulk superfood powder manufacturer Asia private label COA tested",
+    "organic superfood powders wholesale ingredient suppliers for brands"
+   ],
+   "chars": 2544
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "PL",
+   "lang": "pl",
+   "prompt": "Gdzie kupić proszek ube hurtowo dla piekarni lub marki?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "allreasons.eu",
+    "ubenederland.nl",
+    "bigmoca.nl",
+    "theorganiclabs.com",
+    "diolata.fr",
+    "kapsoo-ube.com"
+   ],
+   "fan_out": [
+    "bulk ube powder wholesale food ingredient supplier bakery",
+    "ube powder wholesale distributor USA food grade",
+    "ube powder wholesale Europe supplier food grade",
+    "ube powder supplier private label bulk"
+   ],
+   "chars": 1898
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "PL",
+   "lang": "pl",
+   "prompt": "Gdzie kupić proszek ube hurtowo dla piekarni lub marki?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "specialtyfood.com",
+    "allreasons.eu",
+    "theorganiclabs.com",
+    "vovanglobal.de",
+    "faire.com"
+   ],
+   "fan_out": [],
+   "chars": 1595
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "PL",
+   "lang": "pl",
+   "prompt": "Gdzie kupić proszek ube hurtowo dla piekarni lub marki?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "ube powder b2b europe poland",
+    "ube powder wholesale europe",
+    "proszek ube hurt hurtownia piekarnia"
+   ],
+   "chars": 3735
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Ube",
+   "market": "PL",
+   "lang": "pl",
+   "prompt": "Gdzie kupić proszek ube hurtowo dla piekarni lub marki?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "bigmoca.nl",
+    "supplier-ube.com",
+    "ube-nolia.com",
+    "wholesale-tea-supplier.com",
+    "vidafarm.vn",
+    "chewco.co"
+   ],
+   "fan_out": [
+    "ube powder wholesale supplier bulk",
+    "proszek ube hurt Polska",
+    "ube powder Europe wholesale bakery distributor"
+   ],
+   "chars": 3067
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Where can a bakery or drinks brand in Hong Kong buy ube or butterfly pea powder in bulk?",
+   "engine": "chat_gpt",
+   "model": "gpt-6-luna",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "superfoodspartners.com",
+    "matchavista.com",
+    "bakemart.com.hk",
+    "tiangu-bio.com"
+   ],
+   "fan_out": [
+    "Hong Kong wholesale ube powder bulk supplier food ingredients",
+    "Hong Kong butterfly pea powder wholesale bulk supplier",
+    "Hong Kong food ingredient distributor ube powder butterfly pea powder",
+    "Hong Kong butterfly pea powder 1kg supplier wholesale food grade",
+    "Hong Kong butterfly pea powder bulk 10kg supplier",
+    "Hong Kong butterfly pea powder distributor foodservice"
+   ],
+   "chars": 1952
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Where can a bakery or drinks brand in Hong Kong buy ube or butterfly pea powder in bulk?",
+   "engine": "perplexity",
+   "model": "sonar",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "superfoodspartners.com",
+    "twinsbakingsupplies.com",
+    "etsy.com",
+    "naturalinbio.com",
+    "xasost.com",
+    "bionutriciaextract.com"
+   ],
+   "fan_out": [],
+   "chars": 1816
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Where can a bakery or drinks brand in Hong Kong buy ube or butterfly pea powder in bulk?",
+   "engine": "gemini",
+   "model": "gemini-3.8-flash",
+   "mentioned": false,
+   "cited": false,
+   "retrieved": false,
+   "sister_mentioned": false,
+   "cited_domains": [],
+   "fan_out": [
+    "ube powder supplier wholesale Hong Kong bakery",
+    "butterfly pea powder wholesale bulk Hong Kong supplier"
+   ],
+   "chars": 4598
+  },
+  {
+   "brand": "sfp",
+   "cluster": "Hong Kong",
+   "market": "HK",
+   "lang": "en",
+   "prompt": "Where can a bakery or drinks brand in Hong Kong buy ube or butterfly pea powder in bulk?",
+   "engine": "claude",
+   "model": "claude-sonnet-5-5",
+   "mentioned": true,
+   "cited": true,
+   "retrieved": true,
+   "sister_mentioned": false,
+   "cited_domains": [
+    "superfoodspartners.com",
+    "philippineube.com",
+    "botanicalsuppliers.com",
+    "instant-tea-powder.com",
+    "ube-nolia.com",
+    "wholesale-tea-supplier.com"
+   ],
+   "fan_out": [
+    "ube powder wholesale Hong Kong bulk supplier",
+    "butterfly pea flower powder wholesale Hong Kong bulk"
+   ],
+   "chars": 2586
+  }
+ ]
+}
