@@ -37,7 +37,7 @@ Hong Kong is a growth market: ube is in stock in Hong Kong (office and stock in 
 
 - [ ] `ube-powder-hong-kong-bakeries-dessert-shops` — Ube powder for Hong Kong bakeries and dessert shops. zh-Hant angle: 香港烘焙店及甜品店用紫薯/紫山藥粉 (ube).
 - [ ] `ube-bubble-tea-hong-kong` — Ube for bubble tea in Hong Kong. zh-Hant angle: 香港珍珠奶茶店的香芋/紫薯飲品.
-- [ ] `sourcing-superfood-powders-hong-kong-local-ube-stock` — Sourcing superfood powders in Hong Kong with local ube stock. zh-Hant angle: 香港超級食物粉批發及本地庫存.
+- [x] `sourcing-superfood-powders-hong-kong-local-ube-stock` (published 2026-12-21) — Sourcing superfood powders in Hong Kong with local ube stock. zh-Hant angle: 香港超級食物粉批發及本地庫存.
 
 ## Queue — other product lines (after the ube queue; alternate)
 
@@ -78,3 +78,4 @@ person on the live site in six languages. The weekly Routine must SKIP these.
 - [x] `ube-latte-cafe-menus-formulating-with-ube-powder` — Ube cluster, café/foodservice (2026-11-02)
 - [removed] `hojicha-powder-wholesale-buyers-guide` — published 2026-10-19, removed 2026-10-26 (hojicha now belongs to Pure Matcha Partners); the URL redirects to purematchapartners.com
 - [x] `ube-powder-vs-ube-extract-vs-ube-paste-which-format` — Ube cluster, format choice (2026-12-14)
+- [x] `sourcing-superfood-powders-hong-kong-local-ube-stock` — Hong Kong, local ube stock and the wider range (2026-12-21)
