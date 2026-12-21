@@ -2201,6 +2201,140 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["ube"],
   },
+  {
+    slug: "sourcing-superfood-powders-hong-kong-local-ube-stock",
+    date: "2026-12-21",
+    author: "Fannie",
+    readingMins: 5,
+    hero: "/products/ube.jpg",
+    heroAlt: EZ("Ube purple yam powder, held in stock in Hong Kong", "Ube 紫山藥粉，香港現貨"),
+    category: EZ("Buyer's guide", "採購指南"),
+    authorRole: EZ("Sourcing", "採購"),
+    primaryKeyword: "superfood powder supplier hong kong",
+    title: EZ(
+      "Sourcing superfood powders in Hong Kong: local ube stock and the wider range",
+      "香港超級食物粉採購：紫山藥粉本地現貨與更多選擇",
+    ),
+    metaTitle: EZ("Superfood Powders Hong Kong: Local Ube Stock & Range", "香港超級食物粉：紫山藥粉現貨與供應範圍"),
+    metaDescription: EZ(
+      "Ube powder is in stock in Tsuen Wan; hibiscus, lion's mane, taro and tea powders are available on request. What to specify when you source in Hong Kong.",
+      "紫山藥粉 (Ube) 荃灣現貨；洛神花、猴頭菇、芋頭及茶粉可按要求供應。在香港採購超級食物粉時該指定什麼。",
+    ),
+    dek: EZ(
+      "Buyers in Hong Kong ask two things: what is on the shelf locally, and what can still be sourced. The answer is ube in stock and the rest of the range on request.",
+      "香港買家通常問兩件事：本地有什麼現貨，其他品項又能否採購。答案是紫山藥粉有現貨，其餘品項可按要求供應。",
+    ),
+    lede: EZ(
+      "If you source superfood powders in Hong Kong, ube powder is held in stock at our office in Tsuen Wan, and the rest of the Superfoods Partners range, such as hibiscus, lion's mane, taro and tea powders, is sourced through us on request. Tell us your product, application and volume, and we come back with options, samples and documentation.",
+      "如果你在香港採購超級食物粉，紫山藥粉 (Ube) 現貨存放於我們荃灣辦公室，而 Superfoods Partners 產品系列中的其餘品項，例如洛神花、猴頭菇、芋頭及茶粉，則可經我們按要求採購。告訴我們你的產品、應用與用量，我們會回覆選擇、樣品與文件。",
+    ),
+    sections: [
+      {
+        heading: EZ("What is in stock in Hong Kong, and what is on request", "香港現貨與按要求供應"),
+        body: [
+          EZ(
+            "Ube powder is held in stock at our office at 491 Castle Peak Road, Tsuen Wan. It is purple yam powder (Dioscorea alata), milled to a naturally violet colour, and every batch is documented.",
+            "紫山藥粉現貨存放於我們位於荃灣青山公路 491 號的辦公室。它是以紫山藥（Dioscorea alata）研磨而成的天然紫色粉末，每個批次皆有文件記錄。",
+          ),
+          EZ(
+            "The wider range is sourced through Superfoods Partners and available on request. That includes hibiscus, lion's mane, taro and tea powders. These are not held in stock in Hong Kong, so ask for what you need early and we will tell you what is possible.",
+            "更廣的產品系列經 Superfoods Partners 採購，可按要求供應，包括洛神花、猴頭菇、芋頭及茶粉。這些品項並非香港現貨，所以請及早提出需求，我們會告訴你可行的安排。",
+          ),
+          EZ(
+            "Holding ube locally means a sample or a smaller first order can come from Hong Kong stock instead of a container shipment. That shortens lead times for bakeries, dessert shops and drinks brands that are testing a new product, and it lets you compare the powder in your own recipe before you commit to a larger volume.",
+            "在本地存放紫山藥粉，意味著樣品或較小的首次訂單可以從香港現貨供應，而不必等整櫃運來。這縮短了正在測試新產品的烘焙店、甜品店與飲品品牌的交貨時間，也讓你在決定更大用量之前，先在自己的配方中比較粉末的表現。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Who orders superfood powders in Hong Kong", "誰在香港採購超級食物粉"),
+        body: [
+          EZ(
+            "Four groups come to us most often. Bakeries use ube in bakery and viennoiserie, cheesecake and desserts, and pancakes and waffles. Dessert shops use it in ice cream and gelato, confectionery and fillings. Bubble tea and drinks brands use it in lattes and ready-to-drink beverages, including ube milk tea. F&B manufacturers order ube in volume for their own products and want documentation for their QA team.",
+            "最常來找我們的有四類客戶。烘焙店把紫山藥粉用於麵包與維也納酥點、芝士蛋糕與甜品、班戟與窩夫。甜品店用於雪糕與意式雪糕、糖果與內餡。珍珠奶茶及飲品品牌用於拿鐵與即飲飲品，包括紫山藥奶茶。食品及飲品製造商則大量訂購，供自家產品使用，並需要文件供品保團隊查核。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What to tell us when you ask for a quote", "詢價時該告訴我們什麼"),
+        body: [
+          EZ(
+            "Give us three things: the product you are making, the application and the volume you expect. With those we can recommend the right material and the right pack size. For ube, say whether you need organic or conventional. Our ube comes from the Philippines and China, with organic from China and conventional from both.",
+            "請告訴我們三件事：你要製作的產品、應用方式，以及預期用量。有了這些，我們就能建議合適的原料與包裝規格。如果是紫山藥粉，請說明需要有機還是常規。我們的紫山藥粉來自菲律賓與中國，有機來自中國，常規則兩地皆有。",
+          ),
+          EZ(
+            "Pack sizes run from 1 kg foil to 25 kg cartons and full containers. We supply from sample quantities up to full containers, so a first order does not have to be large.",
+            "包裝規格由 1 公斤鋁箔包到 25 公斤紙箱，以至整櫃。我們供應的貨量由樣品數量至整櫃，所以首次訂單不必很大。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Samples and documentation", "樣品與文件"),
+        body: [
+          EZ(
+            "Approve a sample in your own recipe before you scale: check colour, flavour and how the powder behaves in your base. Every batch is screened and documented before it ships, and each shipment comes with a certificate of analysis (COA) and a Verification Record. The same standard applies to the ube powder we hold in Hong Kong.",
+            "量產前請先在自己的配方中核可樣品：檢查色澤、風味，以及粉末在你的基底中的表現。每個批次出貨前都經過篩檢並記錄，每次出貨均附分析證明書 (COA) 與 Verification Record。我們存放於香港的紫山藥粉同樣依此標準。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Start with ube, then add the rest of the range", "先從紫山藥粉開始，再加入其他品項"),
+        body: [
+          EZ(
+            "Many Hong Kong buyers start with ube because it is the one in stock locally, and then add other powders as the product line grows. Our guides cover what ube powder is, how it differs from taro, and how to buy it wholesale. The Hong Kong sales team can talk through your product and volume.",
+            "許多香港買家先從紫山藥粉開始，因為它是本地現貨，之後隨著產品線擴大再加入其他粉類。我們的指南涵蓋什麼是紫山藥粉、它與芋頭有何不同，以及如何批發採購。香港銷售團隊可以和你討論你的產品與用量。",
+          ),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: EZ("In stock in Hong Kong", "香港現貨"), value: EZ("Ube powder (Dioscorea alata)", "紫山藥粉 (Dioscorea alata)") },
+      { label: EZ("Office and stock", "辦公室與貨倉"), value: EZ("491 Castle Peak Road, Tsuen Wan", "荃灣青山公路 491 號") },
+      { label: EZ("On request", "按要求供應"), value: EZ("Hibiscus, lion's mane, taro and tea powders", "洛神花、猴頭菇、芋頭及茶粉") },
+      { label: EZ("Ube origins", "紫山藥粉產地"), value: EZ("Philippines and China", "菲律賓與中國") },
+      { label: EZ("Grades", "等級"), value: EZ("Organic and conventional", "有機與常規") },
+      { label: EZ("Pack sizes", "包裝規格"), value: EZ("1 kg foil, 25 kg carton, full container", "1 公斤鋁箔包、25 公斤紙箱、整櫃") },
+      { label: EZ("Per batch", "每個批次"), value: EZ("Certificate of analysis + Verification Record", "分析證明書 + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: EZ("Do you hold ube powder in stock in Hong Kong?", "你們在香港有紫山藥粉現貨嗎？"),
+        a: EZ(
+          "Yes. Ube powder from Superfoods Partners is in stock at our office at 491 Castle Peak Road, Tsuen Wan. Contact the Hong Kong sales team for what is available.",
+          "有。Superfoods Partners 的紫山藥粉現貨存放於我們位於荃灣青山公路 491 號的辦公室。現貨情況請聯絡香港銷售團隊。",
+        ),
+      },
+      {
+        q: EZ("Can I request samples in Hong Kong?", "在香港可以索取樣品嗎？"),
+        a: EZ(
+          "Yes. Send your product and application through the quote form or write to the Hong Kong sales team. We supply from sample quantities up to full containers.",
+          "可以。請透過報價表格提交你的產品與應用，或直接聯絡香港銷售團隊。我們供應的貨量由樣品數量至整櫃。",
+        ),
+      },
+      {
+        q: EZ("Which other superfood powders can I get in Hong Kong?", "在香港還可以買到哪些超級食物粉？"),
+        a: EZ(
+          "On request, powders from our catalogue such as hibiscus, lion's mane, taro and tea powders. They are sourced through Superfoods Partners and are not held in stock in Hong Kong.",
+          "可按要求供應我們產品目錄中的粉類，例如洛神花、猴頭菇、芋頭及茶粉。這些經 Superfoods Partners 採購，並非香港現貨。",
+        ),
+      },
+      {
+        q: EZ("What documents come with each batch?", "每個批次附有哪些文件？"),
+        a: EZ(
+          "Every batch is screened and documented before it ships, and each shipment comes with a certificate of analysis and a Verification Record.",
+          "每個批次出貨前都經過篩檢並記錄，每次出貨均附分析證明書與 Verification Record。",
+        ),
+      },
+      {
+        q: EZ("What should I tell you when I ask for a quote?", "詢價時該告訴你們什麼？"),
+        a: EZ(
+          "Your product, the application and the volume you expect. For ube, also whether you need organic or conventional and the pack size. With that we can recommend the right material.",
+          "你的產品、應用，以及預期用量。如果是紫山藥粉，也請說明需要有機還是常規，以及包裝規格。有了這些，我們就能建議合適的原料。",
+        ),
+      },
+    ],
+    relatedProducts: ["ube", "hibiscus", "lions-mane"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
