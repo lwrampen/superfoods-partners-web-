@@ -2335,6 +2335,147 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["ube", "hibiscus", "lions-mane"],
   },
+  {
+    slug: "ube-milk-tea-and-ube-drinks-formulating-with-ube-powder",
+    date: "2026-12-24",
+    author: "Wanjin",
+    readingMins: 5,
+    hero: "/products/ube.jpg",
+    heroAlt: EZ("Ube purple yam powder, milled to a naturally violet colour for drinks", "Ube 紫山藥粉，研磨成天然紫色，適用於飲品"),
+    category: EZ("Application guide", "應用指南"),
+    authorRole: EZ("Supply chain & sourcing", "供應鏈與採購"),
+    primaryKeyword: "ube milk tea",
+    title: EZ(
+      "Ube milk tea and ube drinks: what to specify when you formulate with ube powder",
+      "Ube 奶茶與 ube 飲品：用 ube 粉調配時該指定什麼",
+    ),
+    metaTitle: EZ("Ube Milk Tea & Ube Drinks: Formulating with Powder", "Ube 奶茶與飲品：用 ube 粉調配"),
+    metaDescription: EZ(
+      "How to make ube milk tea, ube lattes and ready-to-drink ube beverages with ube powder: dispersion, colour, sweetness and what to specify when you buy.",
+      "如何用 ube 粉製作 ube 奶茶、拿鐵與即飲飲品：分散性、色澤、甜味，以及採購時該指定什麼。",
+    ),
+    dek: EZ(
+      "Ube drink, ube milk tea and ube coffee are three of the biggest ube searches. For a drinks brand or a bubble tea chain, the question behind them is the same: how do you get a violet drink that tastes the same in every cup?",
+      "Ube 飲品、ube 奶茶與 ube 咖啡是最熱門的 ube 搜尋之一。對飲品品牌或珍珠奶茶連鎖店而言，背後的問題都一樣：怎樣才能做出每杯味道一致的紫色飲品？",
+    ),
+    lede: EZ(
+      "To make ube milk tea or any ube drink consistently, use ube powder milled from purple yam (Dioscorea alata) and dose it by weight. Disperse it into a little liquid first so it does not clump, build the sweetness around the powder, and test colour and flavour in your exact base, whether that is milk, a plant milk or a ready-to-drink formula, before you scale. The yam brings its own colour and a soft, vanilla-like sweetness, so the drink does not depend on added colour or flavouring.",
+      "要穩定地做出 ube 奶茶或任何 ube 飲品，請使用由紫山藥（Dioscorea alata）研磨而成的 ube 粉，並按重量計量。先用少量液體把粉末分散開來以免結塊，圍繞粉末來建立甜度，並在量產前於你實際使用的基底（無論是牛奶、植物奶或即飲配方）中測試色澤與風味。山藥本身帶有色澤與柔和如香草般的甜味，因此飲品不需要依靠添加的色素或香料。",
+    ),
+    sections: [
+      {
+        heading: EZ("Why powder suits drinks", "為什麼粉末適合飲品"),
+        body: [
+          EZ(
+            "A drink has to look and taste the same on a busy Saturday as it does on opening morning. A dry powder weighs out the same every time, stores in cartons and does not bring water or sugar of its own, which makes it easier to standardise across staff, shifts and outlets than a wet paste.",
+            "一杯飲品在繁忙的週六與開店的早晨，外觀和味道都必須一樣。乾性粉末每次秤重都相同，以紙箱儲存，也不會帶入自己的水分或糖分，因此比濕性抹醬更容易在不同員工、班次與分店之間做到標準化。",
+          ),
+          EZ(
+            "It also keeps the ingredient honest. Ube powder is the yam, dried and milled, so the colour and the taste come from the plant rather than from an additive. If you want to know how powder differs from extract and paste, read our guide on which ube format for which job.",
+            "它也讓原料保持誠實。Ube 粉就是乾燥後研磨的山藥，色澤與味道來自植物本身，而不是添加物。如果你想了解粉末與香精、抹醬的差別，請閱讀我們的指南：該選哪種 ube 形態。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Dispersion: getting the powder into the cup", "分散性：讓粉末融入杯中"),
+        body: [
+          EZ(
+            "Dry powder dropped straight onto cold milk tends to float and clump. The reliable habit is to make a smooth slurry first: whisk or blend the powder into a small amount of liquid, then add it to the rest of the base. In a shaker, in a blender or on a machine, the principle is the same, so write it into your recipe card instead of leaving it to each barista.",
+            "乾粉直接倒在冷牛奶上往往會浮在表面並結塊。可靠的做法是先調成滑順的漿：用打蛋器或攪拌機把粉末打進少量液體，再加入其餘基底。無論是用搖杯、攪拌機或機器，原則都一樣，請把它寫進配方卡，不要留給每位店員自行判斷。",
+          ),
+          EZ(
+            "For a ready-to-drink product, dispersion and stability become the main question, because the drink has to stay uniform on the shelf. That is a formulation and process matter for your co-packer, so tell us the base and the process and we will help with the material side.",
+            "對即飲產品而言，分散性與穩定性成為主要問題，因為飲品必須在貨架上保持均勻。這是配方與製程的課題，需與你的代工廠合作，請告訴我們基底與製程，我們會在原料方面提供協助。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Colour and acidity", "色澤與酸度"),
+        body: [
+          EZ(
+            "Natural colour moves with the base. A drink with acidity, such as one with fruit or a sour element, can shift the shade, and heat, light and time in storage can change it too. Check colour in the finished drink, after the process it will go through, and again after it has been stored, not only in the first cup you make.",
+            "天然色澤會隨基底而變化。含酸度的飲品，例如加入水果或酸味成分，可能會改變色調，而加熱、光照與儲存時間也會影響色澤。請在成品飲品、經過製程之後，以及儲存之後再次檢查色澤，而不只是看第一杯。",
+          ),
+          EZ(
+            "A little ube powder can make a drink look strongly violet while the taste stays mild, so judge flavour by tasting, not by colour. If the colour is the point, say so when you ask for a sample and tell us how the drink is made.",
+            "少量 ube 粉就能讓飲品看起來紫得鮮明，但味道仍然溫和，所以要靠試飲而不是看顏色來判斷風味。如果色澤是重點，請在索取樣品時說明，並告訴我們飲品的製作方式。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Sweetness, tea and coffee", "甜味、茶與咖啡"),
+        body: [
+          EZ(
+            "Ube powder carries a soft sweetness of its own, so build the recipe around the powder first and add sweetener last. Ube also pairs with milk tea, with coffee and with coconut or oat milk, but each base changes how much of the ube you taste, so adjust the dose by tasting rather than copying a recipe across bases.",
+            "Ube 粉本身帶有柔和的甜味，因此配方應先以粉末為基礎，最後再加甜味劑。Ube 也能搭配奶茶、咖啡以及椰奶或燕麥奶，但不同基底會改變你嘗到的 ube 程度，所以請靠試飲調整用量，而不是把同一份配方套用到所有基底。",
+          ),
+          EZ(
+            "For café and bubble tea menus, start from one standard serve, write the weight into the recipe, and keep the ratio the same across outlets. Our guide to ube lattes for café menus goes deeper on that side.",
+            "對咖啡店與珍珠奶茶店的菜單，請先設定一種標準份量，把重量寫進配方，並讓各分店保持相同的比例。我們的 咖啡店菜單 ube 拿鐵指南 對這一面有更深入的說明。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What to specify when you ask for ube powder", "詢問 ube 粉時該指定什麼"),
+        body: [
+          EZ(
+            "Ask for the botanical name (Dioscorea alata), the origin, and whether you need organic or conventional. Our ube comes from the Philippines and China, with organic from China and conventional from both. State the pack size, from 1 kg foil to 25 kg cartons and full containers, and ask for the certificate of analysis for the batch you receive.",
+            "請指定學名（Dioscorea alata）、產地，以及你需要有機還是常規。我們的 ube 來自菲律賓與中國，有機來自中國，常規則兩地皆有。請說明包裝規格，從 1 公斤鋁箔包到 25 公斤紙箱與整櫃，並索取所收批次的分析證明書。",
+          ),
+          EZ(
+            "Every batch ships with a certificate of analysis and a Verification Record. Tell us the drink, the base and the process, request a sample and approve it in your own recipe before you scale. The powder is on our ube product page.",
+            "每個批次都附有分析證明書與 Verification Record。請告訴我們飲品、基底與製程，索取樣品，並在量產前於自己的配方中核可。粉末在我們的 ube 產品頁。",
+          ),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: EZ("Botanical name", "學名"), value: EZ("Dioscorea alata (purple yam)", "Dioscorea alata（紫山藥）") },
+      { label: EZ("Format", "形態"), value: EZ("Dry powder, dosed by weight", "乾性粉末，按重量計量") },
+      { label: EZ("Our ube origins", "我們的 ube 產地"), value: EZ("Philippines and China", "菲律賓與中國") },
+      { label: EZ("Grades", "等級"), value: EZ("Organic and conventional", "有機與常規") },
+      { label: EZ("Packaging", "包裝"), value: EZ("1 kg foil, 25 kg carton, full container", "1 公斤鋁箔包、25 公斤紙箱、整櫃") },
+      { label: EZ("Per batch", "每個批次"), value: EZ("Certificate of analysis + Verification Record", "分析證明書 + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: EZ("How do you make ube milk tea with ube powder?", "怎樣用 ube 粉做 ube 奶茶？"),
+        a: EZ(
+          "Whisk or blend the powder into a small amount of liquid first to make a smooth slurry, then add it to the milk tea base. Dose by weight, add sweetener last, and test colour and flavour in your own base before you scale.",
+          "先把粉末用打蛋器或攪拌機打進少量液體，調成滑順的漿，再加入奶茶基底。按重量計量，最後再加甜味劑，並在量產前於自己的基底中測試色澤與風味。",
+        ),
+      },
+      {
+        q: EZ("Why does ube powder clump in cold milk?", "為什麼 ube 粉在冷牛奶中會結塊？"),
+        a: EZ(
+          "Dry powder dropped straight on cold liquid tends to float and clump. Make a slurry in a little liquid first, then add it to the rest of the drink.",
+          "乾粉直接倒在冷液體上往往會浮起並結塊。請先在少量液體中調成漿，再加入其餘飲品。",
+        ),
+      },
+      {
+        q: EZ("Does the colour of an ube drink change?", "Ube 飲品的色澤會改變嗎？"),
+        a: EZ(
+          "It can. Natural colour moves with the base, acidity, heat, light and storage time, so check the colour in the finished drink and again after storage, not only in the first cup.",
+          "可能會。天然色澤會隨基底、酸度、加熱、光照與儲存時間而變，因此請在成品飲品以及儲存之後再次檢查色澤，而不只是看第一杯。",
+        ),
+      },
+      {
+        q: EZ("Can I use ube powder in a ready-to-drink product?", "我可以把 ube 粉用於即飲產品嗎？"),
+        a: EZ(
+          "Yes, but dispersion and stability then become the main questions, because the drink has to stay uniform on the shelf. That is a formulation and process matter to work through with your co-packer; tell us the base and the process and we will help with the material side.",
+          "可以，但分散性與穩定性會成為主要問題，因為飲品必須在貨架上保持均勻。這是需要與代工廠一起處理的配方與製程課題；請告訴我們基底與製程，我們會在原料方面協助。",
+        ),
+      },
+      {
+        q: EZ("What should I ask for when I buy ube powder for drinks?", "採購飲品用的 ube 粉時該詢問什麼？"),
+        a: EZ(
+          "The botanical name (Dioscorea alata), the origin, organic or conventional, the pack size and the certificate of analysis for each batch. Then approve a sample in your own drink before you scale.",
+          "學名（Dioscorea alata）、產地、有機或常規、包裝規格，以及每個批次的分析證明書。然後在量產前於自己的飲品中核可樣品。",
+        ),
+      },
+    ],
+    relatedProducts: ["ube"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
