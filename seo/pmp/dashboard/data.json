@@ -1,18 +1,18 @@
 {
  "primary": "pmp",
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "gsc": {
   "d28": {
-   "clicks": 1025,
-   "impressions": 144351,
-   "ctr": 0.0071,
-   "position": 8.697
+   "clicks": 941,
+   "impressions": 142590,
+   "ctr": 0.0066,
+   "position": 8.8547
   },
   "d90": {
-   "clicks": 3429,
-   "impressions": 398108,
-   "ctr": 0.0086,
-   "position": 8.2078
+   "clicks": 3302,
+   "impressions": 401714,
+   "ctr": 0.0082,
+   "position": 8.3026
   }
  },
  "history": [
@@ -96,6 +96,15 @@
    "pmp_top50": 1,
    "clicks28": 1025,
    "ref_sfp": 2
+  },
+  {
+   "date": "2026-12-24",
+   "sfp_top50": 56,
+   "sfp_top10": 23,
+   "sfp_top3": 11,
+   "pmp_top50": 7,
+   "clicks28": 941,
+   "ref_sfp": 2
   }
  ],
  "clusters": [
@@ -113,11 +122,11 @@
    ],
    "volume": 226460,
    "sfp_best": null,
-   "pmp_best": 24,
+   "pmp_best": 2,
    "keywords": 25,
-   "sfp_top10": 0,
+   "sfp_top10": 4,
    "target": "Top-3 + meer klikken",
-   "leader": "greenteablends.com"
+   "leader": "loveandlemons.com"
   },
   {
    "name": "Matcha knowledge",
@@ -126,11 +135,11 @@
    ],
    "volume": 119270,
    "sfp_best": null,
-   "pmp_best": 5,
+   "pmp_best": 3,
    "keywords": 13,
-   "sfp_top10": 1,
+   "sfp_top10": 4,
    "target": "Top-5",
-   "leader": "divineingredients.com"
+   "leader": "artoftea.com"
   },
   {
    "name": "Hojicha",
@@ -146,12 +155,12 @@
     "US"
    ],
    "volume": 44360,
-   "sfp_best": null,
-   "pmp_best": 1,
+   "sfp_best": 9,
+   "pmp_best": 32,
    "keywords": 24,
-   "sfp_top10": 1,
+   "sfp_top10": 0,
    "target": "Top-10 US",
-   "leader": "foodsguy.com"
+   "leader": "hojicha.co"
   },
   {
    "name": "Matcha Europe",
@@ -167,12 +176,12 @@
     "SE"
    ],
    "volume": 19210,
-   "sfp_best": 18,
-   "pmp_best": 15,
+   "sfp_best": 26,
+   "pmp_best": 1,
    "keywords": 43,
-   "sfp_top10": 0,
+   "sfp_top10": 6,
    "target": "Top-3 per land",
-   "leader": "joom.com"
+   "leader": "meds.se"
   },
   {
    "name": "Matcha wholesale",
@@ -182,11 +191,11 @@
    ],
    "volume": 12830,
    "sfp_best": null,
-   "pmp_best": null,
+   "pmp_best": 3,
    "keywords": 27,
-   "sfp_top10": 0,
+   "sfp_top10": 3,
    "target": "Top-3 US/UK",
-   "leader": "tenzowholesale.co"
+   "leader": "bulk.matcha.com"
   },
   {
    "name": "Food & beverage",
@@ -195,11 +204,11 @@
    ],
    "volume": 1060,
    "sfp_best": null,
-   "pmp_best": null,
+   "pmp_best": 41,
    "keywords": 6,
    "sfp_top10": 0,
    "target": "",
-   "leader": "alovitox.com"
+   "leader": "harney.com"
   },
   {
    "name": "Mulberry",
@@ -208,11 +217,11 @@
    ],
    "volume": 330,
    "sfp_best": null,
-   "pmp_best": null,
+   "pmp_best": 1,
    "keywords": 2,
-   "sfp_top10": 0,
+   "sfp_top10": 2,
    "target": "",
-   "leader": "joywinnatural.com"
+   "leader": "toirokitchen.com"
   },
   {
    "name": "Matcha Hong Kong",
@@ -220,12 +229,12 @@
     "HK"
    ],
    "volume": 220,
-   "sfp_best": null,
-   "pmp_best": null,
+   "sfp_best": 36,
+   "pmp_best": 10,
    "keywords": 10,
-   "sfp_top10": 0,
+   "sfp_top10": 1,
    "target": "",
-   "leader": "bemytea.com.hk"
+   "leader": "matchaeasy.com"
   },
   {
    "name": "Private label",
@@ -234,11 +243,11 @@
    ],
    "volume": 210,
    "sfp_best": null,
-   "pmp_best": 17,
+   "pmp_best": 2,
    "keywords": 7,
-   "sfp_top10": 0,
+   "sfp_top10": 3,
    "target": "Top-5 US",
-   "leader": "alibaba.com"
+   "leader": "bulk.matcha.com"
   }
  ],
  "keywords": [
@@ -251,9 +260,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "greenteablends.com",
-    "nioteas.com",
-    "adventuresofselflove.com"
+    "loveandlemons.com",
+    "foodandwine.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -269,9 +278,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "tea-club.de",
-    "kuriositaetenladen.com",
-    "cosmopolitan.de"
+    "graefenhoftee.de",
+    "1mal1japan.de",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -287,9 +296,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "mamanguide.com",
-    "alveus.eu",
-    "carofobe.com"
+    "palaisdesthes.com",
+    "irasshai.co",
+    "cafedujour.fr"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -305,11 +314,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "puregoldprotein.it",
-    "patchamatcha.it",
-    "it.richingmatcha.com"
+    "lacucinaitaliana.it",
+    "ricette.giallozafferano.it",
+    "bennet.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 18100
@@ -321,11 +330,11 @@
    "language_code": "en",
    "keyword": "matcha for cafes",
    "pos_sfp": null,
-   "pos_pmp": 24,
+   "pos_pmp": 10,
    "top3": [
-    "bluecart.com",
-    "naturalorganicpros.com",
-    "richingmatcha.com"
+    "bulk.matcha.com",
+    "google.com",
+    "baristaunderground.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -341,9 +350,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "food4less.com",
-    "google.com",
-    "fitfoodiefinds.com"
+    "acozykitchen.com",
+    "ippodotea.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -359,9 +368,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "es.everydaydose.com",
-    "gastrolabweb.com",
-    "naturalebio.com"
+    "aromasdete.com",
+    "matchaflix.com",
+    "amazon.es"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -377,11 +386,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "foodia.net",
-    "yushen.pl",
-    "instagram.com"
+    "aniagotuje.pl",
+    "mokate.com.pl",
+    "grizly.pl"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 8100
@@ -395,9 +404,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "natruedrinks.com",
-    "dekoffiemeester.nl",
-    "bruynooghe.com"
+    "ah.nl",
+    "bloosscoffeetea.nl",
+    "theartoftea.nl"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -413,9 +422,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "greenteablends.com",
-    "nioteas.com",
-    "youtube.com"
+    "ica.se",
+    "jordklok.se",
+    "sveakompaniet.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -429,7 +438,7 @@
    "language_code": "en",
    "keyword": "matcha powder for matcha latte",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 21,
    "top3": [
     "bonappetit.com",
     "coffeebean.com",
@@ -447,11 +456,11 @@
    "language_code": "en",
    "keyword": "matcha ratio",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 3,
    "top3": [
-    "richingmatcha.com",
-    "matchafound.com",
-    "oasisteaz.com"
+    "google.com",
+    "hugotea.com",
+    "purematchapartners.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -465,11 +474,11 @@
    "language_code": "en",
    "keyword": "best matcha powder for latte",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 25,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "zotezo.com"
+    "bonappetit.com",
+    "google.com",
+    "seriouseats.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -485,9 +494,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matcha-spot.com",
-    "fromgifted.com",
-    "youtube.com"
+    "smithtea.com",
+    "jadeleafmatcha.com",
+    "coffeebean.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -501,11 +510,11 @@
    "language_code": "en",
    "keyword": "matcha latte ratio",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 2,
    "top3": [
     "google.com",
-    "google.com",
-    "wakokoro-tea.com"
+    "purematchapartners.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -519,11 +528,11 @@
    "language_code": "en",
    "keyword": "matcha latte powder",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 43,
    "top3": [
-    "jadeleafmatcha.com",
     "coffeebean.com",
-    "amazon.com"
+    "jadeleafmatcha.com",
+    "bonappetit.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -537,7 +546,7 @@
    "language_code": "en",
    "keyword": "best matcha for lattes",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 25,
    "top3": [
     "bonappetit.com",
     "google.com",
@@ -557,9 +566,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "mecenemarket.com",
-    "frothyfusion.com",
-    "yumimatcha.com"
+    "google.com",
+    "thematchayaad.com",
+    "saintmaxime.la"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -573,11 +582,11 @@
    "language_code": "en",
    "keyword": "how many grams of matcha per latte",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 2,
    "top3": [
-    "getpow.co",
-    "pinterest.com",
-    "1992sharetea.com"
+    "google.com",
+    "purematchapartners.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -593,8 +602,8 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "teaworld.de",
-    "barliife.de",
+    "teegschwendner.de",
+    "krueger.de",
     "amazon.de"
    ],
    "ai_overview": false,
@@ -611,9 +620,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "teaworld.de",
-    "b2-biomarkt.de",
-    "bioaufvorrat.de"
+    "teegschwendner.de",
+    "yoshien.com",
+    "eilles.de"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -629,9 +638,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "nathaliedeckert.com",
-    "paperblog.fr",
-    "fr.pinterest.com"
+    "irasshai.co",
+    "anatae.fr",
+    "ileauxepices.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -647,9 +656,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "life-care.com",
-    "nutrizionistafrera.com",
-    "naturalebio.com"
+    "lofficielitalia.com",
+    "terzaluna.com",
+    "my-personaltrainer.it"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -665,11 +674,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "amazon.de",
-    "herbathek.com",
-    "barliife.de"
+    "teegschwendner.de",
+    "matchashop.de",
+    "amazon.de"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 70
@@ -681,11 +690,11 @@
    "language_code": "en",
    "keyword": "culinary matcha for lattes",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 32,
    "top3": [
-    "facebook.com",
     "google.com",
-    "google.com"
+    "seriouseats.com",
+    "bonappetit.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -699,13 +708,13 @@
    "language_code": "en",
    "keyword": "culinary matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 50,
    "top3": [
-    "alovitox.com",
-    "matchafound.com",
-    "youtube.com"
+    "harney.com",
+    "jadeleafmatcha.com",
+    "aiya-america.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 590
@@ -717,11 +726,11 @@
    "language_code": "en",
    "keyword": "culinary matcha powder",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 50,
    "top3": [
-    "therawfoodworld.com",
-    "marshallshautesauce.com",
-    "harmonyhousewares.com"
+    "harney.com",
+    "jadeleafmatcha.com",
+    "aiya-america.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -735,11 +744,11 @@
    "language_code": "en",
    "keyword": "matcha powder for cooking",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 46,
    "top3": [
-    "myteashack.com",
-    "harmonyhousewares.com",
-    "matchasamurai.com"
+    "jadeleafmatcha.com",
+    "amazon.com",
+    "paperandtea.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -755,9 +764,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "milled.com",
-    "chowhound.com",
-    "foodeezjunction.com"
+    "google.com",
+    "bonappetit.com",
+    "seriouseats.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -771,13 +780,13 @@
    "language_code": "en",
    "keyword": "organic culinary matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 41,
    "top3": [
-    "thematchabowl.com",
-    "idahospicecompany.com",
-    "nordstrom.com"
+    "jadeleafmatcha.com",
+    "serendipitea.com",
+    "midorispring.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 30
@@ -809,11 +818,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "foodsguy.com",
-    "soarorganics.com",
-    "inpursuitoftea.com"
+    "hojicha.co",
+    "artoftea.com",
+    "ochaandco.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 9900
@@ -825,11 +834,11 @@
    "language_code": "fr",
    "keyword": "hojicha",
    "pos_sfp": null,
-   "pos_pmp": 20,
+   "pos_pmp": null,
    "top3": [
-    "marmiton.org",
-    "fr.guiteamatcha.com",
-    "kochzauber.eu"
+    "fr.wikipedia.org",
+    "anatae.fr",
+    "mariagefreres.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -845,11 +854,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ciaba.pl",
-    "ciaba.pl",
-    "cozaherbata.pl"
+    "greentouch.pl",
+    "czasnaherbate.net",
+    "lunetea.pl"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 9900
@@ -863,9 +872,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ah.nl",
     "simonlevelt.nl",
-    "vogue.nl"
+    "ah.nl",
+    "huisvanthee.nl"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -881,9 +890,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "mocafino.es",
-    "kiyamatea.com",
-    "dondeemmacafe.com"
+    "es.wikipedia.org",
+    "teashop.com",
+    "saborate.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -899,9 +908,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchaandco.it",
-    "versolio.com",
-    "dolcevitaonline.it"
+    "japaneseteastore.com",
+    "vogue.it",
+    "terzaluna.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -917,9 +926,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "kryddlandet.se",
-    "cremashop.se",
-    "amazon.se"
+    "tecentralen.se",
+    "matgeek.se",
+    "teshop.se"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -933,10 +942,10 @@
    "language_code": "en",
    "keyword": "hojicha matcha",
    "pos_sfp": null,
-   "pos_pmp": 1,
+   "pos_pmp": 32,
    "top3": [
-    "purematchapartners.com",
-    "health-bar.com",
+    "hojicha.co",
+    "chachamatcha.com",
     "google.com"
    ],
    "ai_overview": true,
@@ -953,9 +962,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "tee-traum.de",
-    "de.ct-matcha.com",
-    "templeofdesire.de"
+    "gotchamatcha.de",
+    "1000tees.de",
+    "paperandtea.de"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -973,7 +982,7 @@
    "top3": [
     "google.com",
     "hojicha.co",
-    "midorispring.com"
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -991,7 +1000,7 @@
    "top3": [
     "anatae.fr",
     "kusmitea.com",
-    "pandatea.fr"
+    "shobi.fr"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1007,9 +1016,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "nl.richingmatcha.com",
-    "matchaparadijs.nl",
-    "bol.com"
+    "het-theezaakje.nl",
+    "purasana.com",
+    "theeje.nl"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1025,9 +1034,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "nioteas.se",
-    "nioteas.se",
-    "sv.richingmatcha.com"
+    "tecentralen.se",
+    "theteacentre.se",
+    "sv.wikipedia.org"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1043,9 +1052,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "alldayieat.com",
-    "foodsguy.com",
-    "richingmatcha.com"
+    "hojicha.co",
+    "google.com",
+    "shop.sugimotousa.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1061,9 +1070,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "orchidstuffplus.com",
-    "ebay.com",
-    "omakase-forest.com"
+    "ochaandco.com",
+    "jadeleafmatcha.com",
+    "midorispring.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1079,9 +1088,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "youtube.com"
+    "hojicha.co",
+    "google.com",
+    "mccormick.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1097,11 +1106,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "baker6coffee.com",
-    "bakersfarmbrew.com",
-    "cgjuicesandcoffee.com"
+    "hojicha.co",
+    "google.com",
+    "ochaandco.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 70
@@ -1115,11 +1124,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "soarorganics.com",
-    "soarorganics.com",
-    "tea-direct.co.uk"
+    "tealab.co.uk",
+    "matchado.co.uk",
+    "clearspring.co.uk"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 70
@@ -1133,9 +1142,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "approvedfood.co.uk",
-    "naturaleuphoria.co.uk",
-    "ebay.co.uk"
+    "tencha.co.uk",
+    "amazon.co.uk",
+    "omgteas.co.uk"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1151,9 +1160,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "valleyoftea.com",
-    "valleyoftea.com",
-    "20minutos.es"
+    "kusmitea.com",
+    "welife.es",
+    "elle.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1169,9 +1178,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ilovetheine.fr",
-    "auparadisduthe.com",
-    "fr.ankorstore.com"
+    "palaisdesthes.com",
+    "lautrethe.com",
+    "biodyssee.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1184,14 +1193,14 @@
    "location_code": "2840",
    "language_code": "en",
    "keyword": "hojicha powder wholesale",
-   "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_sfp": 34,
+   "pos_pmp": 47,
    "top3": [
-    "inpursuitoftea.com",
-    "japan-food.jetro.go.jp",
-    "soarorganics.com"
+    "wholesale.jadeleafmatcha.com",
+    "yugen-kyoto.com",
+    "shop.sugimotousa.com"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 10
@@ -1202,14 +1211,14 @@
    "location_code": "2840",
    "language_code": "en",
    "keyword": "hojicha supplier",
-   "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_sfp": 9,
+   "pos_pmp": 43,
    "top3": [
-    "etsy.com",
-    "weee.com",
-    "ebay.com"
+    "hojicha.co",
+    "wholesale.jadeleafmatcha.com",
+    "bulk.matcha.com"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 10
@@ -1220,12 +1229,12 @@
    "location_code": "2840",
    "language_code": "en",
    "keyword": "bulk hojicha",
-   "pos_sfp": null,
+   "pos_sfp": 31,
    "pos_pmp": null,
    "top3": [
-    "inpursuitoftea.com",
-    "adagioxl.com",
-    "google.com"
+    "hojicha.co",
+    "google.com",
+    "bulk.matcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1241,11 +1250,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "joom.com",
-    "joom.com",
-    "bargear.se"
+    "meds.se",
+    "lifebutiken.se",
+    "apohem.se"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 6600
@@ -1259,11 +1268,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "fitaurashop.de",
-    "ebay.de",
-    "amazon.de"
+    "teegschwendner.de",
+    "yoshien.com",
+    "matchashop.de"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 3600
@@ -1277,11 +1286,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ebay.de",
-    "bestermatcha.de",
-    "ebay.de"
+    "teegschwendner.de",
+    "yoshien.com",
+    "matcha-karu.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 1900
@@ -1295,9 +1304,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "bol.com",
-    "teaandmore-online.com",
-    "amazon.nl"
+    "heymatcha.nl",
+    "theeje.nl",
+    "22matcha.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1313,9 +1322,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "theteamakers.de",
-    "meinebiowelt.de",
-    "meine-teemischung.de"
+    "yoshien.com",
+    "health-bar.com",
+    "matcha-karu.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1331,9 +1340,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ouwedurp.nl",
-    "bol.com",
-    "natuurlijkbesteld.nl"
+    "simonlevelt.nl",
+    "theeje.nl",
+    "hollandandbarrett.nl"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1349,9 +1358,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "gewuerze-buechel.de",
-    "teaandmore-online.com",
-    "kaffeeshop24.de"
+    "teegschwendner.de",
+    "yoshien.com",
+    "keiko.de"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1367,9 +1376,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "nishikidori.com",
-    "area-gourmet.com",
-    "aitonagourmet.com"
+    "teashop.com",
+    "matchaflix.com",
+    "harineraelmolino.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1385,9 +1394,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "futunatura.es",
-    "futunatura.es",
-    "amazon.es"
+    "carrefour.es",
+    "matchaandco.com",
+    "teashop.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1403,9 +1412,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "laboutiqueduthe.com",
-    "parenthesecafe.fr",
-    "louis-herboristerie.com"
+    "palaisdesthes.com",
+    "kumikomatcha.fr",
+    "matchandco.fr"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1421,11 +1430,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchaparadijs.nl",
-    "nl.greenspringmarket.com",
-    "break-republic.com"
+    "hollandandbarrett.nl",
+    "22matcha.com",
+    "denotenshop.nl"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 320
@@ -1439,9 +1448,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "nishikidori.com",
-    "frisafran.com",
-    "cafesytes.com"
+    "teashop.com",
+    "shinzen.es",
+    "puntodete.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1457,9 +1466,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchaexpress.fr",
-    "futunatura.fr",
-    "surlesquais.com"
+    "palaisdesthes.com",
+    "matchandco.fr",
+    "kumikomatcha.fr"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1475,9 +1484,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "expertentesten.de",
-    "google.com",
-    "zotezo.com"
+    "kostnörd.se",
+    "sverigesfitness.se",
+    "reneevoltaire.se"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1493,9 +1502,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "vert-tiges.com",
-    "louis-herboristerie.com",
-    "sensaterra.com"
+    "palaisdesthes.com",
+    "matchandco.fr",
+    "umamiparis.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1511,9 +1520,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "cortilia.it",
-    "teashop.com",
-    "thes-traditions.com"
+    "vanityfair.it",
+    "thes-traditions.com",
+    "google.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1529,9 +1538,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "naturitas.se",
-    "joom.com",
-    "apotea.se"
+    "meds.se",
+    "tehusetjava.se",
+    "tecentralen.se"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1545,11 +1554,11 @@
    "language_code": "de",
    "keyword": "matcha großhandel",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 2,
    "top3": [
-    "kissatea.com",
-    "de.richingmatcha.com",
-    "de.ankorstore.com"
+    "matcha-magic.de",
+    "purematchapartners.com",
+    "eliradrops.de"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1565,9 +1574,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "fitaurashop.de",
-    "joom.com",
-    "amazon.de"
+    "teegschwendner.de",
+    "yoshien.com",
+    "matchashop.de"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1583,7 +1592,7 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "denotenshop.nl",
+    "nl.pit-pit.com",
     "matcha.nl",
     "22matcha.com"
    ],
@@ -1601,9 +1610,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "thehuset.se",
-    "pricerunner.se",
-    "pricerunner.se"
+    "tehusetjava.se",
+    "tekungen.se",
+    "tecentralen.se"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1617,11 +1626,11 @@
    "language_code": "fr",
    "keyword": "grossiste matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 16,
    "top3": [
-    "fr.ct-matcha.com",
-    "fr.richingmatcha.com",
-    "chtmatcha.com"
+    "grossiste-de-the.fr",
+    "grossiste-the.com",
+    "ileauxepices.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1637,9 +1646,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "imagotribe.es",
-    "amazon.es",
-    "europages.es"
+    "teashop.com",
+    "matchaflix.com",
+    "shinzen.es"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1653,11 +1662,11 @@
    "language_code": "fr",
    "keyword": "fournisseur matcha",
    "pos_sfp": null,
-   "pos_pmp": 19,
+   "pos_pmp": 22,
    "top3": [
     "grossiste-de-the.fr",
-    "grossiste-the.com",
-    "matchamatcha.fr"
+    "ileauxepices.com",
+    "grossiste-the.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1673,9 +1682,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "japanwithlovestore.com",
-    "amazon.de",
-    "m.joybuy.de"
+    "teegschwendner.de",
+    "sho-cha.com",
+    "yoshien.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1691,9 +1700,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "purely-nutrition.de",
-    "theteamakers.de",
-    "vehgroshop.de"
+    "yoshien.com",
+    "teegschwendner.de",
+    "health-bar.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1709,11 +1718,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "purely-nutrition.de",
-    "ebay.de",
-    "fitaurashop.de"
+    "yoshien.com",
+    "keiko.de",
+    "health-bar.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 40
@@ -1725,11 +1734,11 @@
    "language_code": "nl",
    "keyword": "matcha groothandel",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 27,
    "top3": [
-    "bigmoca.nl",
-    "keichamatcha.com",
-    "asumimatcha.nl"
+    "shinrintea.nl",
+    "horeca-teabar.nl",
+    "teathemoment.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1745,9 +1754,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "theinfatuation.com",
-    "za.headtopics.com",
-    "yelp.com"
+    "matchaparadijs.nl",
+    "elle.com",
+    "simonlevelt.nl"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1764,10 +1773,10 @@
    "pos_pmp": null,
    "top3": [
     "amazon.es",
-    "terzaluna.com",
-    "nioteas.es"
+    "fincalamesa.com",
+    "matchaandco.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 30
@@ -1779,11 +1788,11 @@
    "language_code": "es",
    "keyword": "matcha al por mayor",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 4,
    "top3": [
-    "es.richingmatcha.com",
-    "es.richingmatcha.com",
-    "es.richingmatcha.com"
+    "vehgroshop.es",
+    "thematchahouse.com",
+    "granadateacompany.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1797,11 +1806,11 @@
    "language_code": "es",
    "keyword": "proveedor de matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 1,
    "top3": [
-    "asa-matcha.com",
-    "tiendadeleite.es",
-    "bigmoca.nl"
+    "purematchapartners.com",
+    "thematchahouse.com",
+    "be-matcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1817,11 +1826,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "amazon.nl",
-    "amazon.nl",
-    "bioshi24.nl"
+    "denotenshop.nl",
+    "22matcha.com",
+    "matchaparadijs.nl"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 20
@@ -1835,9 +1844,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "amazon.it",
-    "joom.com",
-    "twgtea.com"
+    "laviadelte.it",
+    "terzaluna.com",
+    "amazon.it"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1851,11 +1860,11 @@
    "language_code": "de",
    "keyword": "bio matcha großhandel",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 4,
    "top3": [
     "matcha-magic.de",
-    "matcha-magic.de",
-    "wholesale.teamotea.com"
+    "vehgroshop.de",
+    "wollenhaupt.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1869,10 +1878,10 @@
    "language_code": "nl",
    "keyword": "matcha inkopen",
    "pos_sfp": null,
-   "pos_pmp": 16,
+   "pos_pmp": 17,
    "top3": [
-    "horeca-teabar.nl",
     "teathemoment.com",
+    "horeca-teabar.nl",
     "shinrintea.nl"
    ],
    "ai_overview": false,
@@ -1886,12 +1895,12 @@
    "location_code": "2616",
    "language_code": "pl",
    "keyword": "matcha hurt",
-   "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_sfp": 26,
+   "pos_pmp": 50,
    "top3": [
-    "wholesale.teamotea.com",
-    "wiadomoscihandlowe.pl",
-    "wholesale.teamotea.com"
+    "matchabros.pl",
+    "mateamatcha.pl",
+    "matcha-cha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1905,11 +1914,11 @@
    "language_code": "es",
    "keyword": "te matcha al por mayor",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 6,
    "top3": [
-    "es.richingmatcha.com",
-    "es.richingmatcha.com",
-    "es.richingmatcha.com"
+    "vehgroshop.es",
+    "granadateacompany.com",
+    "thematchahouse.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -1922,14 +1931,14 @@
    "location_code": "2616",
    "language_code": "pl",
    "keyword": "matcha hurtownia",
-   "pos_sfp": 18,
+   "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "poland-export.pl",
-    "wholesale.teamotea.com",
-    "mynarum.com"
+    "sakuromatcha.com",
+    "mateamatcha.pl",
+    "hurtowniakawyherbaty.pl"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 10
@@ -1941,11 +1950,11 @@
    "language_code": "de",
    "keyword": "matcha lieferant",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 5,
    "top3": [
-    "de.richingmatcha.com",
-    "the-matcha-shop.com",
-    "de.runkenatural.com"
+    "wlw.de",
+    "yoshien.com",
+    "matcha-magic.de"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1959,11 +1968,11 @@
    "language_code": "sv",
    "keyword": "matcha grossist",
    "pos_sfp": null,
-   "pos_pmp": 15,
+   "pos_pmp": 14,
    "top3": [
-    "born2matcha.com",
-    "matchafabrik.com",
-    "se.matchadeguitea.com"
+    "kyosun.com",
+    "teasenz.com",
+    "nordicfunctional.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1979,9 +1988,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "da.richingmatcha.com",
-    "da.richingmatcha.com",
-    "da.richingmatcha.com"
+    "kyosun.com",
+    "vehgroshop.dk",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -1997,11 +2006,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchafactory.ch",
-    "graymarket.ch",
-    "spaziomusa.ch"
+    "promatcha.ch",
+    "matchaland.ch",
+    "maisongenkai.ch"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": null
@@ -2015,9 +2024,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "bemytea.com.hk",
-    "hkecoshop.com",
-    "hktvmall.com"
+    "matchaeasy.com",
+    "online.citysuper.com.hk",
+    "instagram.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2033,9 +2042,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "world.taobao.com",
-    "world.taobao.com",
-    "world.taobao.com"
+    "bemytea.com.hk",
+    "hktvmall.com",
+    "tsukimixjapan.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2049,11 +2058,11 @@
    "language_code": "en",
    "keyword": "matcha wholesale hong kong",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 10,
    "top3": [
-    "yongmaoxing.com",
-    "ebrun.com",
-    "instagram.com"
+    "matchaeasy.com",
+    "matchali.com",
+    "bemytea.com.hk"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2067,11 +2076,11 @@
    "language_code": "en",
    "keyword": "matcha supplier hong kong",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 18,
    "top3": [
-    "bemytea.com.hk",
-    "moretea.hk",
-    "facebook.com"
+    "matchaeasy.com",
+    "online.citysuper.com.hk",
+    "google.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -2087,8 +2096,8 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchali.com",
     "matchaeasy.com",
+    "matchali.com",
     "hktvmall.com"
    ],
    "ai_overview": true,
@@ -2116,12 +2125,12 @@
    "location_code": "2344",
    "language_code": "zh-TW",
    "keyword": "抹茶粉 批發",
-   "pos_sfp": null,
+   "pos_sfp": 44,
    "pos_pmp": null,
    "top3": [
-    "importfood.net",
-    "sourcing.hktdc.com",
-    "bakingwarehouse.com"
+    "zenfood.com.hk",
+    "matchaeasy.com",
+    "bakeathome.com.hk"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2134,7 +2143,7 @@
    "location_code": "2344",
    "language_code": "zh-TW",
    "keyword": "抹茶粉 供應商",
-   "pos_sfp": null,
+   "pos_sfp": 45,
    "pos_pmp": null,
    "top3": [
     "zenfood.com.hk",
@@ -2152,10 +2161,14 @@
    "location_code": "2344",
    "language_code": "zh-TW",
    "keyword": "抹茶 批發 香港",
-   "pos_sfp": null,
+   "pos_sfp": 36,
    "pos_pmp": null,
-   "top3": [],
-   "ai_overview": false,
+   "top3": [
+    "bemytea.com.hk",
+    "matchaeasy.com",
+    "tsukimixjapan.com"
+   ],
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": null
@@ -2169,9 +2182,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchaeasy.com",
-    "ichanchem.com",
-    "kyotocandybox.com"
+    "hktvmall.com",
+    "tsukimixjapan.com",
+    "twinkle-bd.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2187,9 +2200,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "divineingredients.com",
-    "ebay.com",
-    "ebay.com"
+    "artoftea.com",
+    "harney.com",
+    "bonappetit.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2205,9 +2218,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "vegan-america.com",
-    "google.com",
-    "chefiso.com"
+    "bonappetit.com",
+    "seriouseats.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2223,11 +2236,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "youtube.com",
-    "drinksmallhours.com",
-    "walmart.com"
+    "harney.com",
+    "nekohama.co",
+    "rishi-tea.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 12100
@@ -2241,9 +2254,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "japanesegreenteain.com",
-    "elementmatcha.com",
-    "thekitchn.com"
+    "bonappetit.com",
+    "naokimatcha.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2257,11 +2270,11 @@
    "language_code": "en",
    "keyword": "how matcha is made",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 18,
    "top3": [
-    "matchasamurai.com",
-    "matchin.store",
-    "google.com"
+    "google.com",
+    "breakawaymatcha.com",
+    "en.wikipedia.org"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2275,13 +2288,13 @@
    "language_code": "en",
    "keyword": "matcha grades",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 3,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "richingmatcha.com"
+    "yunomi.life",
+    "google.com",
+    "purematchapartners.com"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 1600
@@ -2295,9 +2308,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "organicoriginstea.com",
-    "tasteoftea.com",
-    "onewithtea.com"
+    "rishi-tea.com",
+    "jadeleafmatcha.com",
+    "harney.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2313,9 +2326,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "pathofcha.com",
-    "ebay.com",
-    "onewithtea.com"
+    "naokimatcha.com",
+    "shop.ikkyu-tea.com",
+    "fullleafteacompany.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2329,13 +2342,13 @@
    "language_code": "en",
    "keyword": "mulberry matcha",
    "pos_sfp": null,
-   "pos_pmp": 5,
+   "pos_pmp": 3,
    "top3": [
-    "teaandwhisk.com",
     "umami-insider.com",
-    "google.com"
+    "toirokitchen.com",
+    "purematchapartners.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 320
@@ -2347,11 +2360,11 @@
    "language_code": "en",
    "keyword": "matcha microfoam",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 3,
    "top3": [
-    "matchamasta.com",
     "google.com",
-    "google.com"
+    "google.com",
+    "purematchapartners.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2365,11 +2378,11 @@
    "language_code": "en",
    "keyword": "different grades of matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 12,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "akimatcha.com"
+    "yunomi.life",
+    "google.com",
+    "ujido.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2385,9 +2398,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "sugoisweets.com",
-    "cheerfulbuddha.com",
-    "maisonboseong.com"
+    "fellowproducts.com",
+    "google.com",
+    "purematcha.com.au"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2401,11 +2414,11 @@
    "language_code": "en",
    "keyword": "grades of matcha powder",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 4,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "richingmatcha.com"
+    "yunomi.life",
+    "matcha.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2421,9 +2434,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "tenzowholesale.co",
     "bulk.matcha.com",
-    "bulk.matcha.com"
+    "bulk.matcha.com",
+    "kettl.co"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2457,9 +2470,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "ebay.com",
-    "etsy.com"
+    "bulk.matcha.com",
+    "matchasource.com",
+    "kettl.co"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2475,9 +2488,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "bluecart.com",
-    "richingmatcha.com"
+    "kettl.co",
+    "wholesale.jadeleafmatcha.com",
+    "bulk.matcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2493,11 +2506,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "faire.com",
-    "bluecart.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 1000
@@ -2511,9 +2524,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "akimatcha.com",
-    "richingmatcha.com"
+    "kettl.co",
+    "wholesale.jadeleafmatcha.com",
+    "bulk.matcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2529,9 +2542,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "wholesale.theteaheaven.com",
-    "supplieroftea.com",
-    "matchaoutlet.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2547,9 +2560,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "etsy.com",
-    "ebay.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2565,27 +2578,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "etsy.com",
-    "richingmatcha.com",
-    "bulk.matcha.com"
-   ],
-   "ai_overview": true,
-   "ao_sfp": false,
-   "ao_pmp": false,
-   "volume": 720
-  },
-  {
-   "cluster": "Matcha wholesale",
-   "market": "US",
-   "location_code": "2840",
-   "language_code": "en",
-   "keyword": "bulk matcha green tea powder",
-   "pos_sfp": null,
-   "pos_pmp": null,
-   "top3": [
-    "etsy.com",
-    "richingmatcha.com",
-    "supplyleader.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "google.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -2597,13 +2592,31 @@
    "market": "US",
    "location_code": "2840",
    "language_code": "en",
+   "keyword": "bulk matcha green tea powder",
+   "pos_sfp": null,
+   "pos_pmp": 29,
+   "top3": [
+    "bulk.matcha.com",
+    "amazon.com",
+    "kettl.co"
+   ],
+   "ai_overview": true,
+   "ao_sfp": false,
+   "ao_pmp": false,
+   "volume": 720
+  },
+  {
+   "cluster": "Matcha wholesale",
+   "market": "US",
+   "location_code": "2840",
+   "language_code": "en",
    "keyword": "matcha supplier",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 11,
    "top3": [
-    "richingmatcha.com",
-    "supplyleader.com",
-    "akimatcha.com"
+    "bulk.matcha.com",
+    "kettl.co",
+    "nipponcha.us"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2617,11 +2630,11 @@
    "language_code": "en",
    "keyword": "matcha tea supplier",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 16,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "akimatcha.com"
+    "kettl.co",
+    "aiya-america.com",
+    "aoimatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2635,11 +2648,11 @@
    "language_code": "en",
    "keyword": "matcha tea manufacturers",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 25,
    "top3": [
-    "akimatcha.com",
-    "runkenatural.com",
-    "richingmatcha.com"
+    "aoimatcha.com",
+    "mizubatea.com",
+    "rareteacompany.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2653,13 +2666,13 @@
    "language_code": "en",
    "keyword": "matcha powder wholesale",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 7,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "ujichamatcha.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 260
@@ -2671,13 +2684,13 @@
    "language_code": "en",
    "keyword": "ceremonial matcha wholesale",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 8,
    "top3": [
-    "etsy.com",
     "bulk.matcha.com",
-    "bulk.matcha.com"
+    "wholesale.jadeleafmatcha.com",
+    "kettl.co"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 140
@@ -2689,11 +2702,11 @@
    "language_code": "en",
    "keyword": "bulk ceremonial matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 42,
    "top3": [
-    "richingmatcha.com",
-    "etsy.com",
-    "supplyleader.com"
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com",
+    "kettl.co"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -2707,11 +2720,11 @@
    "language_code": "en",
    "keyword": "matcha distributor",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 13,
    "top3": [
-    "soarorganics.com",
-    "wholesale.und-ny.com",
-    "bulk.matcha.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2727,11 +2740,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "google.com",
-    "google.com",
-    "wholesale.eteaket.co.uk"
+    "matchawholesale.co.uk",
+    "ukmatchawholesale.co.uk",
+    "moicha.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 70
@@ -2743,11 +2756,11 @@
    "language_code": "en",
    "keyword": "japanese matcha wholesale",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 29,
    "top3": [
-    "wholesale-matcha.com",
-    "onmatchajapan.com",
-    "ujichamatcha.com"
+    "kettl.co",
+    "the-matcha.tokyo",
+    "wholesale.jadeleafmatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2763,11 +2776,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "reviewsxp.com",
-    "bestreviews.com",
-    "demeterherb.com"
+    "google.com",
+    "kettl.co",
+    "seriouseats.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 70
@@ -2781,9 +2794,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "etsy.com"
+    "kettl.co",
+    "bulk.matcha.com",
+    "google.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2797,11 +2810,11 @@
    "language_code": "en",
    "keyword": "matcha powder supplier",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 3,
    "top3": [
-    "aprikamatcha.com",
-    "wholesale.theteaheaven.com",
-    "botanicalcube.com"
+    "bulk.matcha.com",
+    "kettl.co",
+    "purematchapartners.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2817,11 +2830,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "richingmatcha.com",
-    "mantramatcha.com",
-    "supplyleader.com"
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com",
+    "dolcesuperfoods.com"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 30
@@ -2835,9 +2848,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "faire.com",
-    "ebay.co.uk",
-    "legacy.teapigs.co.uk"
+    "matchawholesale.co.uk",
+    "ukmatchawholesale.co.uk",
+    "bulk.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2851,11 +2864,11 @@
    "language_code": "en",
    "keyword": "organic matcha wholesale",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 20,
    "top3": [
-    "wholesale.und-ny.com",
-    "onewithtea.com",
-    "faire.com"
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com",
+    "kettl.co"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2871,11 +2884,11 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "ebay.co.uk",
-    "m.joybuy.co.uk",
-    "matchafactory.es"
+    "matchawholesale.co.uk",
+    "moicha.com",
+    "theteamakers.co.uk"
    ],
-   "ai_overview": true,
+   "ai_overview": false,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 10
@@ -2889,9 +2902,9 @@
    "pos_sfp": null,
    "pos_pmp": null,
    "top3": [
-    "matchaoutlet.com",
-    "wholesale.theteaheaven.com",
-    "matcha-wholesale-supplier-os14sc18.durable.site"
+    "kettl.co",
+    "bulk.matcha.com",
+    "wholesale.jadeleafmatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2905,11 +2918,11 @@
    "language_code": "en",
    "keyword": "mulberry matcha tea",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 6,
    "top3": [
-    "joywinnatural.com",
-    "trendhunter.com",
-    "instagram.com"
+    "toirokitchen.com",
+    "umami-insider.com",
+    "meileaf.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2923,11 +2936,11 @@
    "language_code": "en",
    "keyword": "mulberry matcha tea benefits",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 1,
    "top3": [
-    "wellbeingnutrition.com",
-    "senchateabar.com",
-    "reddit.com"
+    "purematchapartners.com",
+    "healthline.com",
+    "meileaf.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2941,13 +2954,13 @@
    "language_code": "en",
    "keyword": "private label matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 15,
    "top3": [
-    "alibaba.com",
     "bulk.matcha.com",
-    "laboratoire-pyc.com"
+    "yunomi.life",
+    "wholesale.sugimotousa.com"
    ],
-   "ai_overview": false,
+   "ai_overview": true,
    "ao_sfp": false,
    "ao_pmp": false,
    "volume": 50
@@ -2961,9 +2974,9 @@
    "pos_sfp": null,
    "pos_pmp": 18,
    "top3": [
-    "wonnda.com",
-    "richingmatcha.com",
-    "wholesale.theteaheaven.com"
+    "yunomi.life",
+    "bulk.matcha.com",
+    "wholesale.sugimotousa.com"
    ],
    "ai_overview": false,
    "ao_sfp": false,
@@ -2977,11 +2990,11 @@
    "language_code": "en",
    "keyword": "white label matcha",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 9,
    "top3": [
-    "matchakyoto.com",
-    "accio.com",
-    "laboratoire-pyc.com"
+    "bulk.matcha.com",
+    "yunomi.life",
+    "wakokoro-tea.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -2995,11 +3008,11 @@
    "language_code": "en",
    "keyword": "matcha manufacturer",
    "pos_sfp": null,
-   "pos_pmp": 17,
+   "pos_pmp": 19,
    "top3": [
-    "bulk.matcha.com",
-    "matchamatcha.net",
-    "omakasejp.com"
+    "naokimatcha.com",
+    "aoimatcha.com",
+    "takezawa.jp.net"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -3013,11 +3026,11 @@
    "language_code": "en",
    "keyword": "matcha wholesale private label",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 15,
    "top3": [
-    "richingmatcha.com",
-    "richingmatcha.com",
-    "matchadirect.kyoto"
+    "yunomi.life",
+    "bulk.matcha.com",
+    "thesantecompany.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -3031,11 +3044,11 @@
    "language_code": "en",
    "keyword": "matcha b2b",
    "pos_sfp": null,
-   "pos_pmp": 23,
+   "pos_pmp": 2,
    "top3": [
-    "matcha-dealer.com",
-    "kissatea.com",
-    "inmatcha.com"
+    "matchab2b.com",
+    "purematchapartners.com",
+    "funkymatcha.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -3049,11 +3062,11 @@
    "language_code": "en",
    "keyword": "custom matcha blend",
    "pos_sfp": null,
-   "pos_pmp": null,
+   "pos_pmp": 6,
    "top3": [
-    "omakasejp.com",
-    "wholesale.theteaheaven.com",
-    "matchazuki.com"
+    "keichamatcha.com",
+    "bulk.matcha.com",
+    "matchacitachi.com"
    ],
    "ai_overview": true,
    "ao_sfp": false,
@@ -3065,9 +3078,9 @@
   "superfoodspartners.com": 1,
   "purematchapartners.com": 2,
   "jadeleafmatcha.com": 33,
-  "matchaful.com": 24,
+  "matchaful.com": 27,
   "keichamatcha.com": 2,
-  "matcha.com": 59
+  "matcha.com": 60
  },
  "prospects": [
   {
@@ -3631,62 +3644,62 @@
  ],
  "prospects_total": 185,
  "ai": {
-  "ao_serps": 116,
+  "ao_serps": 106,
   "ao_ours": 0,
   "ao_measured": true,
-  "date": "2026-12-17",
-  "mentioned": 0.295,
-  "cited": 0.216,
-  "retrieved": 0.216,
+  "date": "2026-12-24",
+  "mentioned": 0.306,
+  "cited": 0.235,
+  "retrieved": 0.188,
   "per_engine": {
    "chat_gpt": {
-    "mentioned": 0.182,
-    "cited": 0.182,
-    "retrieved": 0.227,
-    "answers": 22
+    "mentioned": 0.19,
+    "cited": 0.19,
+    "retrieved": 0.19,
+    "answers": 21
    },
    "perplexity": {
-    "mentioned": 0.227,
-    "cited": 0.273,
-    "retrieved": 0.227,
-    "answers": 22
+    "mentioned": 0.143,
+    "cited": 0.143,
+    "retrieved": 0.143,
+    "answers": 21
    },
    "gemini": {
-    "mentioned": 0.409,
-    "cited": 0.045,
+    "mentioned": 0.455,
+    "cited": 0.182,
     "retrieved": 0.0,
     "answers": 22
    },
    "claude": {
-    "mentioned": 0.364,
-    "cited": 0.364,
-    "retrieved": 0.409,
-    "answers": 22
+    "mentioned": 0.429,
+    "cited": 0.429,
+    "retrieved": 0.429,
+    "answers": 21
    }
   },
   "top_cited": [
    [
     "purematchapartners.com",
-    19
+    20
    ],
    [
     "matchadb.com",
-    17
-   ],
-   [
-    "bulk.matcha.com",
-    16
+    13
    ],
    [
     "japanomars.com",
-    14
+    11
    ],
    [
-    "issamatcha.com",
+    "bulk.matcha.com",
+    11
+   ],
+   [
+    "aiya-europe.com",
     9
    ],
    [
-    "matcha-matcha.eu",
+    "matcha-wakaba.com",
     9
    ],
    [
@@ -3694,24 +3707,24 @@
     9
    ],
    [
-    "wholesale.sugimotousa.com",
+    "matcha-magic.de",
     7
    ],
    [
-    "ujichamatcha.com",
-    6
-   ],
-   [
-    "aiya-europe.com",
-    6
+    "asa-matcha.com",
+    7
    ],
    [
     "bemytea.com.hk",
+    7
+   ],
+   [
+    "wholesale.sugimotousa.com",
     6
    ],
    [
-    "kyosun.com",
-    5
+    "matchasupplier.eu",
+    6
    ]
   ],
   "prompts": [
@@ -3733,7 +3746,7 @@
     "engines": {
      "chat_gpt": "none",
      "perplexity": "none",
-     "gemini": "none",
+     "gemini": "mentioned",
      "claude": "cited"
     }
    },
@@ -3743,7 +3756,7 @@
     "cluster": "Matcha wholesale",
     "engines": {
      "chat_gpt": "none",
-     "perplexity": "cited",
+     "perplexity": "none",
      "gemini": "none",
      "claude": "none"
     }
@@ -3767,7 +3780,7 @@
      "chat_gpt": "none",
      "perplexity": "none",
      "gemini": "none",
-     "claude": "retrieved"
+     "claude": "none"
     }
    },
    {
@@ -3788,8 +3801,8 @@
     "engines": {
      "chat_gpt": "none",
      "perplexity": "none",
-     "gemini": "none",
-     "claude": "none"
+     "gemini": "mentioned",
+     "claude": "cited"
     }
    },
    {
@@ -3798,9 +3811,8 @@
     "cluster": "Private label",
     "engines": {
      "chat_gpt": "cited",
-     "perplexity": "cited",
-     "gemini": "none",
-     "claude": "none"
+     "perplexity": "none",
+     "gemini": "mentioned"
     }
    },
    {
@@ -3808,8 +3820,6 @@
     "market": "US",
     "cluster": "Matcha wholesale",
     "engines": {
-     "chat_gpt": "none",
-     "perplexity": "none",
      "gemini": "mentioned",
      "claude": "cited"
     }
@@ -3820,8 +3830,8 @@
     "cluster": "Food & beverage",
     "engines": {
      "chat_gpt": "none",
-     "perplexity": "cited",
-     "gemini": "mentioned",
+     "perplexity": "none",
+     "gemini": "none",
      "claude": "cited"
     }
    },
@@ -3843,7 +3853,7 @@
     "engines": {
      "chat_gpt": "cited",
      "perplexity": "cited",
-     "gemini": "mentioned",
+     "gemini": "cited",
      "claude": "cited"
     }
    },
@@ -3854,7 +3864,7 @@
     "engines": {
      "chat_gpt": "none",
      "perplexity": "none",
-     "gemini": "mentioned",
+     "gemini": "none",
      "claude": "none"
     }
    },
@@ -3876,7 +3886,7 @@
     "engines": {
      "chat_gpt": "none",
      "perplexity": "none",
-     "gemini": "mentioned",
+     "gemini": "none",
      "claude": "none"
     }
    },
@@ -3887,7 +3897,7 @@
     "engines": {
      "chat_gpt": "none",
      "perplexity": "none",
-     "gemini": "mentioned",
+     "gemini": "none",
      "claude": "none"
     }
    },
@@ -3907,7 +3917,7 @@
     "market": "FR",
     "cluster": "Matcha Europe",
     "engines": {
-     "chat_gpt": "retrieved",
+     "chat_gpt": "none",
      "perplexity": "none",
      "gemini": "none",
      "claude": "none"
@@ -3942,7 +3952,7 @@
     "engines": {
      "chat_gpt": "cited",
      "perplexity": "cited",
-     "gemini": "none",
+     "gemini": "cited",
      "claude": "cited"
     }
    },
@@ -3953,7 +3963,7 @@
     "engines": {
      "chat_gpt": "cited",
      "perplexity": "none",
-     "gemini": "none",
+     "gemini": "cited",
      "claude": "none"
     }
    }
@@ -3983,6 +3993,11 @@
     "date": "2026-12-17",
     "mentioned": 0.295,
     "cited": 0.216
+   },
+   {
+    "date": "2026-12-24",
+    "mentioned": 0.306,
+    "cited": 0.235
    }
   ]
  }
