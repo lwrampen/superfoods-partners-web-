@@ -1,3 +1,4 @@
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Suspense } from "react";
@@ -49,6 +50,10 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                 </li>
               ))}
             </ol>
+
+            <div className="mt-10">
+              <NewsletterSignup variant="card" source="contact" />
+            </div>
 
             <OriginPhoto
               src="/photos/grower-picker.jpg"

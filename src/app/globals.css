@@ -140,3 +140,6 @@ p {
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+
+/* the footer newsletter band is hidden on pages that already show the newsletter card */
+body:has([data-nl-card]) .nl-band { display: none; }

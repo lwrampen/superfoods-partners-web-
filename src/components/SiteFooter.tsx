@@ -22,7 +22,7 @@ export function SiteFooter() {
   const tc = useTranslations("countries");
   return (
     <footer className="bg-forest text-oat/80">
-      <div className="border-b border-oat/10">
+      <div className="nl-band border-b border-oat/10">
         <div className="mx-auto max-w-6xl px-6 py-10">
           <NewsletterSignup variant="footer" source="footer" />
         </div>

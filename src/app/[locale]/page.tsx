@@ -1,3 +1,4 @@
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -430,6 +431,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
         {/* CERTIFICATIONS */}
         <Certifications certs={CERTIFICATIONS} partners={PARTNERS} />
+
+        {/* newsletter */}
+        <section className="bg-white">
+          <div className="mx-auto max-w-3xl px-6 py-14">
+            <NewsletterSignup variant="card" source="home" />
+          </div>
+        </section>
 
         {/* CTA */}
         <section className="bg-sand">
