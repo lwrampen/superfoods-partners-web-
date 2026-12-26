@@ -1,4 +1,3 @@
-import { NewsletterSignup } from "@/components/NewsletterSignup";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -231,9 +230,6 @@ export default async function InsightPost({
           </section>
         ) : null}
 
-        <div className="mx-auto max-w-3xl px-6 pb-14">
-          <NewsletterSignup variant="card" source="insight" />
-        </div>
         <section className="bg-green text-oat">
           <div className="mx-auto max-w-3xl px-6 py-16 text-center">
             <h2 className="display text-3xl md:text-4xl">{t("ctaHeading")}</h2>
