@@ -1,3 +1,4 @@
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -21,6 +22,11 @@ export function SiteFooter() {
   const tc = useTranslations("countries");
   return (
     <footer className="bg-forest text-oat/80">
+      <div className="border-b border-oat/10">
+        <div className="mx-auto max-w-6xl px-6 py-10">
+          <NewsletterSignup variant="footer" source="footer" />
+        </div>
+      </div>
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-6 py-16 md:flex-row md:items-start md:justify-between">
         <div className="flex items-center gap-4 md:max-w-[220px] md:flex-col md:items-start">
           <Image src="/logos/sfp-block-light.svg" alt="" width={52} height={52} />

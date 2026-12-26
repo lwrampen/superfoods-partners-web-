@@ -598,6 +598,17 @@
     "specReply": "Respuesta · informe de laboratorio y presupuesto en 48 horas",
     "photoCaption": "CONFIANZA EN ORIGEN — CONOCEMOS A LAS PERSONAS"
   },
+  "newsletter": {
+      "title": "Inspírate",
+      "text": "Novedades de abastecimiento, ideas de formulación y guías para compradores de ingredientes, aproximadamente una vez al mes.",
+      "placeholder": "Tu correo electrónico",
+      "button": "Suscribirme",
+      "ok": "¡Gracias! Revisa tu bandeja de entrada para confirmar la suscripción.",
+      "fail": "Algo salió mal. Inténtalo de nuevo.",
+      "invalid": "Introduce un correo electrónico válido.",
+      "consent": "Al suscribirte aceptas recibir nuestro boletín. Puedes darte de baja en cualquier momento.",
+      "formLabel": "Sí, quiero recibir inspiración y novedades (aproximadamente una vez al mes). Puedes darte de baja en cualquier momento."
+  },
   "rfq": {
     "loading": "Cargando…",
     "company": "Empresa",

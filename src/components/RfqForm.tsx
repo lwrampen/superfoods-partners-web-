@@ -40,6 +40,7 @@ function Step({ n, children, first }: { n: number; children: React.ReactNode; fi
 
 export function RfqForm() {
   const t = useTranslations("rfq");
+  const tn = useTranslations("newsletter");
   const locale = useLocale();
   const params = useSearchParams();
   const pathname = usePathname();
@@ -226,6 +227,12 @@ export function RfqForm() {
         <label className={LABEL} htmlFor="message">{t("message")}</label>
         <textarea id="message" name="message" rows={4} className={FIELD} placeholder={t("messagePlaceholder")} />
       </div>
+
+      {/* optional, unticked: subscribes the address to the newsletter (see /api/rfq) */}
+      <label className="flex items-start gap-3 text-sm text-stone sm:col-span-2">
+        <input type="checkbox" name="newsletter" value="Yes" className="mt-1 accent-green" />
+        <span>{tn("formLabel")}</span>
+      </label>
 
       <div className="flex flex-wrap items-center gap-4 pt-2 sm:col-span-2">
         <button

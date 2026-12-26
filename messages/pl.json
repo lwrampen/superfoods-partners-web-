@@ -598,6 +598,17 @@
     "specReply": "Odpowiedź · raport z laboratorium i wycena w 48 godzin",
     "photoCaption": "GODNE ZAUFANIA U ŹRÓDŁA — ZNAMY TYCH LUDZI"
   },
+  "newsletter": {
+      "title": "Zainspiruj się",
+      "text": "Wiadomości o zaopatrzeniu, pomysły na receptury i poradniki dla kupujących składniki, mniej więcej raz w miesiącu.",
+      "placeholder": "Twój adres e-mail",
+      "button": "Zapisz się",
+      "ok": "Dziękujemy! Sprawdź skrzynkę, aby potwierdzić zapis.",
+      "fail": "Coś poszło nie tak. Spróbuj ponownie.",
+      "invalid": "Podaj prawidłowy adres e-mail.",
+      "consent": "Zapisując się, wyrażasz zgodę na otrzymywanie naszego newslettera. Możesz zrezygnować w każdej chwili.",
+      "formLabel": "Tak, wyślijcie mi inspiracje i wiadomości (mniej więcej raz w miesiącu). Możesz zrezygnować w każdej chwili."
+  },
   "rfq": {
     "loading": "Ładowanie…",
     "company": "Firma",
