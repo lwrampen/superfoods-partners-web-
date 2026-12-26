@@ -232,7 +232,7 @@ export default async function InsightPost({
         ) : null}
 
         <div className="mx-auto max-w-3xl px-6 pb-14">
-          <NewsletterSignup variant="inline" source="insight" />
+          <NewsletterSignup variant="card" source="insight" />
         </div>
         <section className="bg-green text-oat">
           <div className="mx-auto max-w-3xl px-6 py-16 text-center">
