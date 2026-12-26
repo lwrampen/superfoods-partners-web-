@@ -598,6 +598,17 @@
     "specReply": "Réponse · rapport de laboratoire et devis sous 48 heures",
     "photoCaption": "DE CONFIANCE EN ORIGINE — NOUS CONNAISSONS LES GENS"
   },
+  "newsletter": {
+      "title": "Laissez-vous inspirer",
+      "text": "Actualités d’approvisionnement, idées de formulation et guides pour les acheteurs d’ingrédients, environ une fois par mois.",
+      "placeholder": "Votre adresse e-mail",
+      "button": "S’abonner",
+      "ok": "Merci ! Consultez votre boîte de réception pour confirmer votre abonnement.",
+      "fail": "Une erreur s’est produite. Veuillez réessayer.",
+      "invalid": "Veuillez saisir une adresse e-mail valide.",
+      "consent": "En vous abonnant, vous acceptez de recevoir notre newsletter. Désabonnement possible à tout moment.",
+      "formLabel": "Oui, envoyez-moi de l’inspiration et des actualités (environ une fois par mois). Désabonnement possible à tout moment."
+  },
   "rfq": {
     "loading": "Chargement…",
     "company": "Entreprise",

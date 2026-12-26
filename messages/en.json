@@ -598,6 +598,17 @@
     "specReply": "Reply · lab report & quote within 48 hours",
     "photoCaption": "TRUSTED AT ORIGIN — WE KNOW THE PEOPLE"
   },
+  "newsletter": {
+      "title": "Get inspired",
+      "text": "Sourcing news, formulation ideas and guides for ingredient buyers, about once a month.",
+      "placeholder": "Your email address",
+      "button": "Subscribe",
+      "ok": "Thank you! Check your inbox to confirm your subscription.",
+      "fail": "Something went wrong. Please try again.",
+      "invalid": "Please enter a valid email address.",
+      "consent": "By subscribing you agree to receive our newsletter. Unsubscribe at any time.",
+      "formLabel": "Yes, send me inspiration and news (about once a month). Unsubscribe at any time."
+  },
   "rfq": {
     "loading": "Loading…",
     "company": "Company",

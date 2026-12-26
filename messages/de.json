@@ -598,6 +598,17 @@
     "specReply": "Antwort · Laborbericht & Angebot innerhalb von 48 Stunden",
     "photoCaption": "VERTRAUEN AM URSPRUNG — WIR KENNEN DIE MENSCHEN"
   },
+  "newsletter": {
+      "title": "Lassen Sie sich inspirieren",
+      "text": "Beschaffungsnews, Rezepturideen und Leitfäden für Zutateneinkäufer, etwa einmal im Monat.",
+      "placeholder": "Ihre E-Mail-Adresse",
+      "button": "Anmelden",
+      "ok": "Vielen Dank! Bitte bestätigen Sie die Anmeldung über die E-Mail in Ihrem Posteingang.",
+      "fail": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "consent": "Mit der Anmeldung willigen Sie in den Erhalt unseres Newsletters ein. Abmeldung jederzeit möglich.",
+      "formLabel": "Ja, senden Sie mir Inspiration und Neuigkeiten (etwa einmal im Monat). Abmeldung jederzeit möglich."
+  },
   "rfq": {
     "loading": "Wird geladen…",
     "company": "Unternehmen",

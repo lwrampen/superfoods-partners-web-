@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { buildRfqEmail } from "@/lib/rfqEmail";
+import { subscribeNewsletter } from "@/lib/newsletter";
 
 export const runtime = "nodejs";
 
@@ -23,6 +24,9 @@ export async function POST(req: Request) {
   if (!data.country?.trim()) {
     return Response.json({ ok: false, error: "missing-country" }, { status: 400 });
   }
+
+  // Optional newsletter tick box: subscribe the address (Klaviyo); a failure never blocks the request itself.
+  if (data.newsletter === "Yes") await subscribeNewsletter({ email, site: "sfp", locale: data.locale, source: "form", page: data.page }).catch(() => "failed");
 
   // "Shop access" requests go to the ERP first: it checks the VAT number and emails Leonard only, with approve /
   // reject buttons (Leonard, 23 Nov 2026). Needs ERP_ACCESS_REQUEST_URL + ACCESS_REQUEST_SECRET; without them, or when

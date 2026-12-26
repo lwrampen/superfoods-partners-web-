@@ -42,6 +42,7 @@ export function buildRfqEmail(data: RfqData, brand = "SFP", shop = false) {
     ["Name", name],
     ["Email", email],
     ["Phone", data.phone],
+    ["Newsletter", data.newsletter === "Yes" ? "Yes (subscribed)" : undefined],
     ["Country", country],
     ["Address", address],
     ["VAT number", vat],
