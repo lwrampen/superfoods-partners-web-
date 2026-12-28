@@ -46,7 +46,7 @@ export function NewsletterSignup({ variant, source }: { variant: "footer" | "car
           <form onSubmit={onSubmit} noValidate className={variant === "card" ? "mt-6" : ""}>
             <div className="flex flex-col gap-3 sm:flex-row">
               <label className="sr-only" htmlFor={`nl-${source}`}>{t("placeholder")}</label>
-              <input id={`nl-${source}`} name="email" type="email" required autoComplete="email" placeholder={t("placeholder")} className="h-12 w-full flex-1 border border-stone/25 bg-white px-4 text-[15px] text-ink placeholder:text-stone/70 focus:border-green focus:outline-none" />
+              <input id={`nl-${source}`} name="email" type="email" required autoComplete="email" placeholder={t("placeholder")} className="h-12 w-full flex-1 border border-stone/25 bg-white px-4 text-[15px] text-green placeholder:text-stone/70 focus:border-green focus:outline-none" />
               <input type="text" name="company_website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
               <button type="submit" disabled={state === "busy"} className={`${BTN.primary} disabled:opacity-60`}>{t("button")}</button>
             </div>
