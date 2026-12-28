@@ -128,6 +128,9 @@
     "statOrigins": "ORIGINS",
     "statCountries": "COUNTRIES",
     "statTested": "BATCH-TESTED",
+    "statGrades": "MATCHA GRADES",
+    "statServed": "COUNTRIES SERVED",
+    "statKg": "KG/YEAR FROM 2028",
     "statHub": "LOCATIONS",
     "hkEyebrow": "How we operate",
     "hkCoords": "Hong Kong · Amsterdam · Los Angeles · Barcelona · Tokyo",
@@ -151,9 +154,9 @@
     "ctaBody": "Tell us what you need and at what scale. We'll source, verify and document it — and ship it to you.",
     "ctaNote": "Send your spec — lab report & quote within 48 hours",
     "pillars": [
-      "Managed at source, not through a trader",
+      "We invest alongside local tea makers, not through a trader",
       "One origin per product, named",
-      "Tested per lot, documented per pallet"
+      "Tested per lot: US & EU MRL compliant, independently verified by Eurofins"
     ],
     "audiences": {
       "eyebrow": "Who we supply",

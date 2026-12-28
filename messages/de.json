@@ -128,6 +128,9 @@
     "statOrigins": "HERKÜNFTE",
     "statCountries": "LÄNDER",
     "statTested": "CHARGENGEPRÜFT",
+    "statGrades": "MATCHA-QUALITÄTEN",
+    "statServed": "BELIEFERTE LÄNDER",
+    "statKg": "KG/JAHR AB 2028",
     "statHub": "STANDORTE",
     "hkEyebrow": "Wie wir arbeiten",
     "hkCoords": "Hong Kong · Amsterdam · Los Angeles · Barcelona · Tokio",
@@ -151,9 +154,9 @@
     "ctaBody": "Sagen Sie uns, was Sie brauchen und in welchem Maßstab. Wir beschaffen, prüfen und dokumentieren es — und versenden es zu Ihnen.",
     "ctaNote": "Senden Sie Ihre Spezifikation — Laborbericht & Angebot innerhalb von 48 Stunden",
     "pillars": [
-      "Direkt an der Quelle gesteuert, nicht über einen Händler",
+      "Wir investieren gemeinsam mit lokalen Teeproduzenten, nicht über einen Händler",
       "Ein Ursprung pro Produkt, benannt",
-      "Pro Charge geprüft, pro Palette dokumentiert"
+      "Jede Charge geprüft: US- und EU-MRL-konform, unabhängig von Eurofins verifiziert"
     ],
     "audiences": {
       "eyebrow": "Wen wir beliefern",
