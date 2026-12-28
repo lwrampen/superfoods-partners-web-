@@ -2476,6 +2476,147 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     relatedProducts: ["ube"],
   },
+  {
+    slug: "hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify",
+    date: "2026-12-28",
+    author: "Wanjin",
+    readingMins: 5,
+    hero: "/products/hibiscus.webp",
+    heroAlt: EZ("Hibiscus powder, milled to a deep red colour", "洛神花粉，研磨成深紅色"),
+    category: EZ("Ingredient guide", "原料指南"),
+    authorRole: EZ("Supply chain & sourcing", "供應鏈與採購"),
+    primaryKeyword: "natural red food coloring",
+    title: EZ(
+      "Hibiscus powder as a natural red colour: what to expect and how to specify",
+      "以洛神花粉作為天然紅色色素：預期效果與規格指定",
+    ),
+    metaTitle: EZ("Hibiscus Powder as a Natural Red Colour: How to Specify", "洛神花粉作為天然紅色色素：如何指定規格"),
+    metaDescription: EZ(
+      "Hibiscus gives food and drink a natural red, but the shade follows pH, heat and light. Where it works, how to test it and what to specify when you buy.",
+      "洛神花能為食品與飲品帶來天然紅色，但色調會隨 pH、加熱與光照而變。適用範圍、測試方法，以及採購時該指定什麼。",
+    ),
+    dek: EZ(
+      "Natural red is one of the harder colours to get right. Hibiscus is a real option, as long as you design the recipe around how its colour behaves.",
+      "天然紅色是最難掌握的色彩之一。洛神花是個真實可行的選擇，前提是配方要圍繞它的色彩特性來設計。",
+    ),
+    lede: EZ(
+      "Hibiscus powder can give foods and drinks a natural red to pink colour, but the shade depends on the pH of the recipe, and heat, light and storage change it over time. It works best in acidic products such as drinks, cordials, yoghurt, ice cream and fruit fillings. Approve the colour in your own base, at your own pH, and keep a reference sample of the approved lot. Hibiscus also brings its own tartness, so you are choosing a colour and a flavour at the same time.",
+      "洛神花粉能為食品與飲品帶來天然的紅色至粉紅色，但色調取決於配方的 pH 值，加熱、光照與儲存也會隨時間改變色澤。它最適合酸性產品，例如飲品、糖漿、優格、冰淇淋與果餡。請在自己的基底與 pH 下核可色澤，並保留已核可批次的參考樣品。洛神花也帶有自己的酸味，所以你同時選擇的是色澤與風味。",
+    ),
+    sections: [
+      {
+        heading: EZ("Where the red comes from", "紅色從何而來"),
+        body: [
+          EZ(
+            "The colour comes from the calyx, the deep red outer part of the flower, of Hibiscus sabdariffa, also known as roselle. The red is a natural pigment of the anthocyanin family, the same family that colours berries and many purple vegetables. The calyces are sun-grown, dried and milled to a fine powder.",
+            "色澤來自洛神花（Hibiscus sabdariffa，又稱玫瑰茄）的花萼，也就是花朵深紅色的外層。這種紅色是花青素家族的天然色素，與漿果和許多紫色蔬菜的色素屬於同一類。花萼經日曬生長、乾燥後研磨成細粉。",
+          ),
+          EZ(
+            "That is useful to know, because anthocyanins behave differently from a synthetic dye. They react to the recipe around them, and a natural red that is stable in one product can look quite different in another.",
+            "這一點很重要，因為花青素的表現與合成染料不同。它會對周圍的配方產生反應，在一種產品中穩定的天然紅色，在另一種產品中可能看起來截然不同。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("pH decides the shade", "pH 值決定色調"),
+        body: [
+          EZ(
+            "The most important variable is acidity. A more acidic recipe tends to look brighter red or pink, while a less acidic one drifts towards purple or a duller, greyer tone. Measure the pH of your product rather than guessing, and test the powder in that exact recipe.",
+            "最重要的變數是酸度。酸度較高的配方通常看起來更鮮紅或粉紅，酸度較低的則會偏向紫色或較暗淡、偏灰的色調。請實際量測產品的 pH 值，而不是憑猜測，並在該配方中測試粉末。",
+          ),
+          EZ(
+            "Milk and other dairy raise the pH of a recipe, so a hibiscus yoghurt or milk drink often looks pink rather than red. That can be exactly the colour you want, but decide it on a sample, not on the colour of the powder.",
+            "牛奶與其他乳製品會提高配方的 pH 值，因此洛神花優格或奶類飲品往往呈現粉紅色而不是紅色。這可能正是你想要的顏色，但請以樣品來決定，而不是看粉末本身的顏色。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Heat, light and time", "加熱、光照與時間"),
+        body: [
+          EZ(
+            "Processing and storage change the shade too. Pasteurisation, baking and long hot holds can darken or fade a natural colour, and light exposure over the shelf life can do the same, especially in a clear pack. A colour that looks right on the day you make the sample can look different after the shelf life you plan to sell.",
+            "加工與儲存同樣會改變色調。殺菌、烘焙與長時間高溫保溫可能使天然色澤變深或褪色，貨架期間的光照也會如此，尤其是透明包裝。樣品製作當天看起來正確的顏色，在你預計的貨架期之後可能看起來不同。",
+          ),
+          EZ(
+            "So test the finished product after the process it will go through, in the pack your customer will see, and look at it again at the end of the shelf life. Keep a retained sample of each approved lot to compare against.",
+            "因此請在成品經過實際製程之後、以顧客會看到的包裝來測試，並在貨架期結束時再次檢查。請為每個已核可的批次保留樣品作比較。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("Where it fits, and where it does not", "適合與不適合的產品"),
+        body: [
+          EZ(
+            "Hibiscus suits products that are already acidic or can carry some tartness: teas and iced infusions, RTD and functional drinks, syrups and cordials, yoghurt and desserts, ice cream and sorbet, fruit fillings and glazes, and confectionery. It is a weaker fit for neutral, low-acid bases and for long, hot bakes, where the colour is more likely to dull. In those cases, test a finish or a dusting added after baking.",
+            "洛神花適合本身已偏酸或能承載些許酸味的產品：茶與冷泡飲品、即飲與機能飲品、糖漿與調味糖漿、優格與甜點、冰淇淋與雪葩、果餡與糖霜，以及糖果。對於中性、低酸的基底，以及長時間高溫烘焙，它的適配度較低，色澤較容易變暗。這些情況下，請測試在烘焙後才加入的表層或撒粉。",
+          ),
+          EZ(
+            "Because the same powder carries colour and flavour, it fits recipes where a fruity tartness is welcome next to the red. Where only colour is wanted, the tartness is part of the trade-off, so test the dose.",
+            "由於同一種粉末同時帶來色澤與風味，它適合那些在紅色之外也歡迎果香酸味的配方。如果只需要顏色，酸味就是取捨的一部分，所以請測試用量。",
+          ),
+        ],
+      },
+      {
+        heading: EZ("What to specify and test when you buy", "採購時該指定與測試什麼"),
+        body: [
+          EZ(
+            "Write down the botanical name, Hibiscus sabdariffa calyx, the form and fineness of the powder, the origin, and a colour reference approved on a sample lot that later lots are compared against. Then approve a sample in your own recipe, with your pH and your process, before ordering volume. How a colour ingredient has to be classified and declared on the label differs by market, so check that with your regulatory adviser.",
+            "請寫明學名（Hibiscus sabdariffa 花萼）、粉末的形態與細度、產地，以及在樣品批次上核可的色澤參考，後續批次以此為比較基準。然後在下單大量之前，於自己的配方、pH 值與製程中核可樣品。色素原料在標示上該如何分類與聲明，各市場不同，請與你的法規顧問確認。",
+          ),
+          EZ(
+            "We manage supply at origin, sourcing sun-grown calyces principally from Egypt, with an East-China lane for volume. Every batch ships with a certificate of analysis and a Verification Record. Packaging runs from 1 kg foil bags to 25 kg cartons and full containers. The specification is on our hibiscus product page.",
+            "我們在產地管理供應，日曬洛神花萼主要來自埃及，並有華東產區供應大宗需求。每個批次都附有分析證明書與 Verification Record。包裝從 1 公斤鋁箔包到 25 公斤紙箱與整櫃。規格請見我們的洛神花產品頁。",
+          ),
+        ],
+      },
+    ],
+    keyFacts: [
+      { label: EZ("Source", "來源"), value: EZ("Hibiscus sabdariffa calyx (roselle)", "Hibiscus sabdariffa 花萼（玫瑰茄）") },
+      { label: EZ("Colour", "色澤"), value: EZ("Natural red to pink, follows the pH", "天然紅至粉紅，隨 pH 變化") },
+      { label: EZ("Best in", "最適合"), value: EZ("Acidic drinks, dairy, ice cream, fillings", "酸性飲品、乳製品、冰淇淋、果餡") },
+      { label: EZ("Origin", "產地"), value: EZ("Egypt and East China", "埃及與華東") },
+      { label: EZ("Packaging", "包裝"), value: EZ("1 kg foil, 25 kg carton, full container", "1 公斤鋁箔包、25 公斤紙箱、整櫃") },
+      { label: EZ("Per batch", "每個批次"), value: EZ("Certificate of analysis + Verification Record", "分析證明書 + Verification Record") },
+    ],
+    faqs: [
+      {
+        q: EZ("Can hibiscus powder be used as a natural red food colouring?", "洛神花粉可以作為天然紅色食用色素嗎？"),
+        a: EZ(
+          "Yes, it gives a natural red to pink colour, mainly in acidic products. The shade depends on pH, heat, light and time, so test it in your own recipe and check how a colouring ingredient is classified and declared in your market.",
+          "可以，它能帶來天然的紅色至粉紅色，主要用於酸性產品。色調取決於 pH 值、加熱、光照與時間，因此請在自己的配方中測試，並確認色素原料在你的市場如何分類與標示。",
+        ),
+      },
+      {
+        q: EZ("Why does the colour of hibiscus change between products?", "為什麼洛神花的色澤在不同產品中會不同？"),
+        a: EZ(
+          "The red is an anthocyanin pigment that responds to pH. More acidic recipes look brighter red or pink, less acidic ones drift towards purple or a duller tone, and dairy raises the pH.",
+          "這種紅色是對 pH 敏感的花青素色素。酸度較高的配方看起來更鮮紅或粉紅，酸度較低的則偏向紫色或較暗淡的色調，而乳製品會提高 pH 值。",
+        ),
+      },
+      {
+        q: EZ("Does hibiscus colour survive baking and pasteurisation?", "洛神花的色澤能經得起烘焙與殺菌嗎？"),
+        a: EZ(
+          "Heat can darken or fade a natural colour, so test it after the exact process. For long, hot bakes, consider a finish or dusting added after baking.",
+          "加熱可能使天然色澤變深或褪色，因此請在實際製程之後測試。對於長時間高溫烘焙，可考慮在烘焙後才加入表層或撒粉。",
+        ),
+      },
+      {
+        q: EZ("Does hibiscus powder add flavour as well as colour?", "洛神花粉除了色澤，也會帶來風味嗎？"),
+        a: EZ(
+          "Yes. Hibiscus is tart and fruity, often compared to cranberry. Where only colour is wanted, the tartness is part of the trade-off, so test the dose.",
+          "會。洛神花帶有酸味與果香，常被比作蔓越莓。如果只需要顏色，酸味就是取捨的一部分，所以請測試用量。",
+        ),
+      },
+      {
+        q: EZ("How do I keep the colour consistent between batches?", "如何讓各批次的色澤保持一致？"),
+        a: EZ(
+          "Approve a colour reference on a sample lot, keep a retained sample of each approved lot, and compare every new delivery against it in your own recipe.",
+          "在樣品批次上核可色澤參考，為每個已核可的批次保留樣品，並在自己的配方中將每批新貨與之比較。",
+        ),
+      },
+    ],
+    relatedProducts: ["hibiscus"],
+  },
 ];
 
 // Every post: the hand-written ones above + Blog Studio posts from content/insights/*.json (existing slugs win).
