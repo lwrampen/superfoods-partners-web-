@@ -128,6 +128,9 @@
     "statOrigins": "ORIGINES",
     "statCountries": "PAYS",
     "statTested": "ANALYSÉ PAR LOT",
+    "statGrades": "GRADES DE MATCHA",
+    "statServed": "PAYS SERVIS",
+    "statKg": "KG/AN À PARTIR DE 2028",
     "statHub": "SITES",
     "hkEyebrow": "Comment nous opérons",
     "hkCoords": "Hong Kong · Amsterdam · Los Angeles · Barcelone · Tokyo",
@@ -151,9 +154,9 @@
     "ctaBody": "Dites-nous ce qu'il vous faut et à quelle échelle. Nous le sourçons, le vérifions et le documentons — et vous l'expédions.",
     "ctaNote": "Envoyez votre spécification — rapport de laboratoire et devis sous 48 heures",
     "pillars": [
-      "Géré à la source, pas via un négociant",
+      "Nous investissons aux côtés des producteurs de thé locaux, sans passer par un négociant",
       "Une origine par produit, nommée",
-      "Testé par lot, documenté par palette"
+      "Testé par lot : conforme aux LMR des États-Unis et de l’UE, vérifié de façon indépendante par Eurofins"
     ],
     "audiences": {
       "eyebrow": "À qui nous fournissons",

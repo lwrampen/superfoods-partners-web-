@@ -72,10 +72,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     t.raw("audiences.rooms") as { tag: string; who: string; body: string; cta: string }[]
   ).map((r, i) => ({ ...r, href: audienceHrefs[i] }));
   const stats = [
-    { value: ORIGIN_LIST.length, suffix: "", l: t("statOrigins") },
-    { value: new Set(ORIGIN_LIST.map((o) => o.country)).size, suffix: "", l: t("statCountries") },
+    // figures from the flyer (Leonard, 28 Dec 2026); origins and locations stay on /origins
+    { value: 75, suffix: "+", l: t("statGrades") },
+    { value: 60, suffix: "+", l: t("statServed") },
+    { value: 4, suffix: "M+", l: t("statKg"), amber: true },
     { value: 100, suffix: "%", l: t("statTested") },
-    { value: 5, suffix: "", l: t("statHub"), amber: true },
   ];
 
   return (

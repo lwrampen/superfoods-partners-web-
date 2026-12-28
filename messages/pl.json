@@ -128,6 +128,9 @@
     "statOrigins": "ŹRÓDŁA",
     "statCountries": "KRAJE",
     "statTested": "BADANE PARTIAMI",
+    "statGrades": "GATUNKI MATCHA",
+    "statServed": "OBSŁUGIWANE KRAJE",
+    "statKg": "KG/ROK OD 2028",
     "statHub": "LOKALIZACJE",
     "hkEyebrow": "Jak działamy",
     "hkCoords": "Hong Kong · Amsterdam · Los Angeles · Barcelona · Tokio",
@@ -151,9 +154,9 @@
     "ctaBody": "Powiedz nam, czego potrzebujesz i w jakiej skali. Pozyskamy to, zweryfikujemy i udokumentujemy — i dostarczymy do Ciebie.",
     "ctaNote": "Wyślij specyfikację — raport z laboratorium i wycena w 48 godzin",
     "pillars": [
-      "Zarządzane u źródła, nie przez pośrednika",
+      "Inwestujemy razem z lokalnymi producentami herbaty, bez pośrednika",
       "Jedno pochodzenie na produkt, z nazwy",
-      "Badane partiami, dokumentowane na palecie"
+      "Badane partia po partii: zgodne z limitami MRL USA i UE, niezależnie weryfikowane przez Eurofins"
     ],
     "audiences": {
       "eyebrow": "Kogo zaopatrujemy",

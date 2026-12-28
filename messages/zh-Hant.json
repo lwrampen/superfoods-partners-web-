@@ -128,6 +128,9 @@
     "statOrigins": "產地",
     "statCountries": "國家",
     "statTested": "批次檢測",
+    "statGrades": "抹茶等級",
+    "statServed": "服務國家",
+    "statKg": "公斤／年（2028 年起）",
     "statHub": "據點",
     "hkEyebrow": "我們如何運作",
     "hkCoords": "Hong Kong · Amsterdam · Los Angeles · Barcelona · Tokyo",
@@ -151,9 +154,9 @@
     "ctaBody": "告訴我們您的需求與規模。我們負責採購、驗證與記錄——並為您出貨。",
     "ctaNote": "寄出您的規格——48 小時內提供實驗室報告與報價",
     "pillars": [
-      "於源頭管理供應,不經貿易商",
+      "我們與當地茶農共同投資，而非透過貿易商",
       "每項產品單一產地,明確標示",
-      "每批檢驗,每棧板記錄"
+      "逐批檢測：符合美國與歐盟 MRL 標準，由 Eurofins 獨立驗證"
     ],
     "audiences": {
       "eyebrow": "我們服務的對象",
