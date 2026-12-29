@@ -17,7 +17,7 @@ export function ClientLogos({ clients, label }: { clients: Client[]; label: stri
             alt={c.name}
             width={160}
             height={44}
-            className="h-7 w-auto object-contain md:h-8"
+            className={`${c.logoClass ?? "h-7 md:h-8"} w-auto object-contain`}
           />
         ))}
       </div>
