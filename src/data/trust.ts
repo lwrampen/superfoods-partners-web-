@@ -87,11 +87,11 @@ export function toCert(name: string): Cert {
 // Customer logos — permission-cleared client marks for the "trusted by" bar.
 // Files live in /public/clients (drop a real logo to replace the placeholder;
 // keep the same filename). The bar only renders entries that have a logo.
-export type Client = { name: string; logo?: string };
+export type Client = { name: string; logo?: string; /** height classes for a wordmark that is much wider than the others */ logoClass?: string };
 export const CLIENTS: Client[] = [
   { name: "de Bijenkorf", logo: "/clients/de-bijenkorf.png" },
   { name: "Picnic", logo: "/clients/picnic.png" },
   { name: "Bidfood", logo: "/clients/bidfood.webp" },
-  { name: "asa matcha", logo: "/clients/asa-matcha.png" },
+  { name: "asa matcha", logo: "/clients/asa-matcha.png", logoClass: "h-4 md:h-5" },
   { name: "noor", logo: "/clients/noor.png" },
 ];
