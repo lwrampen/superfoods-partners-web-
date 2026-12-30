@@ -35,6 +35,18 @@ const nextConfig: NextConfig = {
         destination: "https://www.purematchapartners.com/collections/hojicha",
         permanent: true,
       },
+      // Two posts on "hibiscus as a natural red colour" competed with each other (static post of 28 Dec and the Blog Studio post
+      // of 30 Dec). The Studio post (six languages) stays; the static post redirects to it (sprint 30 Dec 2026).
+      {
+        source: "/insights/hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify",
+        destination: "/insights/hibiscus-powder-as-a-natural-red-food-colouring-applications-and-limitations",
+        permanent: true,
+      },
+      {
+        source: "/:locale(de|es|fr|pl|zh-Hant)/insights/hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify",
+        destination: "/:locale/insights/hibiscus-powder-as-a-natural-red-food-colouring-applications-and-limitations",
+        permanent: true,
+      },
       // About → Company (Fase 3 IA rename). Permanent (308) so /about keeps its
       // ranking. Cover the default locale and every prefixed locale variant.
       { source: "/about", destination: "/company", permanent: true },

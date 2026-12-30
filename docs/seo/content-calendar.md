@@ -80,4 +80,4 @@ person on the live site in six languages. The weekly Routine must SKIP these.
 - [x] `ube-powder-vs-ube-extract-vs-ube-paste-which-format` — Ube cluster, format choice (2026-12-14)
 - [x] `sourcing-superfood-powders-hong-kong-local-ube-stock` — Hong Kong, local ube stock and the wider range (2026-12-21)
 - [x] `ube-milk-tea-and-ube-drinks-formulating-with-ube-powder` — Ube cluster, drinks and RTD (2026-12-24)
-- [x] `hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify` — Hibiscus as a natural red colour (2026-12-28)
+- [x] `hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify` — Hibiscus as a natural red colour (2026-12-28); REMOVED 2026-12-30 (sprint): duplicate of the Blog Studio post `hibiscus-powder-as-a-natural-red-food-colouring-applications-and-limitations` (30-12), the URL redirects to it

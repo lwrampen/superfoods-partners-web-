@@ -76,6 +76,67 @@ Het plan staat in `docs/seo/linkbuilding/` op de `seo-tracking`-branch.
 
 ---
 
+## 2026-12-30 — EN "ube vs taro" snippet, "organic" op de lion's-mane-pagina, hibiscus-duplicaat opgeruimd
+
+### Data-snapshot
+Search Console (sc-domain), 30 nov t/m 27 dec vs. 2 nov t/m 29 nov (laatste dag met data: 27-12):
+
+| KPI | Nu | Vorige 28d |
+|---|---|---|
+| Klikken | 156 | 148 |
+| Vertoningen | 11.966 | 6.988 |
+| CTR | 1,30% | 2,12% |
+| Gem. positie | 11,2 | 11,9 |
+| RFQ's (`generate_lead`, GA4, 28 dagen) | 21 | 21 |
+| Sessies uit organisch zoeken | 269 | 248 |
+| Sessies via AI-assistenten | 10 | 37 |
+
+- De vertoningen groeien met 71%, de klikken met 5%. De CTR daalt dus verder; de groei komt vooral van pagina's op positie 6 tot 10 met een lage CTR: de EN-gids "ube vs taro" (2.417 vertoningen, 7 klikken) en de zh-Hant-hub (3.607 vertoningen, 37 klikken).
+- Landen (vertoningen / klikken): VS 3.033 / 18, Taiwan 1.724 / 29, Hong Kong 1.316 / 23.
+- GA4: `generate_lead` is nog steeds geen key event (alle kanalen tonen 0 key events). Het kanaal AI-assistenten is verder gedaald (37 naar 10 sessies, niet verklaard).
+- DataforSEO (VS, per maand): "ube vs taro" 14.800, "ube vs purple sweet potato" 1.900, "is taro ube" 1.600, "is ube a sweet potato" 720, "organic lion's mane powder" 320, "is taro purple yam" 50.
+
+**Effect vorige sprint (16-12)**
+- zh-Hant "ube vs taro" (nulmeting: 495 vertoningen, 5 klikken, positie 9,6): nu 866 vertoningen, 11 klikken, positie 8,0. Het doel (≥ 5 klikken) is gehaald.
+- zh-Hant "what is ube powder" (nulmeting: CTR 0,84%, 3.583 vertoningen): nu CTR 1,03% bij 3.607 vertoningen, positie 6,3, 37 klikken (was 10 in de vorige periode). Het doel (CTR ≥ 1,2%) is nog niet gehaald, de richting klopt.
+- `/products/ube` (nulmeting: positie 18,9, 22 klikken): positie 15,6, maar 13 klikken bij 664 vertoningen. De positie verbetert, de klikken niet.
+- De Engelse hub `/insights/what-is-ube-powder` en de post "ube powder vs extract vs paste" staan nog op *Discovered – currently not indexed*. De hub-link op `/products/ube` heeft dat niet veranderd. De posts van 14 t/m 28 december zijn nog onbekend bij Google; de meeste EN-gidsen van oktober en november zijn wel geïndexeerd (uitzondering: de ube-latte-gids).
+- Duitse smaakgids (nulmeting 610 vertoningen, positie 13,2, 0 klikken): 528 vertoningen, positie 13,3, nog steeds 0 klikken.
+
+### Ingrepen
+1. **EN "ube vs taro": titel en beschrijving geven het antwoord.** De pagina heeft 2.417 vertoningen op positie 9,5 maar een CTR van 0,29%. De queries zijn vragen ("is purple sweet potato the same as taro", "ube vs taro vs yam", "is taro purple yam"). Titel: "Ube vs Taro vs Purple Sweet Potato: Not the Same Plant" (54 tekens). Beschrijving (152 tekens) begint met "No. Ube is a purple yam (Dioscorea alata), taro is a corm and purple sweet potato is a sweet potato." De Chinese tekens zijn uit de Engelse beschrijving gehaald; die staan op de zh-Hant-pagina, die zijn eigen meta houdt. Nieuwe FAQ "Is taro a purple yam?" (en + zh-Hant).
+2. **Lion's mane-productpagina: "organic" in titel en beschrijving, in alle zes talen.** De pagina heeft 433 vertoningen op positie 29,9 (1 klik), op queries als "organic lion's mane powder supplier", "bulk organic lion's mane powder supplier" en "organic lion's mane powder exporter". De titel noemde alleen "bulk supplier". Nu: "Organic Lion's Mane Powder Bulk Supplier — Fruiting Body" en een beschrijving van 154 tekens (was 185 tot 217, dus afgekapt). De catalogus noemt voor lion's mane de vormen organic en conventional en het keurmerk USDA Organic; er staat geen nieuwe claim in.
+3. **Hibiscus: twee posts op dezelfde zoekterm, één opgeruimd.** Mijn maandagpost van 28-12 ("Hibiscus powder as a natural red colour") en de Blog Studio-post van 30-12 (Judith, zes talen, "Hibiscus powder as a natural red food colouring") concurreren met elkaar. De Studio-post blijft staan. De statische post is uit `insights.ts` gehaald en `/insights/hibiscus-powder-natural-red-colour-what-to-expect-and-how-to-specify` (alle talen) verwijst met een 308-redirect naar de Studio-post. Beide posts waren nog onbekend bij Google, dus er gaat niets verloren. De content-calendar is bijgewerkt.
+
+### Verwacht effect
+- EN "ube vs taro": CTR van 0,29% naar ≥ 1,0% bij gelijke positie (ongeveer +17 klikken per 28 dagen).
+- Lion's mane: positie van 30 naar ≤ 20 op "organic lion's mane powder supplier". Het volume is klein; dit is een eerste stap, geen groeibron.
+- Hibiscus: één pagina krijgt alle signalen; de Studio-post moet binnen enkele weken geïndexeerd zijn.
+
+### Risico's
+- De titelwijziging op de EN "ube vs taro"-pagina raakt de pagina met de meeste vertoningen van de EN-site (2.417). Bij een daling is een revert eenvoudig: `metaTitle` en `metaDescription` van `ube-vs-taro-vs-purple-sweet-potato` in `src/data/insights.ts`.
+- De vertalingen van de lion's-mane-meta (de/es/fr/pl/zh-Hant) zijn niet door een moedertaalspreker gecontroleerd.
+- De redirect van de hibiscuspost is een besluit van Leonard: wil je mijn post houden en de Studio-post weghalen, dan draai je de redirect om. De Studio-post heeft de betere dekking (zes talen, eigen beeld).
+
+### Volgende sprint meten
+- EN "ube vs taro": CTR en positie (nulmeting: 2.417 vertoningen, 7 klikken, CTR 0,29%, positie 9,5) en de queries "is taro purple yam" en "ube vs taro vs yam".
+- `/products/lions-mane`: positie op "organic lion's mane powder supplier" (nulmeting 35,3) en klikken (nulmeting 1).
+- Hibiscus: indexatiestatus van de Studio-post en de posities op "hibiscus powder natural red".
+- Hub `/insights/what-is-ube-powder`: indexatiestatus (nog *Discovered – currently not indexed*).
+- `/products/ube`: klikken (nulmeting 13 bij 664 vertoningen, positie 15,6) en RFQ's.
+- zh-Hant "what is ube powder": CTR (nulmeting 1,03%).
+- GA4: RFQ's (nulmeting 21) en het kanaal AI-assistenten (nulmeting 10).
+
+### Acties voor Leonard
+- Vraag in Search Console handmatig indexering aan voor `/insights/what-is-ube-powder`, `/insights/ube-powder-vs-ube-extract-vs-ube-paste-which-format`, `/insights/ube-milk-tea-and-ube-drinks-formulating-with-ube-powder`, `/insights/sourcing-superfood-powders-hong-kong-local-ube-stock` en de Studio-post over hibiscus.
+- Zet `generate_lead` als key event in GA4.
+
+### Kandidaten voor de volgende sprint
+- De Engelse insights worden traag geïndexeerd. Een blok met de nieuwste gidsen op de homepage zou de interne links versterken; dat is een ontwerpkeuze voor Leonard.
+- Duitse smaakgids: de pagina krijgt Engelse queries; voeg interne links toe vanuit de Duitse pagina's.
+- es/fr/pl-beschrijvingen van `what-is-ube-powder` (168 tot 186 tekens, afgekapt).
+- Een Verenigde Staten-gerichte sectie of pagina: de VS levert 3.033 vertoningen maar 18 klikken.
+
 ## 2026-12-16 — Hub-link op de ube-productpagina en "Ube 中文" in de zh-Hant-metas
 
 ### Data-snapshot
