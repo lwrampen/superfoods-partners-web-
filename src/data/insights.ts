@@ -844,6 +844,28 @@ export const STATIC_POSTS: InsightPost[] = [
     ],
     faqs: [
       {
+        q: L("What is ube?", "Was ist Ube?", "¿Qué es el ube?", "Qu'est-ce que l'ube ?", "Czym jest ube?", "Ube 是什麼？"),
+        a: L(
+          "Ube is a purple yam (Dioscorea alata), a root crop best known from Filipino desserts. It is valued for its vivid natural violet colour and a mild, soft sweetness, and it is sold fresh, as a paste and as a dried, milled powder.",
+          "Ube ist eine violette Yamswurzel (Dioscorea alata), eine Wurzelfrucht, die vor allem aus philippinischen Desserts bekannt ist. Geschätzt wird sie für ihre leuchtend violette Naturfarbe und eine milde, weiche Süße. Sie wird frisch, als Paste und als getrocknetes, gemahlenes Pulver angeboten.",
+          "El ube es un ñame morado (Dioscorea alata), un tubérculo conocido sobre todo por los postres filipinos. Se valora por su color violeta natural y vivo y su dulzor suave, y se vende fresco, en pasta y como polvo seco y molido.",
+          "L'ube est un igname violet (Dioscorea alata), une racine surtout connue grâce aux desserts philippins. On l'apprécie pour sa couleur violette naturelle et vive et sa douceur discrète ; il se vend frais, en pâte et en poudre séchée et moulue.",
+          "Ube to fioletowy pochrzyn (Dioscorea alata), roślina korzeniowa znana głównie z filipińskich deserów. Ceni się ją za intensywny, naturalny fioletowy kolor i łagodną słodycz; sprzedaje się ją świeżą, jako pastę oraz jako suszony, mielony proszek.",
+          "Ube 是紫山藥（Dioscorea alata），一種根莖作物，以菲律賓甜點最為人熟知。它以鮮明的天然紫色與溫和柔順的甜味受到重視，可以新鮮、抹醬或乾燥研磨成粉的形態販售。",
+        ),
+      },
+      {
+        q: L("What is ube called in Chinese?", "Wie heißt Ube auf Chinesisch?", "¿Cómo se llama el ube en chino?", "Comment appelle-t-on l'ube en chinois ?", "Jak po chińsku nazywa się ube?", "Ube 的中文是什麼？"),
+        a: L(
+          "In Chinese, ube is usually called 紫山藥 (purple yam). It is often confused with 紫薯 (purple sweet potato), but they are different plants: ube is Dioscorea alata, while 紫薯 is a sweet potato (Ipomoea batatas).",
+          "Auf Chinesisch heißt Ube meist 紫山藥 (violette Yamswurzel). Oft wird sie mit 紫薯 (violette Süßkartoffel) verwechselt, doch es sind verschiedene Pflanzen: Ube ist Dioscorea alata, 紫薯 eine Süßkartoffel (Ipomoea batatas).",
+          "En chino, el ube suele llamarse 紫山藥 (ñame morado). Se confunde a menudo con 紫薯 (batata morada), pero son plantas distintas: el ube es Dioscorea alata y el 紫薯 es una batata (Ipomoea batatas).",
+          "En chinois, l'ube s'appelle généralement 紫山藥 (igname violet). On le confond souvent avec 紫薯 (patate douce violette), mais ce sont des plantes différentes : l'ube est Dioscorea alata, le 紫薯 est une patate douce (Ipomoea batatas).",
+          "Po chińsku ube zwykle nazywa się 紫山藥 (fioletowy pochrzyn). Często bywa mylone z 紫薯 (fioletowym batatem), ale to różne rośliny: ube to Dioscorea alata, a 紫薯 to słodki ziemniak (Ipomoea batatas).",
+          "在中文裡，ube 通常稱為紫山藥。它常與紫薯混淆，但兩者是不同的植物：ube 是 Dioscorea alata，而紫薯是地瓜（Ipomoea batatas）。",
+        ),
+      },
+      {
         q: L("Is ube powder the same as purple yam powder?", "Ist Ube-Pulver dasselbe wie lila Yams-Pulver?", "¿El ube en polvo es lo mismo que el ñame morado en polvo?", "La poudre d'ube est-elle la même que la poudre d'igname pourpre ?", "Czy ube w proszku to to samo co fioletowy pochrzyn w proszku?", "Ube 粉和紫山藥粉是一樣的嗎？"),
         a: L(
           "Yes — ube is the Filipino name for purple yam (Dioscorea alata), so 'ube powder' and 'purple yam powder' are the same milled ingredient.",
@@ -1255,6 +1277,13 @@ export const STATIC_POSTS: InsightPost[] = [
         a: EZ(
           "No. Taro (Colocasia esculenta) is a corm, while a purple yam such as ube is Dioscorea alata, a true yam. The names get mixed up in shops and recipes, but they are different plants.",
           "不是。芋頭（Colocasia esculenta）是球莖，而 ube 這類紫山藥是 Dioscorea alata，屬於真正的山藥。名稱在商店與食譜中常被混用，但它們是不同的植物。",
+        ),
+      },
+      {
+        q: EZ("What is 紫薯 (purple sweet potato) in English?", "紫薯的英文是什麼？"),
+        a: EZ(
+          "紫薯 is purple sweet potato (Ipomoea batatas). It is not ube: ube is 紫山藥, the purple yam Dioscorea alata.",
+          "紫薯的英文是 purple sweet potato（Ipomoea batatas）。它不是 ube：ube 是紫山藥，學名 Dioscorea alata。",
         ),
       },
     ],
