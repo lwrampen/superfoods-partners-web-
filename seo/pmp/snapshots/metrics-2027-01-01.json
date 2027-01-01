@@ -1,0 +1,159 @@
+{
+ "date": "2027-01-01",
+ "site": "pmp",
+ "gsc": {
+  "d28": {
+   "clicks": 934,
+   "impressions": 147234,
+   "ctr": 0.0063,
+   "position": 8.5261
+  },
+  "d90": {
+   "clicks": 3269,
+   "impressions": 417332,
+   "ctr": 0.0078,
+   "position": 8.2563
+  }
+ },
+ "ref_domains": {
+  "superfoodspartners.com": {
+   "count": 1,
+   "domains": [
+    "asa-matcha.com"
+   ]
+  },
+  "purematchapartners.com": {
+   "count": 2,
+   "domains": [
+    "matchadb.com",
+    "brdg.app"
+   ]
+  },
+  "jadeleafmatcha.com": {
+   "count": 37,
+   "domains": [
+    "meegs1982.com",
+    "matchadb.com",
+    "verifiedproductdata.com",
+    "sellersnooper.com",
+    "secondframe.com",
+    "sunrisecoffee.ua",
+    "everydaysift.com",
+    "carman.uno",
+    "gorgias.help",
+    "myjapanesegreentea.com",
+    "thatasianlookingchick.com",
+    "teaorcoffee.com",
+    "erinrogerspickering.com",
+    "matchasup.com",
+    "stephanie-spring.com",
+    "offerkode.com",
+    "overshot.io",
+    "morimorimatcha.com",
+    "treatcue.com",
+    "promizi.com",
+    "thenoodlemagazine.net",
+    "matchaceremonialgrade.com",
+    "clientsbee.com",
+    "baywestmarketing.com",
+    "famadillo.com",
+    "kotosjapan.com",
+    "matcharonin.ch",
+    "1-minute-reads.com",
+    "jadeleaf.com",
+    "scrollstash.com",
+    "steep-society.com",
+    "yurimatcha.com",
+    "me.sh",
+    "clay.earth",
+    "dailydetoxhacks.com",
+    "welzo.com",
+    "teabrands.org"
+   ]
+  },
+  "matchaful.com": {
+   "count": 26,
+   "domains": [
+    "matchadb.com",
+    "shopify.com",
+    "getmatchamaps.com",
+    "kaigaijin.jp",
+    "cleantravelclub.com",
+    "oncanal.nyc",
+    "healthbyhaven.com",
+    "matchaclub.co",
+    "eatchicchocolates.com",
+    "anruibio.com",
+    "karendillon.me",
+    "hiddenties.com",
+    "tabi.place",
+    "saywise.com",
+    "treatcue.com",
+    "myteaexplorer.com",
+    "overshot.io",
+    "promizi.com",
+    "ywong.com",
+    "greenrobot.com",
+    "lookmeow.com",
+    "matchasup.com",
+    "matcha-times.jp",
+    "sashayogawellness.com",
+    "simplyrealhealth.com",
+    "r-tsushin.com"
+   ]
+  },
+  "keichamatcha.com": {
+   "count": 2,
+   "domains": [
+    "ikedamatcha.com",
+    "nutracdmo.com"
+   ]
+  },
+  "matcha.com": {
+   "count": 64,
+   "domains": [
+    "pinterest.com",
+    "matchadb.com",
+    "zwdh.com",
+    "betterlife.com",
+    "lauralivewell.com",
+    "sweepstakesbible.com",
+    "matcha-8.myshopify.com",
+    "thehouseofumami.in",
+    "categoryhierarchies.com",
+    "sunrisecoffee.ua",
+    "searchlabz.com",
+    "avocadoskillet.com",
+    "nilgiristores.in",
+    "iheart.com",
+    "budokon.com",
+    "benable.com",
+    "snipd.com",
+    "greatkenyanjobs.com",
+    "matcharonin.ch",
+    "vitaminati.com",
+    "peptea.com.au",
+    "cocktailatlas.ru",
+    "sipscoffeehouse.com",
+    "carefocusdaily.com",
+    "jetro.go.jp",
+    "browzr.net",
+    "cgfoods.cz",
+    "sourcifychina.com",
+    "cookinginstilettos.com",
+    "kitchprep.com",
+    "web3archive.wtf",
+    "ify.directory",
+    "gadgetsfeed.com",
+    "biohackstars.com",
+    "herbavie.com",
+    "infinity-himalaya.id",
+    "mosbatesabz.com",
+    "goteaworld.com",
+    "webyourself.eu",
+    "kenzierecipes.com"
+   ]
+  }
+ },
+ "cost_usd": 0.149
+}
